@@ -4,21 +4,21 @@
   "network": "Ethereum Sepolia (chain_id 11155111)",
   "devnode": "https://devnode.telegraphprotocol.com",
   "submitter": "0x2f3d6ee848dc5db584e880d448c5967e46d8df8d",
-  "as_of": "2026-12-19T22:01:46Z",
+  "as_of": "2026-12-19T22:38:10Z",
   "current_epoch_verified": 229,
-  "total_admitted_or_eligible": 1285,
+  "total_admitted_or_eligible": 1339,
   "status_totals": {
-    "admitted": 451,
+    "admitted": 505,
     "eligible": 834
   },
-  "unique_row_hashes": 1271,
+  "unique_row_hashes": 1325,
   "intent_count": 128,
   "canonical_intents_total": 136,
   "provenance_totals": {
-    "attested": 1230,
+    "attested": 1284,
     "unverified": 55
   },
-  "consecutive_zero_rejection_streak": 1018,
+  "consecutive_zero_rejection_streak": 1072,
   "rejected_totals": {
     "near_duplicate": 52,
     "source_url_rejected": 4
@@ -3751,6 +3751,78 @@
       "created_at": "2026-12-19T19:57:45.457656Z"
     },
     {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "2b104ebec98a6ad51e86978a71a98ffa3eb826afdc7de71dfc9a1376f314e03a",
+      "case_id": "7e3db4aba1f926a40a002b3a0591c675ceb2e01605c4306531e727cd646294e2",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:13.466765Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "9248f8c650bc4793c9b21d9c07ad8926823404c3c622117dc877561e9f241d74",
+      "case_id": "43eeff5fbf7bb969c9a90d60b41a54fcd935080a5da613e0ee0cd92be6c86440",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:13.468645Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "5ed12ec1af8c8d0747a9665fef564ffdab8cd35708ab5f6b6681c9ac7e4574db",
+      "case_id": "89968059dceb663c3e4f559b9761ed42160246069c02945bcc5162658fbce598",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:13.469875Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "88a2618221b69c71af514cb3011e0fc795cd0497ab1f65092dc1fa87ae08aaa0",
+      "case_id": "985a2f05369e7cf142cb8b274c8eb871e443cffe2bb28c005880198195cf9196",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:13.471264Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "62604c77ef4e56b7035da3f71ddeebb25eccbd14108a93a6e5f585b4028ffdd0",
+      "case_id": "d8bd6c9a613ddce094c95bfa7603ec671b87f96e417a87cf37637298440db9f5",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:15.597681Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "e968fedf29ca17003da448bba2a0689ef25533de918218d5006f029b6cb5e65a",
+      "case_id": "a4bcdbcb990028ef41c65ea877a7da60f31404a14cadf80f9adc81da0cc8472a",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:15.599052Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "cd8dda6e1b9d95bfee85e88f339e2d3f8ca5706846fcc61c71852fd51ad26f38",
+      "case_id": "9d8065e9b312e7702a61f33851e470d934a3dd77137aec48f88133a9a83b914b",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:15.60047Z"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "row_hash": "6c5ae1d5770d5ff8f299950664a2799e4d8c606d10eb4aa6c1b2f69358d6bddf",
+      "case_id": "d2dc39d79847119db7202623732cbad916a92716efd8ce143766dc1c05295f2f",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:15.601754Z"
+    },
+    {
       "intent_id": "FACT_CHECK_GENERAL",
       "row_hash": "f12e6d394b5f7408d32ea6fa0b27bf18b1cb7e9b3f3e4f764601d57b67f63c63",
       "case_id": "3a5fea2aef8bc74f68f08ce6ff8bb3a9a999c59fe18d422b63afcff0259d863b",
@@ -4525,6 +4597,96 @@
       "created_at": "2026-12-19T19:57:49.805854Z"
     },
     {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "79cb8dca08483b37e8305a2baf6e3b319362b5aa2cb42619462bbe3f236170a1",
+      "case_id": "94996dbd3ba919d5d95d9527a8ecfcfc6187835949dd3b99cc1c605a2825c54b",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:17.706947Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "e182a281430c6a4fcdabb9a0f8938a5c1a2c1dc1c2dbaf21cfcbe5bd4d178d4f",
+      "case_id": "4a2404ed781792559a6de32efd03a34ac46abc7e5a84e8f14f35c85f4588ec2b",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:17.70839Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "165dbe11baaeef00034252ec4a4238eef8af3dde8c056e47d85126df8aa05b2f",
+      "case_id": "a39a4c4f82dd7b1ee8bd16222442b2a6b1a1891e09a3a52e682c348a787a0ea5",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:17.709455Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "e427016784da12d0b5221abeb9695d61b5fbbc4999bf7b7ab2e23d9349b21484",
+      "case_id": "cf40c2978dfe73c6f615594d51e89a490d0b5ca6e14fce4374bf7b86b6a8c859",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:17.710953Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "0f90a18dc4f848c09cf810f50c97220eb5924f174f375d04da7f391f98f90eef",
+      "case_id": "ace9810ad510f2a6f7ae76be2a648bbd96f33662d8a90710a1ab6e17544d4797",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:19.781759Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "fb82441ea3500b37ece75af7ea65751cda7c818df6b992162720311ba6a07796",
+      "case_id": "407a0cc63b17291c42e0e72108879eb9a58277b14249a7f62c4b3440a907ecd0",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:19.783489Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "8f6f3bc7c7d3c0495037ff50b1aa1ca3ab15f25d33f76c93c5eae81b3c8b01b3",
+      "case_id": "ca9f495405142952cb58d52d2586e26940dea045b29d47e1b3d4254e88c820bd",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:19.78524Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "17f0bad497d8e66c3c65642417075b7a1fac11eabf154bc6ff660d0dd1aeca7f",
+      "case_id": "0f6a535aba656347c44f5badca793655240cee61c32c7b8a9539445cbd201287",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:19.787072Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "2e7e577d5611596388bcdb3f2ceb54e905718c43d858d320e6154b98868540f1",
+      "case_id": "c6112df50476a1a1d5c2dd7156b9f135e1616ffd67f2cd83df6a94d707fcf6da",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:21.854964Z"
+    },
+    {
+      "intent_id": "GAME_RESULT_GENERAL",
+      "row_hash": "4dcaeb7a2de074357b7110ee9514c4bfb6efd2a6a5a8dfe59147c7241160fd6f",
+      "case_id": "ca9702e730105d3b939e7af9f3148896cfd581c326a6cd1a583f5309c23db0ca",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:21.856707Z"
+    },
+    {
       "intent_id": "GAS_PRICE_GENERAL",
       "row_hash": "333aa99cd46a98d12ea854e0821b183e76c7a451abe1e780ace9827ce72c3cc3",
       "case_id": "c60a30af86c2c782104b24d9a6c865959397064ef2186c47dae89aa7b12588ee",
@@ -4559,6 +4721,78 @@
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T19:12:22.661581Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "58f55ca7fdd81b840191181b77ef903f3defa83036f02c8770dafb1103695d64",
+      "case_id": "d57362de39b3e0b3b30fe32a36c5634e1f78c116c766a725ba1309e0dd56a1c1",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:23.924556Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "004a5ea27a38dada96a3139e0fa770cd65ef46fec30605dd266bce35448969bc",
+      "case_id": "99b0e7fdafd1e7e8887d2b8bb683a21a724df322482f6192c1e192fb61cb1dd5",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:23.926088Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "e2439b05b04bbd81808c081f9082561fbbeebe2824595df7302bd7182c68b32f",
+      "case_id": "e9a711ff40d1c12b68ea717f1ea114c4a1dd58efdc545031e1df979025fa9d15",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:23.927256Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "785a72ac85cfee61cfb143e1f1c866756c1e8c2d6f024137add0cdbd734b4619",
+      "case_id": "10d65b64c0cc52eb8f1c2fe5415c70a01c852014d9fc071981d18f6cab5f1cd8",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:23.928522Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "ce56f3bb27f614c51da48b436d0e8b4f8ceadeeba8757d88f12b74d2bdffc4f1",
+      "case_id": "5218bb86d29616e24853e8348aa74e1cff0e01138564b5d2ff413d10333959b9",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:25.962521Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "2037cf5c3db213b424824023aaa9992852718fce11584de69885387bc397caa3",
+      "case_id": "b2773619dda4ff1c14a511b751683f9204ec49d3c8f747d0a47e0b050579d97a",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:25.963735Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "9abdcdea05a1590a8cc81e403213d605ea2567d4436c2377954445e92f6c7e11",
+      "case_id": "99dffe05401f729ee7738a241ed925cfb47f0c0b3618c84de6097d84863e2094",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:25.965205Z"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "row_hash": "6e107fa32b5c05fe8e1244909826340f0ee2ce52a98326358146ded16e01e4a3",
+      "case_id": "e69fddd5eea7afed8e6709523f3f92e3386ece06aadf7a27254996d43d12abeb",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:25.966465Z"
     },
     {
       "intent_id": "GRAMMAR_SPELL_CHECK_GENERAL",
@@ -6451,6 +6685,60 @@
       "created_at": "2026-12-19T19:58:13.494652Z"
     },
     {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "742312680aca6fe6538a22308da88e8179bc8bbfc300a43087001e869f376da6",
+      "case_id": "f69bbc23535d8b15532149b6e1a92eec7f0805dea57a81ddabc0c6b18ec29a59",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:28.013126Z"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "ad2c0d40cc5d9fab3d8344f0873287db7f6db42b2f169ac938a4114984931ed3",
+      "case_id": "e5bcf61e04222022a9c0e6dd898560c2e2c2e0944341f3ff4e4336a1ea1e2266",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:28.014853Z"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "9275d137e11234e8d2967928e684a905b32e10510d50e2a31b14126cfe835220",
+      "case_id": "c1e4acd2203d0ad55ef64bc6ab80f5b4adb37f60b6097cd5adc17e6b70070835",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:28.016353Z"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "7e681af2684c33c4f2fc5981181d1399a0a61ad8ba79b71b95ffaf70e55deceb",
+      "case_id": "acf59d968dd8b8e58989c636cdcc5bc7c04c9d4ad2c6fe7eb33104924396b61d",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:28.017717Z"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "857d38130ee5044d8cf64685c1552c715d28eda33403a72a6cf3c4843157c423",
+      "case_id": "61dece8c8f41241886e78137c78dc9bc2b278fdc9fe81b1a5daf07ce0c074fe3",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:30.117604Z"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "row_hash": "8b4943c4e6a2a0461ffef611427ab2984211b6dc03fe24c3880d765c50471f27",
+      "case_id": "a958ca8cc423149813cddd4aba82fa8def77d5b9320962c72fdaa14f3dfed26d",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:30.119017Z"
+    },
+    {
       "intent_id": "PAYMENT_METHOD_VERIFY_GENERAL",
       "row_hash": "00e301074985baf2a052832b2652b280b2c6ad9304621bedbc440cf857bc42c3",
       "case_id": "6f7506d0a0fda45fe0305d9602a84be4a6a62b373386d6a92e599a2bbc58ae2b",
@@ -7529,6 +7817,78 @@
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T19:14:46.122259Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "c43acd5efbbca9a6715ce6cae8aa2f1afaf8be737211b8316c8f7bc3ca5e8dd9",
+      "case_id": "f9763abb5b0de6ebb08cc5bd37868c8478ed950b6616f63c06c7e92c59c31a3f",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:32.242947Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "48c59c5229cbe67787b67468a900c33698ded33e3eff623c7a66d4e0de58e910",
+      "case_id": "bdc2218fcb515f3b2ca71cd4b21a5ddac93e8e75da37fc3440f1b050ebb42762",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:32.245024Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "e419b518f537272c11a2c5fbdd5ccd561467185bdaaaba919a44c9ef913805e1",
+      "case_id": "68af6300d10469ccd054f2558ff8a27d81023340949d1532fcd09e718a1f5a0e",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:32.246643Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "3b987692b59fc3b18cac2566a847fe85f5e27a1fd02cfa8efa9cb596b700d231",
+      "case_id": "70018505722906535fc1c5bab081e9179a50fb3a897895e861ec8b721fa330f4",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:32.248361Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "01200a331e3fcbcba07db12dd821c3351ebee3975a61d74af84c2c5de7ab495b",
+      "case_id": "0ed383a594190759dd33d729914f9acb26c242327c61a58c618a82dc1d948720",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:34.351981Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "0fed4dc585329f8c6495152d6a68e9b0ac8a9f2e37c774a7389e4130bc2fa191",
+      "case_id": "c3cf1765b8c4b4611a122a6166c1f21e7017224ab44a9581bce9c9b1297329d1",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:34.353303Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "57fea4c5d0509741973af18a8ea480e07ecf84d160e9e50932eae2bcab1adeb7",
+      "case_id": "153696ce2bf5df97ad662080ecb523afb0b7bfa5ead93240883045293cd19ee2",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:34.354521Z"
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "row_hash": "4efbf4d9b3e45ab2b756ffee4551300a7cf8c67e31711ce53aed99657d98e583",
+      "case_id": "22186e034c5003b201671761786984a002c4ab73715075647aa994a003935629",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:34.35613Z"
     },
     {
       "intent_id": "RETURN_POLICY_VERIFY_GENERAL",
@@ -9070,6 +9430,60 @@
       "created_at": "2026-12-19T19:58:36.224051Z"
     },
     {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "a786e1e2ba44b333c7a9b2fbb4414b6d427fd4bd39dfc7f6ddc838646dfa4cb1",
+      "case_id": "cd079eb63a876279edbe5768dc92ab62cd92993813b5e04bef64439254a3676d",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:36.424743Z"
+    },
+    {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "41c0121f90fa204ebbe49d75fd1289c4dc79b40f668e1483e48a239635ad0cd8",
+      "case_id": "2846eaf5552b7e141ac20fdede4341a36a285e5c9ac63f54b969aec814546703",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:36.42674Z"
+    },
+    {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "0affd1151c57bd6d6bd3a2fbbec81af38cd30902d476fbec380812770f5e9b2c",
+      "case_id": "13bde42915eb0530ddcf928868eda9ebac5008482b99fbadcb2b12f769b1bb24",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:36.428293Z"
+    },
+    {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "2bc3a599eb1bbb3e832a94bf724d6364a583d6bc8bc41ca0cbb390938505a952",
+      "case_id": "c17d6143d5120fbb03d89f614b2535572a32bf319ed44a1b8aaa8efe2818507d",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:36.430057Z"
+    },
+    {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "14a73a4403816ed5a96bf09f683d6e9356462744109e3f633796904e6b6b3dd6",
+      "case_id": "a9809e32a835527dd94311c34c3af0095e240c36273ddd03e21c756fd98258f0",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:38.448537Z"
+    },
+    {
+      "intent_id": "SPORTS_SCORE_GENERAL",
+      "row_hash": "9fa82f079fec3e5ff5bc2be680ad0afd35f139133cf696b463f370fbf8619de4",
+      "case_id": "ba7b0b90c1d38f19e70d90520ccc75c4470490c92db5d495e3c0cd176acf1101",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:38.449884Z"
+    },
+    {
       "intent_id": "SSL_VERIFICATION_CERT",
       "row_hash": "3b4f542097a5a2dd0cf3b298d125c924de5dd20b630308e772efdabc24c82801",
       "case_id": "50d2e9e375773ea8ef62cf6dce32ee136f389928927bf1d582071974ccd7eee7",
@@ -9878,6 +10292,78 @@
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T19:15:32.71709Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "4c27460aa0491623730d09cbc24d7a09f4e47b3f99742c44a4d8b2ee52363dcb",
+      "case_id": "4a8c8bd3f47db87e2b86f960bb95347c0b9b71568a1ece5e52dadf6187b3a1ea",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:40.504606Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "ce0216903335bf59c64d83700f059601f0680e8c9b0d7b0be542ac5b985fa995",
+      "case_id": "9e79a8df835cd65e9e09aaf52291a3461827d2711d6895f6ce1c5f7dee401b43",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:40.506549Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "076e910889caff95186b2924ebae158c61ae957913aa30efdb83586aa65c91ec",
+      "case_id": "1fe245780b7dc33b0daeb6533f4f092d3965eb54917f197b3ed7560f69bd0aec",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:40.508114Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "61149c664ebc2eebb2189aaab9cdf70fe24d5f32cddaebdff083b7de24a4e718",
+      "case_id": "2be0c0552d3ac181e39552400f296119b6a525f0cf0ba632284f6d1cabc2e441",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:40.509682Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "db388390a1b42044b481fcb060ab30abda206877e4092e32c62228fe0c855e61",
+      "case_id": "4ff11ebc0de75f4eb4b48fab083cc819f7fdce3b3f3aa8545d52e7a744a05218",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:42.611188Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "23680ca19117a5bc5f0c620b3f9bb632abd68ae2d0b5e51d104890681e569571",
+      "case_id": "0f8e53b347b8db645aa3858999a59d26af8d28df9d8b0337f84aa933fa0c45cd",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:42.613011Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "01cce09ee2a0cb27e37a756c6fd1b4b9fa3f5004a58fdf03d89356df9ce70461",
+      "case_id": "c95acd87d37c9bee980d7d57d74b37d638ed254582c09447a3e43a768d77f947",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:42.614762Z"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "row_hash": "5144895889e469960393dd6a2a4d859fa28a784e6c8f5c19450f1f4b7cf7a4ce",
+      "case_id": "6d4fa4763072fc55325996237f96fc37667abaf226965991a04d32390c870d54",
+      "status": "admitted",
+      "provenance_class": "attested",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T22:38:42.6164Z"
     },
     {
       "intent_id": "TOKEN_HOLDER_COUNT_GENERAL",

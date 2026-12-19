@@ -1,11 +1,11 @@
 # Evaluation Pool Material Inventory — Season II · Part 2
 
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
-- **Snapshot date:** `2026-12-19T22:01Z` (UTC, verified in **Epoch 229**)
+- **Snapshot date:** `2026-12-19T22:38Z` (UTC, verified in **Epoch 229**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1285** (**834 `eligible`** active in Epoch 229 + **451 `admitted`** awaiting Epoch 230 freeze) — **1271** unique `row_hash` values across **128 / 136 canonical intents**
-- **Breakdown:** **1230** `attested` preference pairs + **55** `unverified` public no-key `truth_source` rows (**41** YAML files in `truth_sources/`)
-- **Zero-rejection streak:** **1018 / 1018** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
+- **Eligible + Admitted rows:** **1339** (**834 `eligible`** active in Epoch 229 + **505 `admitted`** awaiting Epoch 230 freeze) — **1325** unique `row_hash` values across **128 / 136 canonical intents**
+- **Breakdown:** **1284** `attested` preference pairs + **55** `unverified` public no-key `truth_source` rows (**41** YAML files in `truth_sources/`)
+- **Zero-rejection streak:** **1072 / 1072** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 
 > Raw `preference_pair` prompts, reference `truth` texts, and answers are **deliberately omitted** from this public repository to avoid leaking evaluation pool material.
@@ -48,7 +48,7 @@
 | `EMAIL_SECURITY_GENERAL` | 12 | 12 / 0 | `attested` | Google DoH SPF (`v=spf1`) and `_dmarc` TXT policy records (incl. absent-DMARC edge case) |
 | `EMBEDDING_GENERATION_GENERAL` | 10 | 0 / 10 | `attested` | Exact L2-normalized TF float vectors & cosine similarity (`numpy.linalg.norm`, `scikit-learn` feature extraction docs) |
 | `ENTITY_EXTRACTION_GENERAL` | 8 | 8 / 0 | `attested` | PubChem PUG REST API (`https://pubchem.ncbi.nlm.nih.gov/`) |
-| `EVENT_OUTCOME_RESOLUTION_GENERAL` | 5 | 0 / 5 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) final event resolution records |
+| `EVENT_OUTCOME_RESOLUTION_GENERAL` | 13 | 0 / 13 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) binary market resolutions across EPL, NHL, NFL, LaLiga & Bundesliga |
 | `FACT_CHECK_GENERAL` | 20 | 20 / 0 | `attested` | OpenFDA Drug Label API & UniProtKB reviewed human entries |
 | `FARE_RULE_VERIFY_GENERAL` | 9 | 9 / 0 | `attested` | US DOT 14 CFR 259.5, DOT Refund Rules, EU261, Montreal Convention |
 | `FINANCIAL_DATA_GENERAL` | 20 | 12 / 8 | `attested` | SEC EDGAR XBRL CompanyFacts API (`https://data.sec.gov/api/xbrl/companyfacts/`) with stale-tag flags; US Treasury Fiscal Data average interest rates (`https://api.fiscaldata.treasury.gov/`) |
@@ -57,8 +57,8 @@
 | `FX_NOW_CAD` | 6 | 6 / 0 | `unverified` | Truth sources (6): Bank of Canada Valet, ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
 | `FX_NOW_EUR` | 5 | 5 / 0 | `unverified` | Truth sources (5): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
 | `FX_NOW_SEK` | 5 | 5 / 0 | `unverified` | Truth sources (5): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
-| `GAME_RESULT_GENERAL` | 5 | 0 / 5 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) completed game outcomes |
-| `GAS_PRICE_GENERAL` | 4 | 4 / 0 | `attested` | Blockscout ETH v2 stats + publicnode EVM RPC `eth_gasPrice` (Ethereum, Arbitrum, Polygon) |
+| `GAME_RESULT_GENERAL` | 15 | 0 / 15 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) completed EPL, NHL, NFL, LaLiga & Bundesliga finals |
+| `GAS_PRICE_GENERAL` | 12 | 4 / 8 | `attested` | Blockscout ETH v2 stats, publicnode EVM RPC `eth_gasPrice` (Ethereum, Arbitrum, Base, Optimism, Polygon, BSC, Avalanche) & mempool.space BTC fees |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 8 | 8 / 0 | `attested` | 0-based offset verified spelling/homophone/agreement error detection (Merriam-Webster ref) |
 | `GRID_POWER_PRICE_GENERAL` | 12 | 0 / 12 | `attested` | aWATTar DE/AT & Energy-Charts day-ahead grid power price APIs (`api.awattar.de`, `api.awattar.at`, `api.energy-charts.info`) |
 | `IMAGE_CAPTIONING_GENERAL` | 6 | 0 / 6 | `attested` | Official NASA Image Library catalog subjects framed as W3C WAI concise alt-text captions (`https://images.nasa.gov/`) |
@@ -82,7 +82,7 @@
 | `NEWS_SEARCH_GENERAL` | 10 | 10 / 0 | `attested` | SEC Press Releases RSS & ECB Press RSS coverage lookup with canonical links |
 | `ONCHAIN_METRIC_VERIFY_GENERAL` | 13 | 13 / 0 | `attested` | Block-pinned `eth_getBalance` & `eth_getTransactionCount` via publicnode RPC (Ethereum, Arbitrum, Polygon) |
 | `ONCHAIN_TX_LOOKUP_GENERAL` | 6 | 6 / 0 | `attested` | Ethereum mainnet contract-call tx receipts via publicnode RPC (block 26666538) |
-| `OPTIMAL_EXECUTION_ROUTE_GENERAL` | 5 | 0 / 5 | `attested` | Kraken public orderbook execution VWAP & slippage routing snapshots (`api.kraken.com`) |
+| `OPTIMAL_EXECUTION_ROUTE_GENERAL` | 11 | 0 / 11 | `attested` | Kraken, Coinbase Exchange & Binance public orderbook execution VWAP & slippage routing snapshots (buy & sell) |
 | `PAYMENT_METHOD_VERIFY_GENERAL` | 8 | 0 / 8 | `attested` | Verified Luhn (mod-10) & ISO 13616 IBAN (mod-97) checksums with live-auth caveats |
 | `PLAGIARISM_DETECTION_GENERAL` | 8 | 0 / 8 | `attested` | Verbatim copy, uncredited paraphrase, properly cited quote & unrelated controls |
 | `PORT_SCAN_AUDIT_GENERAL` | 10 | 0 / 10 | `attested` | Shodan InternetDB passive open-port/hostname/tag/CVE lookups (`https://internetdb.shodan.io/`) on public DNS/CDN infrastructure |
@@ -92,7 +92,7 @@
 | `REGRESSION_VERIFY_GENERAL` | 8 | 0 / 8 | `attested` | Build/API regression gate verdicts (functional break, auth bypass, skipped security check, clean pass) |
 | `REGULATORY_FILING_MONITOR_GENERAL` | 20 | 20 / 0 | `attested` | SEC EDGAR Submissions API (`https://data.sec.gov/submissions/`) |
 | `RESEARCH_QUERY_GENERAL` | 16 | 16 / 0 | `attested` | ClinicalTrials.gov API v2 (`https://clinicaltrials.gov/api/v2/studies`) |
-| `RESEARCH_SYNTHESIS_GENERAL` | 6 | 6 / 0 | `attested` | OpenAlex multi-paper synthesis across 6 scientific/engineering topics (24 papers) |
+| `RESEARCH_SYNTHESIS_GENERAL` | 14 | 6 / 8 | `attested` | OpenAlex, Europe PMC (`ebi.ac.uk/europepmc`) & ClinicalTrials.gov v2 multi-record citation/status/enrollment syntheses |
 | `RETURN_POLICY_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | EU 14-day withdrawal/Art. 16 exemptions, EU 2-year legal guarantee & US restocking-fee arithmetic |
 | `ROUTE_ETA_GENERAL` | 12 | 0 / 12 | `attested` | OSRM road-graph driving baselines (`project-osrm.org`, 8 routes) & live TfL London Journey Planner (`api.tfl.gov.uk`, 4 routes) |
 | `SANCTIONS_SCREENING_MATCH_GENERAL` | 16 | 0 / 16 | `attested` | OFAC SDN official XML list (`sanctionslistservice.ofac.treas.gov`) exact hits vs false-positive/clean screening cases |
@@ -108,7 +108,7 @@
 | `SLA_COMPLIANCE_GENERAL` | 8 | 8 / 0 | `attested` | Google SRE SLO handbook arithmetic audits (uptime budgets & P1 resolution SLAs) |
 | `SMART_CONTRACT_AUDIT_GENERAL` | 10 | 10 / 0 | `attested` | Blind Solidity security audits (SWC-104/105/107/112/113/115/128, replay, rounding, clean CEI control) |
 | `SOCIAL_BOT_DETECTION_GENERAL` | 8 | 0 / 8 | `attested` | Bluesky public profile & feed cadence snapshots (`public.api.bsky.app`, self-declared bot vs CMS syndication vs editorial) |
-| `SPORTS_SCORE_GENERAL` | 4 | 0 / 4 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) box/final scores |
+| `SPORTS_SCORE_GENERAL` | 10 | 0 / 10 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) live & final box scores (NBA, LaLiga, Bundesliga) |
 | `SSL_VERIFICATION_CERT` | 1 | 1 / 0 | `unverified` | Truth source (1): Qualys SSL Labs API v3 (cached) |
 | `STOCK_PRICE_US_EQUITY` | 2 | 2 / 0 | `unverified` | Truth sources (2): Yahoo Finance v8 Chart API (`query1` and `query2`) |
 | `STORM_ALERT_GENERAL` | 18 | 18 / 0 | `attested` | US National Weather Service active alerts (`https://api.weather.gov/alerts/active`) — 18 bulletins |
@@ -120,7 +120,7 @@
 | `TEXT_GENERATION_GENERAL` | 8 | 8 / 0 | `attested` | GLEIF, MITRE CWE, Anjoman docs, Kubernetes, Python, Linux kernel, Europe PMC |
 | `TEXT_SUMMARIZATION_GENERAL` | 12 | 12 / 0 | `attested` | OpenFDA prescribing labels (6) & ClinicalTrials.gov records (6) embedded excerpts |
 | `THREAT_INTELLIGENCE_INDICATOR` | 3 | 3 / 0 | `unverified` | Truth sources (3): CISA KEV Feed, abuse.ch Feodo Tracker recommended & full history JSON feeds |
-| `THREAT_IP_REPUTATION_GENERAL` | 1 | 1 / 0 | `attested` | abuse.ch Feodo Tracker recommended botnet C2 IP blocklist |
+| `THREAT_IP_REPUTATION_GENERAL` | 9 | 1 / 8 | `attested` | abuse.ch Feodo Tracker recommended & full historical botnet C2 JSON feeds (positive C2 hits + public DNS clean controls) |
 | `TOKEN_HOLDER_COUNT_GENERAL` | 10 | 0 / 10 | `attested` | Ethereum Blockscout API (`eth.blockscout.com`) ERC-20 holder counts |
 | `TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL` | 10 | 0 / 10 | `attested` | Ethereum ERC-20 `totalSupply()` (`0x18160ddd`) at block 26666538 for 10 major tokens |
 | `TRANSACTION_RISK_GENERAL` | 8 | 0 / 8 | `attested` | Payment authorization & chargeback risk scoring (EMV, 3DS, AVS/CVV, velocity, VPN) |
@@ -187,5 +187,5 @@ Rather than submitting fabricated telemetry, private reservations, or synthetic 
 
 ## Excluded / Rejected Rows Disclosure
 
-- **52 `near_duplicate` rejections** occurred strictly in the earliest Phase 1 upload batches (`2026-12-19T16:59Z`–`17:13Z`) before prompt-template diversification. All **1018 consecutive rows** uploaded afterward (Phase 2, truth-source waves 3 & 4, Phase 3, Phase 4, Phase 5, and Phase 6 incl. `SHIP_RATE_ETA_GENERAL`) recorded **0 rejections and 0 duplicates**.
+- **52 `near_duplicate` rejections** occurred strictly in the earliest Phase 1 upload batches (`2026-12-19T16:59Z`–`17:13Z`) before prompt-template diversification. All **1072 consecutive rows** uploaded afterward (Phase 2, truth-source waves 3 & 4, Phase 3, Phase 4, Phase 5, Phase 6 incl. `SHIP_RATE_ETA_GENERAL`, and Phase 7 thin-intent boosts) recorded **0 rejections and 0 duplicates**.
 - **4 `source_url_rejected` truth-source rows** came from a single mutable CDN descriptor (`fx_fawaz_cdn.yaml` using `@latest`), excluded from this repository.
