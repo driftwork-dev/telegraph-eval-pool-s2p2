@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-open-meteo-current
+protocol: generic
+name: Open-Meteo Forecast API
+description: Free public no-key current air temperature endpoint from Open-Meteo.
+base_url: https://api.open-meteo.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/forecast
+    external_path: /v1/forecast?current=temperature_2m
+    method: GET
+    description: Current 2m air temperature in Celsius for latitude/longitude coordinates.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required:
+          - name: latitude
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Latitude in decimal degrees.
+          - name: longitude
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Longitude in decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

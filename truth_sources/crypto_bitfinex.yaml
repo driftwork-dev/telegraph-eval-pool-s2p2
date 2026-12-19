@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bitfinex-pub-ticker
+protocol: generic
+name: Bitfinex Public v2 Ticker API
+description: Free public no-key cryptocurrency spot ticker from Bitfinex.
+base_url: https://api-pub.bitfinex.com
+auth:
+  type: none
+endpoints:
+  - path: /v2/ticker/tBTCUSD
+    external_path: /v2/ticker/{symbol}
+    method: GET
+    description: Public ticker array for a trading symbol (e.g. tBTCUSD, tETHUSD).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Bitfinex ticker symbol prefixed with t (e.g. tBTCUSD).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

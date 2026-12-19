@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-urlscan-search-v1
+protocol: generic
+name: urlscan.io Public Search API
+description: Free public no-key URL and domain scan search index from urlscan.io.
+base_url: https://urlscan.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/search/
+    external_path: /api/v1/search/
+    method: GET
+    description: Search public urlscan.io scan verdicts and metadata by query.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      query:
+        required:
+          - name: q
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Search query (e.g. domain:example.com).
+        optional:
+          - name: size
+            type: number
+            intents: ['URL_SCAN_VERDICT']
+            description: Max results to return.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

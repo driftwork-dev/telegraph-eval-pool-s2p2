@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-kraken-public-ticker
+protocol: generic
+name: Kraken Public Ticker API
+description: Free public no-key cryptocurrency USD spot ticker from Kraken exchange.
+base_url: https://api.kraken.com
+auth:
+  type: none
+endpoints:
+  - path: /0/public/Ticker
+    external_path: /0/public/Ticker
+    method: GET
+    description: Real-time spot USD ticker for a Kraken asset pair (e.g. XBTUSD, ETHUSD).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: pair
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Kraken trading pair code (e.g. XBTUSD).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

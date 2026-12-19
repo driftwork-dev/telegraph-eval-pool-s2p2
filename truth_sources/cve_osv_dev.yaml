@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-osv-dev-vulns
+protocol: generic
+name: OSV.dev Open Source Vulnerability API
+description: Free public no-key OSV vulnerability database lookup by CVE or GHSA ID.
+base_url: https://api.osv.dev
+auth:
+  type: none
+endpoints:
+  - path: /v1/vulns/CVE-2021-44228
+    external_path: /v1/vulns/{vuln_id}
+    method: GET
+    description: Lookup vulnerability metadata, severity, and affected packages by CVE or GHSA ID.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      path:
+        required:
+          - name: vuln_id
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: CVE or GHSA identifier.
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

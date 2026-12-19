@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nws-observations
+protocol: generic
+name: US National Weather Service Station Observations
+description: Official public no-key US NWS latest station temperature observation API.
+base_url: https://api.weather.gov
+auth:
+  type: none
+endpoints:
+  - path: /stations/KJFK/observations/latest
+    external_path: /stations/{stationId}/observations/latest
+    method: GET
+    description: Latest measured weather observation including temperature for a US ICAO station ID.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: stationId
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Four-letter ICAO station identifier (e.g. KJFK, KORD).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

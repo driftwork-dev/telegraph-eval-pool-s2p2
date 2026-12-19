@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coinbase-exchange-ticker
+protocol: generic
+name: Coinbase Exchange Public Ticker API
+description: Free public no-key live orderbook ticker price from Coinbase Exchange.
+base_url: https://api.exchange.coinbase.com
+auth:
+  type: none
+endpoints:
+  - path: /products/BTC-USD/ticker
+    external_path: /products/{pair}/ticker
+    method: GET
+    description: Latest trade price, bid, ask, and 24h volume for a USD trading pair (e.g. BTC-USD).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: pair
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Hyphenated market pair (e.g. BTC-USD, ETH-USD).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

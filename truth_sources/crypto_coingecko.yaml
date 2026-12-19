@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coingecko-simple-price
+protocol: generic
+name: CoinGecko Simple Price API
+description: Free public no-key cryptocurrency spot USD price lookup from CoinGecko.
+base_url: https://api.coingecko.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/simple/price
+    external_path: /api/v3/simple/price?vs_currencies=usd
+    method: GET
+    description: Current spot USD price for a CoinGecko asset ID (e.g. bitcoin, ethereum, solana).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: ids
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: CoinGecko coin ID (e.g. bitcoin).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

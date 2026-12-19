@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-abusech-feodo-ipblocklist
+protocol: generic
+name: abuse.ch Feodo Tracker Recommended C2 IP Blocklist
+description: Free public no-key JSON feed of botnet C2 IPv4 indicators maintained by abuse.ch Feodo Tracker.
+base_url: https://feodotracker.abuse.ch
+auth:
+  type: none
+endpoints:
+  - path: /downloads/ipblocklist_recommended.json
+    external_path: /downloads/ipblocklist_recommended.json
+    method: GET
+    description: Recommended Feodo Tracker botnet C2 IPv4 blocklist with ASN, country, malware family, and timestamps.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

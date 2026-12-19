@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-open-er-api-usd
+protocol: generic
+name: ExchangeRate-API Open Access USD Feed
+description: Free public no-key daily USD exchange rates across major and minor world currencies.
+base_url: https://open.er-api.com
+auth:
+  type: none
+endpoints:
+  - path: /v6/latest/USD
+    external_path: /v6/latest/USD
+    method: GET
+    description: Latest daily USD foreign exchange conversion table.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-blockchain-info-ticker
+protocol: generic
+name: Blockchain.info Global BTC Ticker
+description: Free public no-key 15-minute delayed Bitcoin fiat ticker across major currencies including USD.
+base_url: https://blockchain.info
+auth:
+  type: none
+endpoints:
+  - path: /ticker
+    external_path: /ticker
+    method: GET
+    description: Latest BTC market prices keyed by fiat currency code (e.g. USD).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bybit-spot-ticker
+protocol: generic
+name: Bybit v5 Public Spot Ticker API
+description: Free public no-key spot market last price ticker from Bybit v5.
+base_url: https://api.bybit.com
+auth:
+  type: none
+endpoints:
+  - path: /v5/market/tickers
+    external_path: /v5/market/tickers?category=spot
+    method: GET
+    description: Spot ticker last price, bid, ask, and 24h range for a pair such as BTCUSDT.
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Uppercase spot symbol (e.g. BTCUSDT, ETHUSDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

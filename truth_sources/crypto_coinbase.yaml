@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coinbase-spot-v2
+protocol: generic
+name: Coinbase Spot Price v2 API
+description: Free public no-key spot USD price endpoint from Coinbase.
+base_url: https://api.coinbase.com
+auth:
+  type: none
+endpoints:
+  - path: /v2/prices/BTC-USD/spot
+    external_path: /v2/prices/{symbol}-USD/spot
+    method: GET
+    description: Latest USD spot price for a crypto ticker symbol (e.g. BTC, ETH, SOL).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Uppercase ticker symbol (e.g. BTC).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

@@ -1,0 +1,37 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-frankfurter-dev-v1
+protocol: generic
+name: Frankfurter v1 Currency API
+description: Free public no-key daily foreign exchange reference rates served by api.frankfurter.dev (ECB source).
+base_url: https://api.frankfurter.dev
+auth:
+  type: none
+endpoints:
+  - path: /v1/latest
+    external_path: /v1/latest?base=USD
+    method: GET
+    description: Latest USD reference exchange rate for target ISO-4217 currency symbols.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        optional:
+          - name: symbols
+            type: string
+            intents:
+              - FX_NOW_EUR
+              - FX_NOW_CAD
+              - FX_NOW_SEK
+              - CURRENCY_EXCHANGE_CONVERT
+            description: Comma-separated ISO-4217 currency codes (e.g. EUR, CAD, SEK).
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

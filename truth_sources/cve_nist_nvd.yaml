@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nvd-cve-2-0
+protocol: generic
+name: NIST NVD CVE API 2.0
+description: Official public no-key NIST National Vulnerability Database CVE 2.0 API.
+base_url: https://services.nvd.nist.gov
+auth:
+  type: none
+endpoints:
+  - path: /rest/json/cves/2.0
+    external_path: /rest/json/cves/2.0
+    method: GET
+    description: Lookup CVE details and CVSS metrics by canonical CVE ID.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      query:
+        required:
+          - name: cveId
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE ID (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS
