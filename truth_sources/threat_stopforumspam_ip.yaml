@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-stopforumspam-ip-api
+protocol: generic
+name: StopForumSpam IP Reputation API
+description: Free public no-key spam/abuse IP lookup returning frequency, appearance flag, ASN, and country.
+base_url: https://api.stopforumspam.org
+auth:
+  type: none
+endpoints:
+  - path: /api
+    external_path: /api?json
+    method: GET
+    description: Check abuse frequency and listing status for an IPv4 indicator.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required:
+          - name: ip
+            type: string
+            intents: ['THREAT_INTELLIGENCE_INDICATOR']
+            description: Public IPv4 address to screen.
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

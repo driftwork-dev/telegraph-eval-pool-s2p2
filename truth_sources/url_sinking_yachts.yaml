@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-phish-sinking-yachts
+protocol: generic
+name: Sinking Yachts Phishing Domain Check API
+description: Free public no-key community phishing domain blocklist lookup returning a boolean verdict.
+base_url: https://phish.sinking.yachts
+auth:
+  type: none
+endpoints:
+  - path: /v2/check/example.com
+    external_path: /v2/check/{domain}
+    method: GET
+    description: Check whether a domain is flagged in the Sinking Yachts phishing feed.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      path:
+        required:
+          - name: domain
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Hostname or domain to check for phishing status.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

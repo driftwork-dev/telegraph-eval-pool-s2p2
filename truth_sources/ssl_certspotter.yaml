@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-sslmate-certspotter-ct
+protocol: generic
+name: SSLMate Cert Spotter Certificate Transparency API
+description: Free public no-key Certificate Transparency issuance lookup returning active TLS certs, SANs, and SHA-256 digests.
+base_url: https://api.certspotter.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/issuances
+    external_path: /v1/issuances?include_subdomains=false&expand=dns_names
+    method: GET
+    description: Query public CT log issuances for a DNS domain including SAN dns_names and cert_sha256.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: domain
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Public DNS domain name (e.g. example.com).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

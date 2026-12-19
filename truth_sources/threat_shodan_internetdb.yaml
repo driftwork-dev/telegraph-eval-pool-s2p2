@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-shodan-internetdb
+protocol: generic
+name: Shodan InternetDB Passive IP API
+description: Free public no-key IP enrichment API returning open ports, hostnames, CPEs, tags, and known CVEs.
+base_url: https://internetdb.shodan.io
+auth:
+  type: none
+endpoints:
+  - path: /1.1.1.1
+    external_path: /{ip}
+    method: GET
+    description: Passive Shodan enrichment (ports, hostnames, tags, vulnerabilities) for an IPv4 address.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['THREAT_INTELLIGENCE_INDICATOR']
+            description: Public IPv4 address to enrich.
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

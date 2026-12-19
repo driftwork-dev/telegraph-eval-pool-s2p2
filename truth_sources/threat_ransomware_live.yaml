@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-ransomware-live-v2
+protocol: generic
+name: Ransomware.live Recent Victims API v2
+description: Free public no-key feed of recently disclosed ransomware victim claims with timestamps, group, and country.
+base_url: https://api.ransomware.live
+auth:
+  type: none
+endpoints:
+  - path: /v2/recentvictims
+    external_path: /v2/recentvictims
+    method: GET
+    description: Retrieve the latest publicly reported ransomware claims tracked by Ransomware.live.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

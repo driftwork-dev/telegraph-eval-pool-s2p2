@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-sans-isc-dshield-ip
+protocol: generic
+name: SANS Internet Storm Center / DShield IP API
+description: Free public no-key IP reputation API returning attack reports, ASN, network, and maxrisk metadata.
+base_url: https://isc.sans.edu
+auth:
+  type: none
+endpoints:
+  - path: /api/ip/1.1.1.1
+    external_path: /api/ip/{ip}?json
+    method: GET
+    description: Lookup DShield/SANS ISC threat counts, attack timestamps, ASN, and abuse contact for an IPv4 address.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['THREAT_INTELLIGENCE_INDICATOR']
+            description: Public IPv4 address to inspect.
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

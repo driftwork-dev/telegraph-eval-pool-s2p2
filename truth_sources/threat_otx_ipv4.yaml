@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-alienvault-otx-ipv4
+protocol: generic
+name: AlienVault OTX Public IPv4 Indicator API
+description: Free public no-key Open Threat Exchange general indicator endpoint returning reputation and pulse references for an IPv4 address.
+base_url: https://otx.alienvault.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/indicators/IPv4/1.1.1.1/general
+    external_path: /api/v1/indicators/IPv4/{ip}/general
+    method: GET
+    description: Lookup OTX indicator metadata, reputation, and threat-intelligence pulses for an IPv4 address.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['THREAT_INTELLIGENCE_INDICATOR']
+            description: Public IPv4 indicator address.
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-spamhaus-drop-v4
+protocol: generic
+name: Spamhaus DROP IPv4 Blocklist (JSON)
+description: Free public no-key Spamhaus Don't Route Or Peer (DROP) IPv4 CIDR feed with SBL identifiers.
+base_url: https://www.spamhaus.org
+auth:
+  type: none
+endpoints:
+  - path: /drop/drop_v4.json
+    external_path: /drop/drop_v4.json
+    method: GET
+    description: Streaming NDJSON list of hijacked/malicious IPv4 netblocks tracked by Spamhaus DROP.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR
