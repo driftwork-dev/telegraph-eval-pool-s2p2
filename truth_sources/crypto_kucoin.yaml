@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-kucoin-level1-ticker
+protocol: generic
+name: KuCoin Public Level-1 Ticker API
+description: Free public no-key spot best-bid/ask and last trade price from KuCoin.
+base_url: https://api.kucoin.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/market/orderbook/level1
+    external_path: /api/v1/market/orderbook/level1
+    method: GET
+    description: Latest spot trade price, best bid, and best ask for a hyphenated symbol (e.g. BTC-USDT).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Hyphenated spot market pair (e.g. BTC-USDT, ETH-USDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

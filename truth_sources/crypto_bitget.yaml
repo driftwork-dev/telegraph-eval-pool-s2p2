@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bitget-spot-tickers-v2
+protocol: generic
+name: Bitget Public v2 Spot Ticker API
+description: Free public no-key v2 spot market ticker endpoint from Bitget.
+base_url: https://api.bitget.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v2/spot/market/tickers
+    external_path: /api/v2/spot/market/tickers
+    method: GET
+    description: Spot ticker last price, high/low, and volume for a pair (e.g. BTCUSDT).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Concatenated spot symbol (e.g. BTCUSDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

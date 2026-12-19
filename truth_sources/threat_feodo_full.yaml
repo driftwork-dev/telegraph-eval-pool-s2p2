@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-abusech-feodo-full-history
+protocol: generic
+name: abuse.ch Feodo Tracker Full C2 IP Blocklist
+description: Free public no-key JSON feed of active and historical botnet C2 IPv4 indicators from abuse.ch Feodo Tracker.
+base_url: https://feodotracker.abuse.ch
+auth:
+  type: none
+endpoints:
+  - path: /downloads/ipblocklist.json
+    external_path: /downloads/ipblocklist.json
+    method: GET
+    description: Full Feodo Tracker C2 IPv4 indicator feed (including offline historical entries) with ASN and malware family.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

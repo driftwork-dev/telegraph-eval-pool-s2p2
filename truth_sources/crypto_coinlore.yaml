@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coinlore-ticker-api
+protocol: generic
+name: CoinLore Public Crypto Ticker API
+description: Free public no-key USD price, market cap, and 24h change feed from CoinLore.
+base_url: https://api.coinlore.net
+auth:
+  type: none
+endpoints:
+  - path: /api/ticker/
+    external_path: /api/ticker/
+    method: GET
+    description: Latest USD price and market stats by CoinLore numeric coin id (e.g. 90 for BTC, 80 for ETH).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: id
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: CoinLore numeric asset ID (e.g. 90 for Bitcoin).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-mexc-ticker-price
+protocol: generic
+name: MEXC Public Spot Price Ticker API
+description: Free public no-key spot last trade price endpoint from MEXC.
+base_url: https://api.mexc.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/ticker/price
+    external_path: /api/v3/ticker/price
+    method: GET
+    description: Latest spot price for a trading symbol (e.g. BTCUSDT, ETHUSDT).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Concatenated spot symbol (e.g. BTCUSDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

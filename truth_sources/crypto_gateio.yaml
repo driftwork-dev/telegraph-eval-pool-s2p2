@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-gateio-spot-tickers
+protocol: generic
+name: Gate.io Public Spot Ticker API v4
+description: Free public no-key cryptocurrency spot ticker feed from Gate.io.
+base_url: https://api.gateio.ws
+auth:
+  type: none
+endpoints:
+  - path: /api/v4/spot/tickers
+    external_path: /api/v4/spot/tickers
+    method: GET
+    description: Spot ticker last price, bid, ask, and 24h volume for a currency pair (e.g. BTC_USDT).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: currency_pair
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Underscore-separated market pair (e.g. BTC_USDT, ETH_USDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

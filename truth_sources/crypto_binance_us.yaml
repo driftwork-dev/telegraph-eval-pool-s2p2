@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-binance-us-spot-price
+protocol: generic
+name: Binance.US Public Spot Price API
+description: Free public no-key USD spot price ticker from Binance.US.
+base_url: https://api.binance.us
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/ticker/price
+    external_path: /api/v3/ticker/price
+    method: GET
+    description: Latest USD spot price for a trading pair (e.g. BTCUSD, ETHUSD).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: USD spot symbol (e.g. BTCUSD).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nbp-table-a-fx
+protocol: generic
+name: National Bank of Poland (NBP) Table A FX Rates
+description: Official public no-key daily mid-market reference exchange rates table from Narodowy Bank Polski (PLN base for cross rates).
+base_url: https://api.nbp.pl
+auth:
+  type: none
+endpoints:
+  - path: /api/exchangerates/tables/A/
+    external_path: /api/exchangerates/tables/A/?format=json
+    method: GET
+    description: Official daily Table A mid-market rates including USD, EUR, CAD, and SEK against PLN for cross-rate verification.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT
