@@ -8,7 +8,7 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
   - **Mission 16 — Business & Commerce** (`telegraphprotocol/bounties#266`)
   - **Mission 17 — Healthcare & Life Sciences** (`telegraphprotocol/bounties#267`)
   - **Mission 18 — Science & Engineering** (`telegraphprotocol/bounties#268`)
-- **Verified Live Total:** **285 admitted rows across 28 canonical intents** (265 `attested` preference pairs with reference `truth` + 20 admitted public no-key `truth_source` rows across 9 deterministic/hybrid intents).
+- **Verified Live Total:** **285 admitted rows (280 unique `row_hash` values) across 28 canonical intents** (265 `attested` preference pairs with reference `truth` + 20 admitted public no-key `truth_source` rows across 9 deterministic/hybrid intents; 2 multi-intent FX YAML descriptors are intentionally submitted once per intent).
 - **Live Devnode Verification:**
   [`GET /api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`](https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d)
 
@@ -19,6 +19,7 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
 - `truth_sources/*.yaml` — 15 no-key public HTTPS `truth_source` descriptors (all passing devnode validation).
 - `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
 - `tests/test_truth_sources.py` — unit & negative security tests.
+- `evidence/mcp_evidence.md` — redacted Telegraph MCP v2.4.3 stdio outputs, Epoch 228 rankings, and live Mission 16 receipt evidence.
 
 ## Reproduce Checks
 
