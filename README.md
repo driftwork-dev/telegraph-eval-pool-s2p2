@@ -8,14 +8,18 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
   - **Mission 16 — Business & Commerce** (`telegraphprotocol/bounties#266`)
   - **Mission 17 — Healthcare & Life Sciences** (`telegraphprotocol/bounties#267`)
   - **Mission 18 — Science & Engineering** (`telegraphprotocol/bounties#268`)
-- **Verified Live Total:** **931 active/admitted rows (834 `eligible` in Epoch 229 + 97 `admitted` queued for Epoch 230) — 917 unique `row_hash` values across 86 canonical intents** (876 `attested` preference pairs with reference `truth` + 55 public no-key `truth_source` rows across 12 deterministic/hybrid intents; multi-intent FX YAML descriptors are intentionally submitted once per intent).
-- **Stuck Pools Activated:** All **7** previously stuck `2/3` judgment pools transitioned to **`active_epoch: 229` (`active_submitters: 3`)** on rollover.
+- **Verified Live Total (`2026-12-19T22:01Z`):** **1285 active/queued rows (834 `eligible` in Epoch 229 + 451 `admitted` queued for Epoch 230) — 1271 unique `row_hash` values across 128 / 136 canonical intents** (1230 `attested` preference pairs with reference `truth` + 55 public no-key `truth_source` rows across 12 deterministic/hybrid intents; multi-intent FX YAML descriptors are intentionally submitted once per intent).
+- **Stuck Pools Activated / Queued:**
+  - **7 pools unlocked & active in Epoch 229** (`active_epoch: 229`, `active_submitters: 3`): `AGENT_TASK_GENERAL`, `CLOUD_RESOURCE_USAGE_GENERAL`, `CONTENT_VERIFICATION_GENERAL`, `FARE_RULE_VERIFY_GENERAL`, `LANGUAGE_GENERATION_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `TEXT_GENERATION_GENERAL`.
+  - **4 additional `2/3` pools raised to `3/3` submitters** (queued `admitted` for Epoch 230): `VIDEO_VERIFICATION_GENERAL`, `IMAGE_VERIFICATION_GENERAL`, `MEDIA_AUTHENTICITY_CHECK_GENERAL`, `DEEPFAKE_DETECTION_GENERAL`.
+- **Consecutive Zero-Rejection Streak:** **1018 / 1018** rows accepted with **0 rejections and 0 duplicates** after `2026-12-19T17:13:39Z`.
+- **Honest Scope:** The **8 remaining canonical intents** require private GDS/PNR/carrier APIs, authenticated X/Twitter search, or real biometric/audio fixtures and are intentionally left uncovered rather than fabricating data.
 - **Live Devnode Verification:**
   [`GET /api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`](https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d)
 
 ## What is in this repository
 
-- `INVENTORY.md` — per-intent `eligible`/`admitted` counts, provenance classes, primary source APIs, Epoch 229 pool activations, and full rejection disclosure.
+- `INVENTORY.md` — per-intent `eligible`/`admitted` counts, provenance classes, primary source APIs, Epoch 229/230 pool activations, uncovered-intent rationale, and full rejection disclosure.
 - `inventory/admitted_manifest.json` — machine-readable manifest of every `eligible`/`admitted` `row_hash` and `case_id` (zero raw evaluation prompts/answers published).
 - `truth_sources/*.yaml` — 41 no-key public HTTPS `truth_source` descriptors (all passing local schema/SSRF validation and active in Epoch 229).
 - `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
@@ -32,6 +36,5 @@ python3 -m unittest discover -s tests -v
 ## Privacy & Integrity
 
 - No private keys, credentials, or raw evaluation prompts/answers/reference `truth` texts are published here.
-- Grounded in live HTTPS/RPC responses captured on `2026-12-19` across official registries, security/threat feeds, macro agencies, weather/earth-science APIs, DeFi/on-chain RPCs, and authoritative standards/documentation.
-- Zero rejections and zero duplicates across **635 consecutive rows** in Phase 2 (264), truth-source waves 3 & 4 (26), Phase 3 (163), and Phase 4 (182).
-- All 4 `source_url_rejected` truth-source rows came from one mutable CDN descriptor (`fx_fawaz_cdn.yaml` using `@latest`), excluded from this repository.
+- Grounded in live HTTPS/RPC responses captured on `2026-12-19` across official registries, security/threat feeds, macro/rate agencies, weather/earth-science APIs, maritime AIS, Sentinel-2 STAC, NASA media archives, USPS Notice 123 / DMM, eCFR, DeFi/PoS RPCs, and authoritative standards/documentation.
+- All 56 rejected rows (`52 near_duplicate` from early Phase 1 + `4 source_url_rejected` from mutable `fx_fawaz_cdn.yaml` using `@latest`) are disclosed in `INVENTORY.md`; the mutable CDN descriptor is excluded from this repository.
