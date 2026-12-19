@@ -4,26 +4,26 @@
   "network": "Ethereum Sepolia (chain_id 11155111)",
   "devnode": "https://devnode.telegraphprotocol.com",
   "submitter": "0x2f3d6ee848dc5db584e880d448c5967e46d8df8d",
-  "as_of": "2026-12-19T23:43:07.928524Z",
+  "as_of": "2026-12-19T23:50:46.230853Z",
   "current_epoch_verified": 230,
-  "total_admitted_or_eligible": 1403,
+  "total_admitted_or_eligible": 1417,
   "status_totals": {
-    "admitted": 64,
+    "admitted": 78,
     "eligible": 1339
   },
-  "unique_row_hashes": 1389,
+  "unique_row_hashes": 1396,
   "intent_count": 128,
   "canonical_intents_total": 136,
   "provenance_totals": {
     "attested": 1336,
-    "unverified": 67
+    "unverified": 81
   },
-  "consecutive_zero_rejection_streak": 1136,
+  "consecutive_zero_rejection_streak": 1150,
   "rejected_totals": {
     "near_duplicate": 52,
     "source_url_rejected": 4
   },
-  "truth_source_yaml_files": 53,
+  "truth_source_yaml_files": 60,
   "unlocked_epoch_229_pools": [
     "AGENT_TASK_GENERAL",
     "CLOUD_RESOURCE_USAGE_GENERAL",
@@ -3013,6 +3013,33 @@
       "created_at": "2026-12-19T19:28:18.897868Z"
     },
     {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "9459a0b41d0ab66d94fae7063b57e92f52f083715697213a612d50bf5ff5f232",
+      "case_id": "0c50427368f1f9e1a18e774029f674b696960347b89c86513ba8d0fd7bf13456",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:36.19283Z"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "4bca4cb55b69801cad60333e46aae7b63680a81b202aabf656e40a1403226d2e",
+      "case_id": "d85919acd1fcb02235451e4d5ab55503f5e823878cd4e300a65ae028d415dbac",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:36.194961Z"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "313b40f86d6334d1a61214632fdf6e534365ffbd301613760ac5f9affb3b0652",
+      "case_id": "6e04bf5de6905b9b29daae2f7d4e2fbafb1c7e04031b38c0640c691b0de86b78",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:36.196538Z"
+    },
+    {
       "intent_id": "CUSTOMER_TICKET_RESOLUTION_GENERAL",
       "row_hash": "208b17225c601d9ce4209a247474015e5fa15268ee59fbcf5ea17919b36d5847",
       "case_id": "df4f9c5ba984cfb5c534f88e5cc57ebf4498172bf095f24e60a19cf92c6dd3a6",
@@ -3128,6 +3155,33 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T18:02:01.712572Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "4032d2d69af740f927c81f337516bf81f05d2ca3cb11cb5b2a799faf7ba375db",
+      "case_id": "40f32a1330b42e9b15afb0bb361100db570feaedb950baf65e5885aeb1f5a51d",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:38.211587Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "f68aced7de33068e088e30a27f5ab16ae3cd7a241c7f8d9d872e5fce694daa92",
+      "case_id": "58c4f1c12894c053adf9013dd3f95acb6076438c731f7d0a0e2b0ea93691c402",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:38.213447Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "e74ec75c86ee02046bed9db6c4773ed64c6e8d98fd00d5937a39926745515a50",
+      "case_id": "3e29e61b112354a6f3ae7c65f9384b130e40402d03369849223f20762a91dd2b",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:38.214856Z"
     },
     {
       "intent_id": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
@@ -4732,6 +4786,24 @@
       "created_at": "2026-12-19T19:28:21.056017Z"
     },
     {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "4bca4cb55b69801cad60333e46aae7b63680a81b202aabf656e40a1403226d2e",
+      "case_id": "6a20b8ccdeda547f2ac06f0bf1f5cc6cde6f766fdf3c3dde79c38c26630cf551",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:40.217095Z"
+    },
+    {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "313b40f86d6334d1a61214632fdf6e534365ffbd301613760ac5f9affb3b0652",
+      "case_id": "9cac881a40d09bd139520549bd72a79126ec6d8eb0b16bbc47bc466fbd1e4040",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:40.219035Z"
+    },
+    {
       "intent_id": "FX_NOW_EUR",
       "row_hash": "14ba491087f1942dcfba6d7b7b2f21b0ec58a64462bd56097df1f9e57d182f93",
       "case_id": "9a8cf0ff59f14e33cb7c4c783da29e79283bec23dba44c7af75833daaf38865a",
@@ -4777,6 +4849,24 @@
       "created_at": "2026-12-19T19:28:23.198369Z"
     },
     {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "4bca4cb55b69801cad60333e46aae7b63680a81b202aabf656e40a1403226d2e",
+      "case_id": "38b36f42520fea39628eae18bb3aa877762515df56467ff7e8378c8e41bf8dd6",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:42.203417Z"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "313b40f86d6334d1a61214632fdf6e534365ffbd301613760ac5f9affb3b0652",
+      "case_id": "94b698c4af875b0d022b4cd3b41d6a6e3881f09b8a436ad7bd5309ad916a4303",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:42.205197Z"
+    },
+    {
       "intent_id": "FX_NOW_SEK",
       "row_hash": "14ba491087f1942dcfba6d7b7b2f21b0ec58a64462bd56097df1f9e57d182f93",
       "case_id": "99e3dc93df3badf820f6293554d20af4065d7cbe55656071f3c65ba853930cc3",
@@ -4820,6 +4910,33 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T19:28:25.246516Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "9459a0b41d0ab66d94fae7063b57e92f52f083715697213a612d50bf5ff5f232",
+      "case_id": "e0c5ba07a7aded5f8cb9ca4eb48bcaf4285241f591ce0a2422d55ac54bb826b9",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:44.21526Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "4bca4cb55b69801cad60333e46aae7b63680a81b202aabf656e40a1403226d2e",
+      "case_id": "2f0e4cf66d3209f3b5e034f25c19074ac08f0fbf05ab657a879a407239ccc255",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:44.217356Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "313b40f86d6334d1a61214632fdf6e534365ffbd301613760ac5f9affb3b0652",
+      "case_id": "ccc1f144cb8e64d2938284f2269c8fc6cea1bfa7cf0fa19593b2bf6b210abcd5",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:44.218751Z"
     },
     {
       "intent_id": "GAME_RESULT_GENERAL",
@@ -12335,6 +12452,15 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T18:02:04.166138Z"
+    },
+    {
+      "intent_id": "WEATHER_CHECK_TEMPERATURE",
+      "row_hash": "4ae21e6ba6512555889d1ddfa66174d4690ea04a8569c65f3132a0e66a62f715",
+      "case_id": "9d62cf9669998be228381386bfee1523b484c1f054be3656331316dbaa807828",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-19T23:50:46.230853Z"
     },
     {
       "intent_id": "WEATHER_FORECAST_GENERAL",

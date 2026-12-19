@@ -1,0 +1,59 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-norges-bank-exr
+protocol: generic
+name: Norges Bank SDMX Exchange Rate API
+description: Official public no-key daily NOK reference exchange rates from Norges Bank (SDMX-JSON) for cross-rate verification.
+base_url: https://data.norges-bank.no
+auth:
+  type: none
+endpoints:
+  - path: /api/data/EXR/B.USD.NOK.SP
+    external_path: /api/data/EXR/B.USD.NOK.SP?lastNObservations=1&format=sdmx-json
+    method: GET
+    description: Latest official Norges Bank USD/NOK daily fixing.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+  - path: /api/data/EXR/B.EUR.NOK.SP
+    external_path: /api/data/EXR/B.EUR.NOK.SP?lastNObservations=1&format=sdmx-json
+    method: GET
+    description: Latest official Norges Bank EUR/NOK daily fixing for USD/EUR cross-rate checks.
+    intents:
+      - FX_NOW_EUR
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+  - path: /api/data/EXR/B.CAD.NOK.SP
+    external_path: /api/data/EXR/B.CAD.NOK.SP?lastNObservations=1&format=sdmx-json
+    method: GET
+    description: Latest official Norges Bank CAD/NOK daily fixing for USD/CAD cross-rate checks.
+    intents:
+      - FX_NOW_CAD
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+  - path: /api/data/EXR/B.SEK.NOK.SP
+    external_path: /api/data/EXR/B.SEK.NOK.SP?lastNObservations=1&format=sdmx-json
+    method: GET
+    description: Latest official Norges Bank SEK/NOK daily fixing for USD/SEK cross-rate checks.
+    intents:
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

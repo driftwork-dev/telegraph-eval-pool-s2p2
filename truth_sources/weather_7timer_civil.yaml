@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-7timer-civil-weather
+protocol: generic
+name: 7Timer! Civil Weather JSON API
+description: Free public no-key meteorological JSON API returning 2m temperature forecasts (temp2m in Celsius) for lat/lon coordinates.
+base_url: https://www.7timer.info
+auth:
+  type: none
+endpoints:
+  - path: /bin/api.pl
+    external_path: /bin/api.pl?product=civil&output=json
+    method: GET
+    description: Retrieve 7Timer civil product JSON including near-term temp2m (C), humidity, and wind for coordinates.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required:
+          - name: lat
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Latitude in decimal degrees.
+          - name: lon
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Longitude in decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

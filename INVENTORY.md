@@ -1,11 +1,11 @@
 # Evaluation Pool Material Inventory — Season II · Part 2
 
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
-- **Snapshot date:** `2026-12-19T23:43Z` (UTC, verified in **Epoch 230**)
+- **Snapshot date:** `2026-12-19T23:50Z` (UTC, verified in **Epoch 230**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1403** (**1339 `eligible`** active in Epoch 230 + **64 `admitted`** awaiting Epoch 231 freeze) — **1389** unique `row_hash` values across **128 / 136 canonical intents**
-- **Breakdown:** **1336** `attested` preference pairs + **67** `unverified` public no-key `truth_source` rows (**53** YAML files in `truth_sources/`)
-- **Zero-rejection streak:** **1136 / 1136** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
+- **Eligible + Admitted rows:** **1417** (**1339 `eligible`** active in Epoch 230 + **78 `admitted`** awaiting Epoch 231 freeze) — **1396** unique `row_hash` values across **128 / 136 canonical intents**
+- **Breakdown:** **1336** `attested` preference pairs + **81** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
+- **Zero-rejection streak:** **1150 / 1150** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 
 > Raw `preference_pair` prompts, reference `truth` texts, and answers are **deliberately omitted** from this public repository to avoid leaking evaluation pool material.
@@ -37,9 +37,9 @@
 | `CRYPTO_PRICE_USD` | 17 | 17 / 0 | `unverified` | Truth sources (17): Binance, Binance.US, Bitfinex, Bitget, Bitstamp, Blockchain.info, Bybit, Coinbase v2, Coinbase Exchange, CoinGecko, CoinLore, Coinpaprika, Gate.io, Gemini, Kraken, KuCoin, MEXC |
 | `CRYPTO_TRANSFER_VERIFY_GENERAL` | 6 | 6 / 0 | `attested` | Ethereum mainnet ETH-value transfer receipts via publicnode RPC (block 26666538) |
 | `CRYPTO_YIELD_RATE_GENERAL` | 15 | 15 / 0 | `attested` | DefiLlama Yields API (`https://yields.llama.fi/pools`) — 15 major >$100M TVL pools |
-| `CURRENCY_EXCHANGE_CONVERT` | 4 | 4 / 0 | `unverified` | Truth sources (4): FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
+| `CURRENCY_EXCHANGE_CONVERT` | 7 | 4 / 3 | `unverified` | Truth sources (7): FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
 | `CUSTOMER_TICKET_RESOLUTION_GENERAL` | 8 | 8 / 0 | `attested` | Support QA & policy compliance audits (incl. 2FA security & GDPR Art. 12) |
-| `CVE_LOOKUP_CVSS` | 5 | 5 / 0 | `unverified` | Truth sources (5): CISA KEV, FIRST EPSS, NIST NVD 2.0, CIRCL CVE 5.1, OSV.dev |
+| `CVE_LOOKUP_CVSS` | 8 | 5 / 3 | `unverified` | Truth sources (8): CISA KEV, FIRST EPSS, NIST NVD 2.0, CIRCL CVE 5.1, OSV.dev, MITRE CVE AWG v5.1, GitHub Security Advisories REST, ENISA EUVD |
 | `DATACENTER_TELEMETRY_VERIFY_GENERAL` | 6 | 6 / 0 | `attested` | ASHRAE Datacom thermal/PUE specification checks (`https://www.ashrae.org/technical-resources/bookstore/datacom-series`) |
 | `DEEPFAKE_DETECTION_GENERAL` | 6 | 6 / 0 | `attested` | Official NASA Image & Video Library human-subject provenance checks (`https://images.nasa.gov/`, noting no pixel neural detector claimed) |
 | `DELIVERY_WINDOW_VERIFY_GENERAL` | 6 | 6 / 0 | `attested` | Supplied-context dispatch slot, liftgate, dock hours, signature/PIN & SLA window checks (USPS DMM 123 ref) |
@@ -54,9 +54,9 @@
 | `FINANCIAL_DATA_GENERAL` | 20 | 20 / 0 | `attested` | SEC EDGAR XBRL CompanyFacts API (`https://data.sec.gov/api/xbrl/companyfacts/`) with stale-tag flags; US Treasury Fiscal Data average interest rates (`https://api.fiscaldata.treasury.gov/`) |
 | `FRAUD_DETECTION_GENERAL` | 8 | 8 / 0 | `attested` | BEC typosquatting, lapsed LEI, ATO velocity, duplicate invoice & card-testing risk checks (FBI/IC3 ref) |
 | `FRAUD_RISK_GENERAL` | 8 | 8 / 0 | `attested` | Forward-looking signup/session/ATO risk scoring (NIST CSF ref `https://www.nist.gov/cyberframework`) |
-| `FX_NOW_CAD` | 6 | 6 / 0 | `unverified` | Truth sources (6): Bank of Canada Valet, ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
-| `FX_NOW_EUR` | 5 | 5 / 0 | `unverified` | Truth sources (5): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
-| `FX_NOW_SEK` | 5 | 5 / 0 | `unverified` | Truth sources (5): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A |
+| `FX_NOW_CAD` | 8 | 6 / 2 | `unverified` | Truth sources (8): Bank of Canada Valet, ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
+| `FX_NOW_EUR` | 7 | 5 / 2 | `unverified` | Truth sources (7): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
+| `FX_NOW_SEK` | 8 | 5 / 3 | `unverified` | Truth sources (8): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
 | `GAME_RESULT_GENERAL` | 15 | 15 / 0 | `attested` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) completed EPL, NHL, NFL, LaLiga & Bundesliga finals |
 | `GAS_PRICE_GENERAL` | 12 | 12 / 0 | `attested` | Blockscout ETH v2 stats, publicnode EVM RPC `eth_gasPrice` (Ethereum, Arbitrum, Base, Optimism, Polygon, BSC, Avalanche) & mempool.space BTC fees |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 8 | 8 / 0 | `attested` | 0-based offset verified spelling/homophone/agreement error detection (Merriam-Webster ref) |
@@ -136,7 +136,7 @@
 | `WALLET_BALANCE_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | Multi-chain EVM `eth_getBalance` RPC checks (`ethereum`, `base`, `optimism` via `publicnode.com`) |
 | `WAREHOUSE_INVENTORY_GENERAL` | 8 | 8 / 0 | `attested` | Fulfilment ATP, days-of-cover, reorder point, reserve/backorder & cold-room expiry arithmetic |
 | `WASH_TRADING_DETECTION_GENERAL` | 6 | 6 / 0 | `attested` | Closed-loop circular transfer & self-trade heuristics (SEC Enforcement ref `https://www.sec.gov/about/divisions-offices/division-enforcement`) |
-| `WEATHER_CHECK_TEMPERATURE` | 5 | 5 / 0 | `unverified` | Truth sources (5): MET Norway, Bright Sky (DWD), wttr.in, Open-Meteo, NWS station observations |
+| `WEATHER_CHECK_TEMPERATURE` | 6 | 5 / 1 | `unverified` | Truth sources (6): MET Norway, Bright Sky (DWD), wttr.in, Open-Meteo, NWS station observations, 7Timer! Civil |
 | `WEATHER_FORECAST_GENERAL` | 14 | 14 / 0 | `attested` | Open-Meteo 48-hour daily forecast API (`https://api.open-meteo.com/v1/forecast`) — 14 cities |
 | `WEATHER_FORECAST_VERIFY_GENERAL` | 12 | 12 / 0 | `attested` | Open-Meteo observed past-day verification (12 cities: close hits vs busted forecasts) |
 | `WEB_SEARCH_GENERAL` | 12 | 12 / 0 | `attested` | Live GitHub REST API top-starred active repository snapshots (2026-12-19) |
@@ -168,7 +168,7 @@ During Phase 6, four additional stuck `2/3` media-verification intents received 
 
 ## Deterministic & Hybrid Truth Sources Active in Epoch 229 (12 intents)
 
-All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6).
+All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1).
 
 ## Intentionally Uncovered Canonical Intents (8 / 136)
 
@@ -187,5 +187,5 @@ Rather than submitting fabricated telemetry, private reservations, or synthetic 
 
 ## Excluded / Rejected Rows Disclosure
 
-- **52 `near_duplicate` rejections** occurred strictly in the earliest Phase 1 upload batches (`2026-12-19T16:59Z`–`17:13Z`) before prompt-template diversification. All **1136 consecutive rows** uploaded afterward (Phase 2, truth-source waves 3 & 4, Phase 3, Phase 4, Phase 5, Phase 6 incl. `SHIP_RATE_ETA_GENERAL`, Phase 7 thin-intent boosts, truth-source wave 5, and Phase 8 Mission 16-18 edge cases) recorded **0 rejections and 0 duplicates**.
+- **52 `near_duplicate` rejections** occurred strictly in the earliest Phase 1 upload batches (`2026-12-19T16:59Z`–`17:13Z`) before prompt-template diversification. All **1150 consecutive rows** uploaded afterward (Phase 2, truth-source waves 3 & 4, Phase 3, Phase 4, Phase 5, Phase 6 incl. `SHIP_RATE_ETA_GENERAL`, Phase 7 thin-intent boosts, truth-source wave 5, Phase 8 Mission 16-18 edge cases, and truth-source wave 6) recorded **0 rejections and 0 duplicates**.
 - **4 `source_url_rejected` truth-source rows** came from a single mutable CDN descriptor (`fx_fawaz_cdn.yaml` using `@latest`), excluded from this repository.

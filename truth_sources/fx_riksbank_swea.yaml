@@ -1,0 +1,43 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-sveriges-riksbank-swea
+protocol: generic
+name: Sveriges Riksbank SWEA FX Reference API
+description: Official public no-key daily Swedish krona (SEK) reference exchange rates from Sweden's central bank.
+base_url: https://api.riksbank.se
+auth:
+  type: none
+endpoints:
+  - path: /swea/v1/Observations/Latest/SEKUSDPMI
+    external_path: /swea/v1/Observations/Latest/SEKUSDPMI
+    method: GET
+    description: Latest official Riksbank daily SEK per 1 USD fixing (SEKUSDPMI).
+    intents:
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+  - path: /swea/v1/Observations/Latest/SEKEURPMI
+    external_path: /swea/v1/Observations/Latest/SEKEURPMI
+    method: GET
+    description: Latest official Riksbank daily SEK per 1 EUR fixing (SEKEURPMI).
+    intents:
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+  - path: /swea/v1/Observations/Latest/SEKCADPMI
+    external_path: /swea/v1/Observations/Latest/SEKCADPMI
+    method: GET
+    description: Latest official Riksbank daily SEK per 1 CAD fixing (SEKCADPMI).
+    intents:
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

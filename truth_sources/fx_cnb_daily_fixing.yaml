@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cnb-daily-fx-fixing
+protocol: generic
+name: Czech National Bank (CNB) Daily FX Fixing
+description: Official public no-key daily foreign exchange fixing table published by Ceska narodni banka (CZK base for cross rates).
+base_url: https://www.cnb.cz
+auth:
+  type: none
+endpoints:
+  - path: /en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/daily.txt
+    external_path: /en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/daily.txt
+    method: GET
+    description: Daily CNB reference fixing including USD, EUR, CAD, and SEK rates against CZK.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

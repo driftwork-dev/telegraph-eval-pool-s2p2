@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-github-advisories-rest
+protocol: generic
+name: GitHub Global Security Advisories API
+description: Public no-key GitHub Advisory Database REST endpoint returning GHSA/CVE severity, CVSS scores, and vector strings.
+base_url: https://api.github.com
+auth:
+  type: none
+endpoints:
+  - path: /advisories
+    external_path: /advisories
+    method: GET
+    description: Query global security advisories by CVE ID for severity, CVSS vector, score, and affected ranges.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      query:
+        required:
+          - name: cve_id
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE identifier (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

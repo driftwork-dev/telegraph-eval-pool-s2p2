@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-enisa-euvd-api
+protocol: generic
+name: ENISA European Vulnerability Database (EUVD)
+description: Official public no-key EU cybersecurity agency (ENISA) vulnerability search API with CVSS base scores and versions.
+base_url: https://euvdservices.enisa.europa.eu
+auth:
+  type: none
+endpoints:
+  - path: /api/search
+    external_path: /api/search
+    method: GET
+    description: Search ENISA EUVD records by CVE or keyword returning EUVD ID, CVSS baseScore, baseScoreVersion, and publication date.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      query:
+        required:
+          - name: text
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: CVE identifier or search text (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

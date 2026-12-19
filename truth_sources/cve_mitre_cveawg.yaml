@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-mitre-cveawg-v5
+protocol: generic
+name: MITRE CVE Program AWG Official Record API
+description: Official public no-key CVE Record v5.1 JSON endpoint operated by the CVE Program (MITRE AWG).
+base_url: https://cveawg.mitre.org
+auth:
+  type: none
+endpoints:
+  - path: /api/cve/CVE-2021-44228
+    external_path: /api/cve/{cve_id}
+    method: GET
+    description: Retrieve authoritative CVE v5.1 JSON metadata, CNA CVSS metrics, and references by CVE identifier.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      path:
+        required:
+          - name: cve_id
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE identifier (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS
