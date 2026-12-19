@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-met-norway-forecast
+protocol: generic
+name: MET Norway Locationforecast 2.0
+description: Official public no-key global weather forecast API from the Norwegian Meteorological Institute.
+base_url: https://api.met.no
+auth:
+  type: none
+endpoints:
+  - path: /weatherapi/locationforecast/2.0/compact
+    external_path: /weatherapi/locationforecast/2.0/compact
+    method: GET
+    description: Current and forecast air temperature in Celsius for latitude and longitude coordinates.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required:
+          - name: lat
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Latitude in decimal degrees.
+          - name: lon
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Longitude in decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

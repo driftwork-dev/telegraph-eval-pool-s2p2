@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-binance-spot-price
+protocol: generic
+name: Binance Public Spot Price API
+description: Public no-key cryptocurrency ticker price endpoint from Binance.
+base_url: https://api.binance.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/ticker/price
+    external_path: /api/v3/ticker/price
+    method: GET
+    description: Latest spot price for a trading pair symbol (e.g. BTCUSDT, ETHUSDT, SOLUSDT).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Uppercase symbol pair (e.g. BTCUSDT).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

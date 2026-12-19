@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-yahoo-finance-chart
+protocol: generic
+name: Yahoo Finance Public v8 Chart API
+description: Public no-key US equity quote metadata and regularMarketPrice from Yahoo Finance chart API.
+base_url: https://query1.finance.yahoo.com
+auth:
+  type: none
+endpoints:
+  - path: /v8/finance/chart/AAPL
+    external_path: /v8/finance/chart/{symbol}?range=1d&interval=1d
+    method: GET
+    description: Latest regular market price, currency, exchange, and previous close for a US equity ticker.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Uppercase US equity ticker symbol (e.g. AAPL, MSFT).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-qualys-ssllabs-v3
+protocol: generic
+name: Qualys SSL Labs API v3
+description: Public no-key TLS/SSL certificate and protocol grading endpoint (cached analysis).
+base_url: https://api.ssllabs.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/analyze
+    external_path: /api/v3/analyze?fromCache=on
+    method: GET
+    description: Cached TLS certificate chain, protocol support, and grade for a public hostname.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: host
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Public DNS hostname to inspect.
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-gemini-pubticker
+protocol: generic
+name: Gemini Public Ticker API
+description: Public no-key cryptocurrency spot USD ticker from Gemini exchange.
+base_url: https://api.gemini.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/pubticker/btcusd
+    external_path: /v1/pubticker/{symbol}
+    method: GET
+    description: Last traded, bid, ask, and volume spot USD price for a crypto symbol (e.g. btcusd, ethusd).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Lowercase symbol pair (e.g. btcusd, ethusd).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

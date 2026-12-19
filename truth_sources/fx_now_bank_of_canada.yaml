@@ -1,0 +1,28 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bank-of-canada-valet
+protocol: generic
+name: Bank of Canada Valet API
+description: Official public no-key daily USD/CAD reference exchange rate from the Bank of Canada Valet API.
+base_url: https://www.bankofcanada.ca
+auth:
+  type: none
+endpoints:
+  - path: /valet/observations/FXUSDCAD/json
+    external_path: /valet/observations/FXUSDCAD/json?recent=1
+    method: GET
+    description: Latest official Bank of Canada daily USD to CAD exchange rate observation.
+    intents:
+      - FX_NOW_CAD
+    params:
+      query:
+        optional:
+          - name: recent
+            type: number
+            intents:
+              - FX_NOW_CAD
+            description: Number of most recent daily observations to return.
+semantics:
+  supported_intents:
+    - FX_NOW_CAD

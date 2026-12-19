@@ -1,0 +1,59 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-ecb-sdw-exr
+protocol: generic
+name: European Central Bank Data Portal (SDMX EXR)
+description: Official public no-key ECB daily reference foreign exchange rates via SDMX JSON API.
+base_url: https://data-api.ecb.europa.eu
+auth:
+  type: none
+endpoints:
+  - path: /service/data/EXR/D.USD.EUR.SP00.A
+    external_path: /service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1&format=jsondata
+    method: GET
+    description: Latest official ECB daily USD/EUR reference exchange rate.
+    intents:
+      - FX_NOW_EUR
+    params:
+      query:
+        optional:
+          - name: lastNObservations
+            type: number
+            intents: ['FX_NOW_EUR']
+            description: Number of latest daily observations.
+          - name: format
+            type: string
+            intents: ['FX_NOW_EUR']
+            description: Response format (jsondata).
+  - path: /service/data/EXR/D.USD.CAD.SP00.A
+    external_path: /service/data/EXR/D.USD.CAD.SP00.A?lastNObservations=1&format=jsondata
+    method: GET
+    description: Latest official ECB daily USD/CAD reference exchange rate.
+    intents:
+      - FX_NOW_CAD
+    params:
+      query:
+        optional:
+          - name: lastNObservations
+            type: number
+            intents: ['FX_NOW_CAD']
+            description: Number of latest daily observations.
+  - path: /service/data/EXR/D.USD.SEK.SP00.A
+    external_path: /service/data/EXR/D.USD.SEK.SP00.A?lastNObservations=1&format=jsondata
+    method: GET
+    description: Latest official ECB daily USD/SEK reference exchange rate.
+    intents:
+      - FX_NOW_SEK
+    params:
+      query:
+        optional:
+          - name: lastNObservations
+            type: number
+            intents: ['FX_NOW_SEK']
+            description: Number of latest daily observations.
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK

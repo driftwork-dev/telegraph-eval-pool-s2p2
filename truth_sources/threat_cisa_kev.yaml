@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cisa-kev-threat-intel
+protocol: generic
+name: CISA Known Exploited Vulnerabilities Feed
+description: Official public no-key US CISA feed of actively exploited vulnerability indicators.
+base_url: https://www.cisa.gov
+auth:
+  type: none
+endpoints:
+  - path: /sites/default/files/feeds/known_exploited_vulnerabilities.json
+    external_path: /sites/default/files/feeds/known_exploited_vulnerabilities.json
+    method: GET
+    description: Authoritative exploited vulnerability indicator catalog from CISA.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

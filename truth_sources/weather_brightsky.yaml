@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-brightsky-dwd
+protocol: generic
+name: Bright Sky (DWD Open Weather Data)
+description: Free public no-key JSON API wrapping Deutscher Wetterdienst station observations.
+base_url: https://api.brightsky.dev
+auth:
+  type: none
+endpoints:
+  - path: /current_weather
+    external_path: /current_weather
+    method: GET
+    description: Current measured air temperature in Celsius from the nearest DWD weather station.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required:
+          - name: lat
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Latitude in decimal degrees.
+          - name: lon
+            type: number
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Longitude in decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

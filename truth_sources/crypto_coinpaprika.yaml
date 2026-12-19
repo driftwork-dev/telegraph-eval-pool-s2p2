@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coinpaprika-ticker
+protocol: generic
+name: Coinpaprika Public Tickers API
+description: Independent public no-key cryptocurrency USD market price aggregator.
+base_url: https://api.coinpaprika.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/tickers/btc-bitcoin
+    external_path: /v1/tickers/{coin_id}
+    method: GET
+    description: Spot USD price, market cap, and 24h change for a Coinpaprika coin id (e.g. btc-bitcoin, eth-ethereum).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: coin_id
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Coinpaprika coin identifier (e.g. btc-bitcoin).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-wttr-in-json
+protocol: generic
+name: wttr.in Public Weather JSON
+description: Public no-key global current weather temperature endpoint returning Celsius and Fahrenheit.
+base_url: https://wttr.in
+auth:
+  type: none
+endpoints:
+  - path: /Berlin
+    external_path: /{city}?format=j1
+    method: GET
+    description: Current temperature and weather observation in JSON format for a city name.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: city
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: City name (URL encoded).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

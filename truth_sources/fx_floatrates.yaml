@@ -1,0 +1,29 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-floatrates-usd
+protocol: generic
+name: FloatRates Daily USD JSON Feed
+description: Independent public no-key daily USD foreign exchange reference rates feed.
+base_url: https://www.floatrates.com
+auth:
+  type: none
+endpoints:
+  - path: /daily/usd.json
+    external_path: /daily/usd.json
+    method: GET
+    description: Daily USD exchange rates and inverse rates for EUR, CAD, SEK, and major currencies.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

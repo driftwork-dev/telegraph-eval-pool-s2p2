@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bitstamp-ticker
+protocol: generic
+name: Bitstamp Public Ticker API
+description: Public no-key cryptocurrency spot USD market ticker from Bitstamp exchange.
+base_url: https://www.bitstamp.net
+auth:
+  type: none
+endpoints:
+  - path: /api/v2/ticker/btcusd/
+    external_path: /api/v2/ticker/{pair}/
+    method: GET
+    description: Real-time last, bid, ask, and VWAP spot USD price for a crypto pair (e.g. btcusd, ethusd, solusd).
+    intents:
+      - CRYPTO_PRICE_USD
+    params:
+      path:
+        required:
+          - name: pair
+            type: string
+            intents: ['CRYPTO_PRICE_USD']
+            description: Lowercase pair code (e.g. btcusd, ethusd).
+semantics:
+  supported_intents:
+    - CRYPTO_PRICE_USD

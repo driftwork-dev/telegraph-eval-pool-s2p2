@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cisa-kev-catalog
+protocol: generic
+name: CISA Known Exploited Vulnerabilities Catalog
+description: Official public no-key US CISA JSON feed of actively exploited CVEs with due dates and ransomware flags.
+base_url: https://www.cisa.gov
+auth:
+  type: none
+endpoints:
+  - path: /sites/default/files/feeds/known_exploited_vulnerabilities.json
+    external_path: /sites/default/files/feeds/known_exploited_vulnerabilities.json
+    method: GET
+    description: Authoritative catalog of Known Exploited Vulnerabilities keyed by cveID.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

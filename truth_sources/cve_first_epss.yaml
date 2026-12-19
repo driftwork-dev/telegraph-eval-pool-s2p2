@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-first-epss
+protocol: generic
+name: FIRST EPSS Exploitation Probability API
+description: Official public no-key FIRST EPSS score and percentile lookup for CVE identifiers.
+base_url: https://api.first.org
+auth:
+  type: none
+endpoints:
+  - path: /data/v1/epss
+    external_path: /data/v1/epss
+    method: GET
+    description: Returns EPSS probability score and percentile for a canonical CVE identifier.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      query:
+        required:
+          - name: cve
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE identifier (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

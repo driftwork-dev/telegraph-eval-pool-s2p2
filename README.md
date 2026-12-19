@@ -1,0 +1,34 @@
+# Telegraph Season II · Part 2 — Evaluation Pool Material (Track 03)
+
+Independently curated and live-API-verified **Evaluation Pool Material** submitted by `driftwork-dev` (`0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`) for the [Telegraph Hackathon — Season II · Part 2](https://anjoman.ai/dashboard/hackathon/season-2/part-2) (**Track 03: Evaluation Pool Material**).
+
+- **License:** Apache-2.0
+- **Network:** Ethereum Sepolia (`chain_id: 11155111`)
+- **Missions Covered:**
+  - **Mission 16 — Business & Commerce** (`telegraphprotocol/bounties#266`)
+  - **Mission 17 — Healthcare & Life Sciences** (`telegraphprotocol/bounties#267`)
+  - **Mission 18 — Science & Engineering** (`telegraphprotocol/bounties#268`)
+- **Verified Live Total:** **285 admitted rows across 28 canonical intents** (265 `attested` preference pairs with reference `truth` + 20 admitted public no-key `truth_source` rows across 9 deterministic/hybrid intents).
+- **Live Devnode Verification:**
+  [`GET /api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`](https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d)
+
+## What is in this repository
+
+- `INVENTORY.md` — per-intent admitted row counts, provenance classes, primary source APIs, and the 7 stuck `2/3` pools unlocked by this contributor.
+- `inventory/admitted_manifest.json` — machine-readable manifest of every admitted `row_hash` and `case_id` (zero raw evaluation prompts/answers published).
+- `truth_sources/*.yaml` — 15 no-key public HTTPS `truth_source` descriptors (all passing devnode validation).
+- `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
+- `tests/test_truth_sources.py` — unit & negative security tests.
+
+## Reproduce Checks
+
+```bash
+python3 scripts/validate_truth_sources.py
+python3 -m unittest discover -s tests -v
+```
+
+## Privacy & Integrity
+
+- No private keys, credentials, or raw evaluation prompts/answers/reference `truth` texts are published here.
+- Every factual preference pair was grounded in live HTTPS responses retrieved on `2026-12-19` from official public APIs (GLEIF, Brønnøysund, ARES, PRH, SEC EDGAR, ClinicalTrials.gov v2, OpenFDA, Europe PMC, PubChem, UniProt, CISA KEV, FIRST EPSS, NIST NVD) and standards documentation (MITRE CWE, IETF RFCs, MDN, US DOT, EU261).
+- All 4 rejected `source_url_rejected` truth-source rows were from a single mutable CDN descriptor (`fx_fawaz_cdn.yaml` using `@latest`), which is excluded from this repository.
