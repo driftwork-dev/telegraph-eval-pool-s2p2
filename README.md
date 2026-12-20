@@ -25,6 +25,8 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
 - `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
 - `tests/test_truth_sources.py` — unit & negative security tests.
 - `evidence/mcp_evidence.md` — redacted Telegraph MCP v2.4.3 stdio outputs, Epoch 228 rankings, and live Mission 16 receipt evidence.
+- `evidence/live_probe_report.md` — live HTTP audit across all 141 `truth_source` YAML descriptors (**140/141 HTTP 200**, **0 dead 404/410**).
+- `evidence/missions_breakdown.md` — exact row & intent breakdown across Missions 16 (`#266`), 17 (`#267`), and 18 (`#268`).
 
 ## Reproduce Checks
 
