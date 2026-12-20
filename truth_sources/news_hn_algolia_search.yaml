@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-hn-algolia-search
+protocol: generic
+name: Hacker News Algolia Search API
+description: Public no-key Algolia search index over Hacker News stories returning titles, URLs, points, timestamps, and authors.
+base_url: https://hn.algolia.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/search?tags=front_page&hitsPerPage=5
+    external_path: /api/v1/search
+    method: GET
+    description: Search Hacker News front-page stories and technology news items in JSON.
+    intents:
+      - NEWS_SEARCH_GENERAL
+    params:
+      query:
+        optional:
+          - name: tags
+            type: string
+            intents: ['NEWS_SEARCH_GENERAL']
+            description: Tag filter (front_page, story).
+          - name: hitsPerPage
+            type: integer
+            intents: ['NEWS_SEARCH_GENERAL']
+            description: Maximum results per page.
+semantics:
+  supported_intents:
+    - NEWS_SEARCH_GENERAL

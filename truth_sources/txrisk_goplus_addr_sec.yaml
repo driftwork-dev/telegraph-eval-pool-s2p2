@@ -1,0 +1,33 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-goplus-address-security
+protocol: generic
+name: GoPlus Address Security Risk API
+description: Public no-key GoPlus Security API flagging wallet addresses for phishing, cybercrime, money laundering, sanctions, darkweb, and mixer associations.
+base_url: https://api.gopluslabs.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/address_security/0x8589427373D6D84E98730D7795D8f6f8731FDA16?chain_id=1
+    external_path: /api/v1/address_security/{address}
+    method: GET
+    description: Assess on-chain transaction risk flags for a wallet address.
+    intents:
+      - TRANSACTION_RISK_GENERAL
+    params:
+      path:
+        required:
+          - name: address
+            type: string
+            intents: ['TRANSACTION_RISK_GENERAL']
+            description: EVM wallet address.
+      query:
+        required:
+          - name: chain_id
+            type: string
+            intents: ['TRANSACTION_RISK_GENERAL']
+            description: EVM chain ID (1 for Ethereum).
+semantics:
+  supported_intents:
+    - TRANSACTION_RISK_GENERAL

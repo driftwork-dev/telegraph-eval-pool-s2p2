@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-hn-firebase-topstories
+protocol: generic
+name: Hacker News Top Stories Firebase API
+description: Official public no-key Hacker News Firebase JSON API returning the ranked list of current front-page story IDs.
+base_url: https://hacker-news.firebaseio.com
+auth:
+  type: none
+endpoints:
+  - path: /v0/topstories.json
+    external_path: /v0/topstories.json
+    method: GET
+    description: Retrieve ordered IDs of up to 500 top Hacker News stories.
+    intents:
+      - NEWS_HEADLINES_GENERAL
+semantics:
+  supported_intents:
+    - NEWS_HEADLINES_GENERAL

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-telegraph-github-bounties
+protocol: generic
+name: Telegraph Protocol Bounties Repository API
+description: Official public no-key GitHub REST API endpoint for the telegraphprotocol/bounties repository metadata, default branch, license, and activity timestamps.
+base_url: https://api.github.com
+auth:
+  type: none
+endpoints:
+  - path: /repos/telegraphprotocol/bounties
+    external_path: /repos/telegraphprotocol/{repo}
+    method: GET
+    description: Retrieve official Telegraph Protocol repository metadata in JSON.
+    intents:
+      - TELEGRAPH_KNOWLEDGE_GENERAL
+    params:
+      path:
+        required:
+          - name: repo
+            type: string
+            intents: ['TELEGRAPH_KNOWLEDGE_GENERAL']
+            description: Telegraph repository name (e.g. bounties).
+semantics:
+  supported_intents:
+    - TELEGRAPH_KNOWLEDGE_GENERAL

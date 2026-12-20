@@ -1,0 +1,36 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-stackexchange-title-search
+protocol: generic
+name: Stack Exchange Title Search API
+description: Official public no-key Stack Exchange search endpoint returning matching developer web pages, URLs, titles, view counts, and scores.
+base_url: https://api.stackexchange.com
+auth:
+  type: none
+endpoints:
+  - path: /2.3/search?intitle=python&site=stackoverflow&pagesize=3
+    external_path: /2.3/search
+    method: GET
+    description: Search technical Q&A pages by title keyword.
+    intents:
+      - WEB_SEARCH_GENERAL
+    params:
+      query:
+        required:
+          - name: intitle
+            type: string
+            intents: ['WEB_SEARCH_GENERAL']
+            description: Keyword to match in page title.
+          - name: site
+            type: string
+            intents: ['WEB_SEARCH_GENERAL']
+            description: Stack Exchange site slug (stackoverflow).
+        optional:
+          - name: pagesize
+            type: integer
+            intents: ['WEB_SEARCH_GENERAL']
+            description: Maximum results returned.
+semantics:
+  supported_intents:
+    - WEB_SEARCH_GENERAL

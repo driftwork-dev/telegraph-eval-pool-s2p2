@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-usgs-seismic-all-hour
+protocol: generic
+name: USGS Real-Time Earthquake GeoJSON Feed
+description: Official public no-key US Geological Survey seismic network feed returning real-time magnitude, depth, coordinates, and timestamps of detected earthquakes.
+base_url: https://earthquake.usgs.gov
+auth:
+  type: none
+endpoints:
+  - path: /earthquakes/feed/v1.0/summary/all_hour.geojson
+    external_path: /earthquakes/feed/v1.0/summary/all_hour.geojson
+    method: GET
+    description: Retrieve all global seismic telemetry events recorded in the past hour.
+    intents:
+      - SENSOR_TELEMETRY_VERIFY_GENERAL
+semantics:
+  supported_intents:
+    - SENSOR_TELEMETRY_VERIFY_GENERAL

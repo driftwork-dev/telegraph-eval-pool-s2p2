@@ -1,0 +1,35 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-google-deps-dev-v3
+protocol: generic
+name: Google Open Source Insights deps.dev API
+description: Official public no-key deps.dev v3 API returning package license, advisory keys, source repo links, and version publication metadata for code and dependency review.
+base_url: https://api.deps.dev
+auth:
+  type: none
+endpoints:
+  - path: /v3/systems/pypi/packages/requests/versions/2.32.3
+    external_path: /v3/systems/{system}/packages/{package}/versions/{version}
+    method: GET
+    description: Retrieve dependency security advisory and license verification data for a package version.
+    intents:
+      - CODE_REVIEW_GENERAL
+    params:
+      path:
+        required:
+          - name: system
+            type: string
+            intents: ['CODE_REVIEW_GENERAL']
+            description: Ecosystem name (pypi, npm, go, maven, cargo).
+          - name: package
+            type: string
+            intents: ['CODE_REVIEW_GENERAL']
+            description: Package name (e.g. requests).
+          - name: version
+            type: string
+            intents: ['CODE_REVIEW_GENERAL']
+            description: Package version (e.g. 2.32.3).
+semantics:
+  supported_intents:
+    - CODE_REVIEW_GENERAL

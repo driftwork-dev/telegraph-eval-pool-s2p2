@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nws-active-alerts
+protocol: generic
+name: US National Weather Service Active Alerts API
+description: Official public no-key NWS GeoJSON API returning active severe weather watches, warnings, and advisories with severity, certainty, and affected areas.
+base_url: https://api.weather.gov
+auth:
+  type: none
+endpoints:
+  - path: /alerts/active?status=actual&severity=Severe
+    external_path: /alerts/active
+    method: GET
+    description: Retrieve active severe weather alerts in GeoJSON format.
+    intents:
+      - STORM_ALERT_GENERAL
+    params:
+      query:
+        optional:
+          - name: status
+            type: string
+            intents: ['STORM_ALERT_GENERAL']
+            description: Alert status filter (actual).
+          - name: severity
+            type: string
+            intents: ['STORM_ALERT_GENERAL']
+            description: Severity filter (Severe, Extreme, Moderate).
+semantics:
+  supported_intents:
+    - STORM_ALERT_GENERAL

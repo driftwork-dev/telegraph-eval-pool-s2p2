@@ -1,0 +1,36 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nasa-video-archive-search
+protocol: generic
+name: NASA Official Video Archive Search API
+description: Official public no-key NASA Image and Video Library API returning authenticated video metadata, nasa_id, center, creation date, and descriptions.
+base_url: https://images-api.nasa.gov
+auth:
+  type: none
+endpoints:
+  - path: /search?media_type=video&q=shuttle&page_size=2
+    external_path: /search
+    method: GET
+    description: Search official NASA video archive items for provenance verification.
+    intents:
+      - VIDEO_VERIFICATION_GENERAL
+    params:
+      query:
+        required:
+          - name: media_type
+            type: string
+            intents: ['VIDEO_VERIFICATION_GENERAL']
+            description: Media type filter (video).
+          - name: q
+            type: string
+            intents: ['VIDEO_VERIFICATION_GENERAL']
+            description: Search term.
+        optional:
+          - name: page_size
+            type: integer
+            intents: ['VIDEO_VERIFICATION_GENERAL']
+            description: Maximum results per page.
+semantics:
+  supported_intents:
+    - VIDEO_VERIFICATION_GENERAL

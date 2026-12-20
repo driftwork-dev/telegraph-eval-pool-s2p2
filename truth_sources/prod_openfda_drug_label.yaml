@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-openfda-drug-label
+protocol: generic
+name: US FDA OpenFDA Drug Label API
+description: Official public no-key US Food and Drug Administration API returning authorized drug labeling, NDC identifiers, manufacturer, and active ingredient data.
+base_url: https://api.fda.gov
+auth:
+  type: none
+endpoints:
+  - path: /drug/label.json?limit=1
+    external_path: /drug/label.json
+    method: GET
+    description: Retrieve structured FDA-approved drug product label records.
+    intents:
+      - PRODUCT_AUTHENTICITY_GENERAL
+    params:
+      query:
+        optional:
+          - name: limit
+            type: integer
+            intents: ['PRODUCT_AUTHENTICITY_GENERAL']
+            description: Maximum records to return.
+semantics:
+  supported_intents:
+    - PRODUCT_AUTHENTICITY_GENERAL

@@ -1,0 +1,40 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nih-pubmed-esearch
+protocol: generic
+name: NIH NCBI PubMed E-utilities API
+description: Official public no-key US National Library of Medicine PubMed search endpoint returning matching biomedical article PMIDs and query translations.
+base_url: https://eutils.ncbi.nlm.nih.gov
+auth:
+  type: none
+endpoints:
+  - path: /entrez/eutils/esearch.fcgi?db=pubmed&term=crispr&retmode=json&retmax=3
+    external_path: /entrez/eutils/esearch.fcgi
+    method: GET
+    description: Search PubMed biomedical literature and retrieve matching PMIDs in JSON.
+    intents:
+      - RESEARCH_SYNTHESIS_GENERAL
+    params:
+      query:
+        required:
+          - name: db
+            type: string
+            intents: ['RESEARCH_SYNTHESIS_GENERAL']
+            description: Database name (pubmed).
+          - name: term
+            type: string
+            intents: ['RESEARCH_SYNTHESIS_GENERAL']
+            description: Search query term.
+          - name: retmode
+            type: string
+            intents: ['RESEARCH_SYNTHESIS_GENERAL']
+            description: Response format (json).
+        optional:
+          - name: retmax
+            type: integer
+            intents: ['RESEARCH_SYNTHESIS_GENERAL']
+            description: Maximum PMIDs returned.
+semantics:
+  supported_intents:
+    - RESEARCH_SYNTHESIS_GENERAL

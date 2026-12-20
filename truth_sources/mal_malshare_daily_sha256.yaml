@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-malshare-daily-sha256
+protocol: generic
+name: MalShare Daily Malware SHA-256 Feed
+description: Public no-key daily plain-text feed of malware sample SHA-256 digests published by MalShare.com.
+base_url: https://malshare.com
+auth:
+  type: none
+endpoints:
+  - path: /daily/malshare.current.sha256.txt
+    external_path: /daily/malshare.current.sha256.txt
+    method: GET
+    description: Retrieve the current daily SHA-256 hash list of collected malware samples.
+    intents:
+      - MALWARE_DETECTION_HASH
+semantics:
+  supported_intents:
+    - MALWARE_DETECTION_HASH

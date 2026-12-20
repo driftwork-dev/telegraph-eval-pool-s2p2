@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nasa-epic-earth-imagery
+protocol: generic
+name: NASA EPIC Earth Polychromatic Imaging API
+description: Official public no-key NASA DSCOVR EPIC API returning metadata, coordinates, sun/earth attitude quaternions, and timestamps for full-disc Earth satellite imagery.
+base_url: https://epic.gsfc.nasa.gov
+auth:
+  type: none
+endpoints:
+  - path: /api/natural
+    external_path: /api/natural
+    method: GET
+    description: Retrieve metadata for the most recent natural-color full-disc Earth satellite images.
+    intents:
+      - SATELLITE_IMAGERY_ANALYSIS_GENERAL
+semantics:
+  supported_intents:
+    - SATELLITE_IMAGERY_ANALYSIS_GENERAL

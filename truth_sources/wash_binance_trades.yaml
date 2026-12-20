@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-binance-recent-trades
+protocol: generic
+name: Binance Public Recent Trades Tape API
+description: Public no-key Binance spot market trade tape returning individual trade prices, quantities, timestamps, and buyer-maker flags for anomaly and wash-trading analysis.
+base_url: https://api.binance.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/trades?symbol=BTCUSDT&limit=5
+    external_path: /api/v3/trades
+    method: GET
+    description: Retrieve recent spot market trades for a trading pair.
+    intents:
+      - WASH_TRADING_DETECTION_GENERAL
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['WASH_TRADING_DETECTION_GENERAL']
+            description: Spot market pair symbol (e.g. BTCUSDT).
+        optional:
+          - name: limit
+            type: integer
+            intents: ['WASH_TRADING_DETECTION_GENERAL']
+            description: Number of recent trades.
+semantics:
+  supported_intents:
+    - WASH_TRADING_DETECTION_GENERAL

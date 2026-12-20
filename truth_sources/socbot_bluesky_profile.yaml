@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-bluesky-actor-profile
+protocol: generic
+name: Bluesky Public Actor Profile API
+description: Official public no-key AT Protocol Bluesky API returning handle, DID, creation timestamp, followers/follows/posts counts, and verification labels.
+base_url: https://public.api.bsky.app
+auth:
+  type: none
+endpoints:
+  - path: /xrpc/app.bsky.actor.getProfile?actor=bsky.app
+    external_path: /xrpc/app.bsky.actor.getProfile
+    method: GET
+    description: Retrieve public social account profile metrics and creation date.
+    intents:
+      - SOCIAL_BOT_DETECTION_GENERAL
+    params:
+      query:
+        required:
+          - name: actor
+            type: string
+            intents: ['SOCIAL_BOT_DETECTION_GENERAL']
+            description: Bluesky handle or DID (e.g. bsky.app).
+semantics:
+  supported_intents:
+    - SOCIAL_BOT_DETECTION_GENERAL

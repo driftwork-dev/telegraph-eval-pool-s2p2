@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-brreg-entity-registry
+protocol: generic
+name: Brønnøysundregistrene Entity Registry API
+description: Official public no-key Norwegian Business Registry API returning legal organization number, entity name, status, address, and registration date.
+base_url: https://data.brreg.no
+auth:
+  type: none
+endpoints:
+  - path: /enhetsregisteret/api/enheter/923609016
+    external_path: /enhetsregisteret/api/enheter/{orgnr}
+    method: GET
+    description: Retrieve official legal entity registration record by organization number.
+    intents:
+      - VENDOR_VERIFY_GENERAL
+    params:
+      path:
+        required:
+          - name: orgnr
+            type: string
+            intents: ['VENDOR_VERIFY_GENERAL']
+            description: 9-digit Norwegian organization number (e.g. 923609016).
+semantics:
+  supported_intents:
+    - VENDOR_VERIFY_GENERAL

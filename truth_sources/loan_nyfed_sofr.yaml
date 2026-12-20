@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nyfed-sofr-benchmark
+protocol: generic
+name: Federal Reserve Bank of New York SOFR API
+description: Official public no-key NY Fed reference rates API returning Secured Overnight Financing Rate (SOFR) benchmark percentages, percentiles, and volumes.
+base_url: https://markets.newyorkfed.org
+auth:
+  type: none
+endpoints:
+  - path: /api/rates/secured/sofr/last/5.json
+    external_path: /api/rates/secured/sofr/last/5.json
+    method: GET
+    description: Retrieve the latest 5 published SOFR benchmark interest rate observations.
+    intents:
+      - LOAN_INTEREST_RATE_QUOTE_GENERAL
+semantics:
+  supported_intents:
+    - LOAN_INTEREST_RATE_QUOTE_GENERAL

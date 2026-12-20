@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-openssf-scorecard-api
+protocol: generic
+name: OpenSSF Scorecard Repository Quality API
+description: Official public no-key OpenSSF Scorecard API returning automated check-by-check execution quality scores, aggregate score, and CI/test/maintenance evidence for open-source repositories.
+base_url: https://api.securityscorecards.dev
+auth:
+  type: none
+endpoints:
+  - path: /projects/github.com/ossf/scorecard
+    external_path: /projects/github.com/{owner}/{repo}
+    method: GET
+    description: Retrieve latest automated OpenSSF Scorecard quality assessment and per-check scores for a GitHub repository.
+    intents:
+      - TASK_EXECUTION_QUALITY_GENERAL
+    params:
+      path:
+        required:
+          - name: owner
+            type: string
+            intents: ['TASK_EXECUTION_QUALITY_GENERAL']
+            description: GitHub repository owner or organization (e.g. ossf).
+          - name: repo
+            type: string
+            intents: ['TASK_EXECUTION_QUALITY_GENERAL']
+            description: GitHub repository name (e.g. scorecard).
+semantics:
+  supported_intents:
+    - TASK_EXECUTION_QUALITY_GENERAL

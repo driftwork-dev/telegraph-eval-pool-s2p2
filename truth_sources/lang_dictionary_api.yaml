@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-free-dictionary-api
+protocol: generic
+name: Free Dictionary API
+description: Public no-key lexical API returning headword definitions, phonetics, parts of speech, synonyms, and usage examples in JSON.
+base_url: https://api.dictionaryapi.dev
+auth:
+  type: none
+endpoints:
+  - path: /api/v2/entries/en/hello
+    external_path: /api/v2/entries/{lang}/{word}
+    method: GET
+    description: Retrieve lexical definitions and usage context for a word.
+    intents:
+      - LANGUAGE_TRANSLATION_GENERAL
+    params:
+      path:
+        required:
+          - name: lang
+            type: string
+            intents: ['LANGUAGE_TRANSLATION_GENERAL']
+            description: Language code (e.g. en).
+          - name: word
+            type: string
+            intents: ['LANGUAGE_TRANSLATION_GENERAL']
+            description: Word to look up (e.g. hello).
+semantics:
+  supported_intents:
+    - LANGUAGE_TRANSLATION_GENERAL

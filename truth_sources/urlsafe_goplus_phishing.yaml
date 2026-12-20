@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-goplus-phishing-site
+protocol: generic
+name: GoPlus Phishing Site Check API
+description: Public no-key GoPlus Security API classifying whether a website URL is flagged as a phishing site with related contract security flags.
+base_url: https://api.gopluslabs.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/phishing_site?url=https://example.com
+    external_path: /api/v1/phishing_site
+    method: GET
+    description: Check whether a URL is classified as a phishing site.
+    intents:
+      - URL_SAFE_GENERAL
+    params:
+      query:
+        required:
+          - name: url
+            type: string
+            intents: ['URL_SAFE_GENERAL']
+            description: Target URL to evaluate.
+semantics:
+  supported_intents:
+    - URL_SAFE_GENERAL

@@ -156,3 +156,48 @@ Notes:
 | `xchain_mempool_tip.yaml` | `truth-mempool-btc-tip-height` | **200** | 0.21 | `CROSS_CHAIN_STATE_VERIFY_GENERAL` | plain GET |
 | `yield_frax_sfrxeth_summary.yaml` | `truth-frax-frxeth-yield-summary` | **200** | 1.43 | `CRYPTO_YIELD_RATE_GENERAL` | plain GET |
 | `yield_lido_steth_apr.yaml` | `truth-lido-steth-apr` | **200** | 0.33 | `CRYPTO_YIELD_RATE_GENERAL` | plain GET |
+
+
+## Wave TS11–TS13 Extension (2026-12-20T06:03:38Z)
+
+All **37 / 37 (100.0%)** newly added no-key HTTPS `truth_source` descriptors (9 TS11 + 15 TS12 + 13 TS13) returned **live HTTP 200 OK** with `Go-http-client/2.0` and passed local schema/SSRF validation (`178 / 178` total valid YAMLs across `68` unique canonical intents).
+
+| File | Intent | Endpoint |
+|---|---|---|
+| `audit_goplus_token_sec.yaml` | `SMART_CONTRACT_AUDIT_GENERAL` | `https://api.gopluslabs.io/api/v1/token_security/1?contract_addresses=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48` |
+| `codegen_pypi_metadata.yaml` | `CODE_GENERATION_GENERAL` | `https://pypi.org/pypi/requests/json` |
+| `coderev_deps_dev.yaml` | `CODE_REVIEW_GENERAL` | `https://api.deps.dev/v3/systems/pypi/packages/requests/versions/2.32.3` |
+| `docauth_crossref_doi.yaml` | `DOCUMENT_AUTHENTICITY_GENERAL` | `https://api.crossref.org/works/10.1038/nature12373` |
+| `imgver_nasa_images.yaml` | `IMAGE_VERIFICATION_GENERAL` | `https://images-api.nasa.gov/search?nasa_id=PIA12235` |
+| `lang_dictionary_api.yaml` | `LANGUAGE_TRANSLATION_GENERAL` | `https://api.dictionaryapi.dev/api/v2/entries/en/hello` |
+| `loan_nyfed_sofr.yaml` | `LOAN_INTEREST_RATE_QUOTE_GENERAL` | `https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json` |
+| `mal_botvrij_sha256.yaml` | `MALWARE_DETECTION_HASH` | `https://www.botvrij.eu/data/ioclist.sha256.raw` |
+| `mal_malshare_daily_sha256.yaml` | `MALWARE_DETECTION_HASH` | `https://malshare.com/daily/malshare.current.sha256.txt` |
+| `mediauth_nasa_epic_enhanced.yaml` | `MEDIA_AUTHENTICITY_CHECK_GENERAL` | `https://epic.gsfc.nasa.gov/api/enhanced` |
+| `news_hn_algolia_search.yaml` | `NEWS_SEARCH_GENERAL` | `https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=5` |
+| `news_hn_topstories.yaml` | `NEWS_HEADLINES_GENERAL` | `https://hacker-news.firebaseio.com/v0/topstories.json` |
+| `prod_openfda_drug_label.yaml` | `PRODUCT_AUTHENTICITY_GENERAL` | `https://api.fda.gov/drug/label.json?limit=1` |
+| `qa_stackexchange_top.yaml` | `QUESTION_ANSWERING_GENERAL` | `https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&site=stackoverflow&pagesize=3` |
+| `regver_github_ci_runs.yaml` | `REGRESSION_VERIFY_GENERAL` | `https://api.github.com/repos/python/cpython/actions/runs?per_page=3` |
+| `research_crossref_works.yaml` | `RESEARCH_QUERY_GENERAL` | `https://api.crossref.org/works?query=machine+learning&rows=2` |
+| `research_pubmed_esearch.yaml` | `RESEARCH_SYNTHESIS_GENERAL` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=crispr&retmode=json&retmax=3` |
+| `route_binance_depth.yaml` | `OPTIMAL_EXECUTION_ROUTE_GENERAL` | `https://api.binance.com/api/v3/depth?symbol=BTCUSDT&limit=5` |
+| `sat_nasa_epic.yaml` | `SATELLITE_IMAGERY_ANALYSIS_GENERAL` | `https://epic.gsfc.nasa.gov/api/natural` |
+| `secrev_first_epss.yaml` | `SECURITY_REVIEW_GENERAL` | `https://api.first.org/data/v1/epss?cve=CVE-2024-3094` |
+| `sensor_usgs_earthquakes.yaml` | `SENSOR_TELEMETRY_VERIFY_GENERAL` | `https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson` |
+| `socbot_bluesky_profile.yaml` | `SOCIAL_BOT_DETECTION_GENERAL` | `https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=bsky.app` |
+| `ssl_dnssb_caa.yaml` | `SSL_VERIFICATION_CERT` | `https://doh.sb/dns-query?name=example.com&type=CAA` |
+| `ssl_doh360_caa.yaml` | `SSL_VERIFICATION_CERT` | `https://doh.360.cn/resolve?name=example.com&type=257` |
+| `ssl_google_ct_logs.yaml` | `SSL_VERIFICATION_CERT` | `https://www.gstatic.com/ct/log_list/v3/log_list.json` |
+| `ssl_mozilla_tls_guidelines.yaml` | `SSL_VERIFICATION_CERT` | `https://ssl-config.mozilla.org/guidelines/latest.json` |
+| `stock_cnbc_quote.yaml` | `STOCK_PRICE_US_EQUITY` | `https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=AAPL&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json` |
+| `storm_nws_alerts.yaml` | `STORM_ALERT_GENERAL` | `https://api.weather.gov/alerts/active?status=actual&severity=Severe` |
+| `taskq_openssf_scorecard.yaml` | `TASK_EXECUTION_QUALITY_GENERAL` | `https://api.securityscorecards.dev/projects/github.com/ossf/scorecard` |
+| `telegraph_github_bounties.yaml` | `TELEGRAPH_KNOWLEDGE_GENERAL` | `https://api.github.com/repos/telegraphprotocol/bounties` |
+| `txrisk_goplus_addr_sec.yaml` | `TRANSACTION_RISK_GENERAL` | `https://api.gopluslabs.io/api/v1/address_security/0x8589427373D6D84E98730D7795D8f6f8731FDA16?chain_id=1` |
+| `url_botvrij_ioc.yaml` | `URL_SCAN_VERDICT` | `https://www.botvrij.eu/data/ioclist.url.raw` |
+| `urlsafe_goplus_phishing.yaml` | `URL_SAFE_GENERAL` | `https://api.gopluslabs.io/api/v1/phishing_site?url=https://example.com` |
+| `vendor_brreg_no.yaml` | `VENDOR_VERIFY_GENERAL` | `https://data.brreg.no/enhetsregisteret/api/enheter/923609016` |
+| `vidver_nasa_video_search.yaml` | `VIDEO_VERIFICATION_GENERAL` | `https://images-api.nasa.gov/search?media_type=video&q=shuttle&page_size=2` |
+| `wash_binance_trades.yaml` | `WASH_TRADING_DETECTION_GENERAL` | `https://api.binance.com/api/v3/trades?symbol=BTCUSDT&limit=5` |
+| `websearch_stackexchange.yaml` | `WEB_SEARCH_GENERAL` | `https://api.stackexchange.com/2.3/search?intitle=python&site=stackoverflow&pagesize=3` |

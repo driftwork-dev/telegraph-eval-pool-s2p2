@@ -1,0 +1,33 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-goplus-token-security
+protocol: generic
+name: GoPlus Token Smart Contract Security API
+description: Public no-key GoPlus Security API returning smart contract audit flags including mintable, proxy, honeypot, blacklist, ownership, and tax checks.
+base_url: https://api.gopluslabs.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/token_security/1?contract_addresses=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+    external_path: /api/v1/token_security/{chain_id}
+    method: GET
+    description: Retrieve smart contract risk and security flags for an ERC-20 token address.
+    intents:
+      - SMART_CONTRACT_AUDIT_GENERAL
+    params:
+      path:
+        required:
+          - name: chain_id
+            type: string
+            intents: ['SMART_CONTRACT_AUDIT_GENERAL']
+            description: EVM chain ID (1 for Ethereum mainnet).
+      query:
+        required:
+          - name: contract_addresses
+            type: string
+            intents: ['SMART_CONTRACT_AUDIT_GENERAL']
+            description: Token contract address.
+semantics:
+  supported_intents:
+    - SMART_CONTRACT_AUDIT_GENERAL

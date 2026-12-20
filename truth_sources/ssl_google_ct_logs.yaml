@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-google-ct-log-list-v3
+protocol: generic
+name: Chrome Certificate Transparency Log List v3
+description: Official public no-key Google/Chrome Certificate Transparency v3 log list JSON specifying trusted CT log operators, public keys, states, and URLs for SCT verification.
+base_url: https://www.gstatic.com
+auth:
+  type: none
+endpoints:
+  - path: /ct/log_list/v3/log_list.json
+    external_path: /ct/log_list/v3/log_list.json
+    method: GET
+    description: Fetch the current trusted Certificate Transparency v3 log list.
+    intents:
+      - SSL_VERIFICATION_CERT
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

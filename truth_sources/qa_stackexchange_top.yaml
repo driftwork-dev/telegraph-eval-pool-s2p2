@@ -1,0 +1,40 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-stackexchange-top-questions
+protocol: generic
+name: Stack Exchange Questions API
+description: Official public no-key Stack Exchange API returning highly voted technical Q&A titles, tags, answer counts, scores, and accepted answer IDs.
+base_url: https://api.stackexchange.com
+auth:
+  type: none
+endpoints:
+  - path: /2.3/questions?order=desc&sort=votes&site=stackoverflow&pagesize=3
+    external_path: /2.3/questions
+    method: GET
+    description: Retrieve top-voted Q&A threads with accepted answer indicators.
+    intents:
+      - QUESTION_ANSWERING_GENERAL
+    params:
+      query:
+        required:
+          - name: site
+            type: string
+            intents: ['QUESTION_ANSWERING_GENERAL']
+            description: Stack Exchange site slug (stackoverflow).
+        optional:
+          - name: order
+            type: string
+            intents: ['QUESTION_ANSWERING_GENERAL']
+            description: Sort direction (desc).
+          - name: sort
+            type: string
+            intents: ['QUESTION_ANSWERING_GENERAL']
+            description: Sort field (votes, activity).
+          - name: pagesize
+            type: integer
+            intents: ['QUESTION_ANSWERING_GENERAL']
+            description: Maximum items returned.
+semantics:
+  supported_intents:
+    - QUESTION_ANSWERING_GENERAL

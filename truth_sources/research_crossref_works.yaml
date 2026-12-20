@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-crossref-works-api
+protocol: generic
+name: Crossref Works Bibliographic API
+description: Official public no-key Crossref REST API returning peer-reviewed scholarly metadata, DOIs, authors, journals, and citation counts.
+base_url: https://api.crossref.org
+auth:
+  type: none
+endpoints:
+  - path: /works?query=machine+learning&rows=2
+    external_path: /works
+    method: GET
+    description: Query scholarly publications and DOI metadata.
+    intents:
+      - RESEARCH_QUERY_GENERAL
+    params:
+      query:
+        required:
+          - name: query
+            type: string
+            intents: ['RESEARCH_QUERY_GENERAL']
+            description: Search query string.
+        optional:
+          - name: rows
+            type: integer
+            intents: ['RESEARCH_QUERY_GENERAL']
+            description: Number of results to return.
+semantics:
+  supported_intents:
+    - RESEARCH_QUERY_GENERAL

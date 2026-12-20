@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-mozilla-tls-guidelines
+protocol: generic
+name: Mozilla Server Side TLS Configuration Guidelines
+description: Official public no-key Mozilla SSL/TLS configuration guidelines JSON defining modern, intermediate, and old TLS protocol versions, cipher suites, and certificate requirements.
+base_url: https://ssl-config.mozilla.org
+auth:
+  type: none
+endpoints:
+  - path: /guidelines/latest.json
+    external_path: /guidelines/latest.json
+    method: GET
+    description: Retrieve the latest Mozilla TLS protocol and cipher suite baseline configuration.
+    intents:
+      - SSL_VERIFICATION_CERT
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

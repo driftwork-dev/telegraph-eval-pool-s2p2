@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-dnssb-doh-caa
+protocol: generic
+name: DNS.SB DoH CAA Certificate Authorization API
+description: Public no-key DNS-over-HTTPS JSON endpoint returning CAA (Certificate Authority Authorization) records controlling which CAs may issue TLS certificates for a domain.
+base_url: https://doh.sb
+auth:
+  type: none
+endpoints:
+  - path: /dns-query?name=example.com&type=CAA
+    external_path: /dns-query
+    method: GET
+    description: Query CAA records for a hostname in DNS-JSON format.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Domain name to query (e.g. example.com).
+          - name: type
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: DNS record type (CAA).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

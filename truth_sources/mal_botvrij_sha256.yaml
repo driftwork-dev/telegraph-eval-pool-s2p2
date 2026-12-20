@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-botvrij-sha256-ioclist
+protocol: generic
+name: Botvrij.eu Malware SHA-256 IOC Feed
+description: Public no-key curated malware file SHA-256 hash indicator feed maintained by Botvrij.eu for malware hash detection verification.
+base_url: https://www.botvrij.eu
+auth:
+  type: none
+endpoints:
+  - path: /data/ioclist.sha256.raw
+    external_path: /data/ioclist.sha256.raw
+    method: GET
+    description: Retrieve raw list of curated malicious SHA-256 file hashes.
+    intents:
+      - MALWARE_DETECTION_HASH
+semantics:
+  supported_intents:
+    - MALWARE_DETECTION_HASH

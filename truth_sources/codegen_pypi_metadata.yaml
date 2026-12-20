@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-pypi-package-metadata
+protocol: generic
+name: PyPI Package Metadata JSON API
+description: Official public no-key Python Package Index API returning package version, requires_python, dependencies, license, and release file SHA-256 digests.
+base_url: https://pypi.org
+auth:
+  type: none
+endpoints:
+  - path: /pypi/requests/json
+    external_path: /pypi/{package}/json
+    method: GET
+    description: Retrieve current package version, compatibility, and dependency metadata from PyPI.
+    intents:
+      - CODE_GENERATION_GENERAL
+    params:
+      path:
+        required:
+          - name: package
+            type: string
+            intents: ['CODE_GENERATION_GENERAL']
+            description: PyPI distribution name (e.g. requests).
+semantics:
+  supported_intents:
+    - CODE_GENERATION_GENERAL

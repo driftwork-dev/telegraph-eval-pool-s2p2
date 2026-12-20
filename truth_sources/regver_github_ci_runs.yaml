@@ -1,0 +1,37 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-github-cpython-ci-runs
+protocol: generic
+name: GitHub Actions CPython CI Runs API
+description: Official public no-key GitHub REST API exposing recent CPython CI workflow run conclusions, commit SHAs, branch names, and statuses for regression checks.
+base_url: https://api.github.com
+auth:
+  type: none
+endpoints:
+  - path: /repos/python/cpython/actions/runs?per_page=3
+    external_path: /repos/{owner}/{repo}/actions/runs
+    method: GET
+    description: Retrieve recent CI test suite workflow runs and pass/fail conclusions.
+    intents:
+      - REGRESSION_VERIFY_GENERAL
+    params:
+      path:
+        required:
+          - name: owner
+            type: string
+            intents: ['REGRESSION_VERIFY_GENERAL']
+            description: Repository owner (e.g. python).
+          - name: repo
+            type: string
+            intents: ['REGRESSION_VERIFY_GENERAL']
+            description: Repository name (e.g. cpython).
+      query:
+        optional:
+          - name: per_page
+            type: integer
+            intents: ['REGRESSION_VERIFY_GENERAL']
+            description: Number of workflow runs to return.
+semantics:
+  supported_intents:
+    - REGRESSION_VERIFY_GENERAL

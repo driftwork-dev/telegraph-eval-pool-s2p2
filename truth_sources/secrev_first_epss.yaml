@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-first-epss-security-review
+protocol: generic
+name: FIRST EPSS Exploit Prediction Scoring API
+description: Official public no-key FIRST.org Exploit Prediction Scoring System API returning daily exploitation probability and percentile for a CVE.
+base_url: https://api.first.org
+auth:
+  type: none
+endpoints:
+  - path: /data/v1/epss?cve=CVE-2024-3094
+    external_path: /data/v1/epss
+    method: GET
+    description: Retrieve EPSS exploit probability score and percentile for a CVE identifier.
+    intents:
+      - SECURITY_REVIEW_GENERAL
+    params:
+      query:
+        required:
+          - name: cve
+            type: string
+            intents: ['SECURITY_REVIEW_GENERAL']
+            description: Canonical CVE ID (e.g. CVE-2024-3094).
+semantics:
+  supported_intents:
+    - SECURITY_REVIEW_GENERAL

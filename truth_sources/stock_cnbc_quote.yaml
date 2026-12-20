@@ -1,0 +1,51 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cnbc-us-equity-quote
+protocol: generic
+name: CNBC US Equity Quote Webservice
+description: Public no-key CNBC JSON quote endpoint returning US equity last trade price, symbol, exchange, change status, and timestamp.
+base_url: https://quote.cnbc.com
+auth:
+  type: none
+endpoints:
+  - path: /quote-html-webservice/restQuote/symbolType/symbol?symbols=AAPL&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json
+    external_path: /quote-html-webservice/restQuote/symbolType/symbol
+    method: GET
+    description: Retrieve structured US equity quote JSON for one or more ticker symbols.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      query:
+        required:
+          - name: symbols
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: US equity ticker symbol (e.g. AAPL).
+          - name: requestMethod
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Request method flag (itv).
+          - name: noform
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Omit HTML form metadata (1).
+          - name: partnerId
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Public webservice partner identifier (2).
+          - name: fund
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Include fund quote fields (1).
+          - name: exthrs
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Include extended-hours quote fields (1).
+          - name: output
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Response format (json).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

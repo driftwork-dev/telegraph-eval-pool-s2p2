@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nasa-image-library-search
+protocol: generic
+name: NASA Image and Video Library API
+description: Official public no-key NASA media catalog API returning authentic nasa_id, title, center, creation date, and description for provenance verification.
+base_url: https://images-api.nasa.gov
+auth:
+  type: none
+endpoints:
+  - path: /search?nasa_id=PIA12235
+    external_path: /search
+    method: GET
+    description: Look up official NASA media asset provenance metadata by nasa_id.
+    intents:
+      - IMAGE_VERIFICATION_GENERAL
+    params:
+      query:
+        required:
+          - name: nasa_id
+            type: string
+            intents: ['IMAGE_VERIFICATION_GENERAL']
+            description: Canonical NASA catalog identifier (e.g. PIA12235).
+semantics:
+  supported_intents:
+    - IMAGE_VERIFICATION_GENERAL

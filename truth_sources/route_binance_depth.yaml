@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-binance-orderbook-depth
+protocol: generic
+name: Binance Spot Order Book Depth API
+description: Public no-key Binance spot L2 order book snapshot returning live bid/ask price levels and quantities for execution routing and slippage estimation.
+base_url: https://api.binance.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v3/depth?symbol=BTCUSDT&limit=5
+    external_path: /api/v3/depth
+    method: GET
+    description: Retrieve current L2 order book bid/ask depth for a trading pair.
+    intents:
+      - OPTIMAL_EXECUTION_ROUTE_GENERAL
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['OPTIMAL_EXECUTION_ROUTE_GENERAL']
+            description: Spot pair symbol (e.g. BTCUSDT).
+        optional:
+          - name: limit
+            type: integer
+            intents: ['OPTIMAL_EXECUTION_ROUTE_GENERAL']
+            description: Number of price levels per side.
+semantics:
+  supported_intents:
+    - OPTIMAL_EXECUTION_ROUTE_GENERAL

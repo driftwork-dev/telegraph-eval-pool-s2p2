@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-botvrij-url-ioclist
+protocol: generic
+name: Botvrij.eu Malicious URL IOC Feed
+description: Public no-key curated malicious URL indicator feed maintained by Botvrij.eu (CERT/MISP ecosystem) for URL threat verdict verification.
+base_url: https://www.botvrij.eu
+auth:
+  type: none
+endpoints:
+  - path: /data/ioclist.url.raw
+    external_path: /data/ioclist.url.raw
+    method: GET
+    description: Retrieve raw list of curated malicious URLs.
+    intents:
+      - URL_SCAN_VERDICT
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

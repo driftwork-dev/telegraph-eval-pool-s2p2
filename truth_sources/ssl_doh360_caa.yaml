@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-doh360-caa
+protocol: generic
+name: 360 DoH CAA Record Resolver
+description: Public no-key DNS-over-HTTPS JSON resolver returning DNS type 257 (CAA) certificate issuance authorization records for TLS verification cross-checks.
+base_url: https://doh.360.cn
+auth:
+  type: none
+endpoints:
+  - path: /resolve?name=example.com&type=257
+    external_path: /resolve
+    method: GET
+    description: Resolve CAA (type 257) records for a domain in JSON format.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Domain name to inspect (e.g. example.com).
+          - name: type
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Numeric DNS record type (257 for CAA).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

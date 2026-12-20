@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-crossref-doi-authenticity
+protocol: generic
+name: Crossref DOI Provenance Lookup API
+description: Official public no-key Crossref REST API verifying canonical publication DOI provenance, publisher, authors, ISSN, and publication date.
+base_url: https://api.crossref.org
+auth:
+  type: none
+endpoints:
+  - path: /works/10.1038/nature12373
+    external_path: /works/{doi}
+    method: GET
+    description: Verify authentic bibliographic record for a specific DOI.
+    intents:
+      - DOCUMENT_AUTHENTICITY_GENERAL
+    params:
+      path:
+        required:
+          - name: doi
+            type: string
+            intents: ['DOCUMENT_AUTHENTICITY_GENERAL']
+            description: Digital Object Identifier (e.g. 10.1038/nature12373).
+semantics:
+  supported_intents:
+    - DOCUMENT_AUTHENTICITY_GENERAL

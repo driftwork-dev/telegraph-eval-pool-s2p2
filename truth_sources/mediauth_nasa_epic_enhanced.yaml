@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nasa-epic-enhanced-media
+protocol: generic
+name: NASA EPIC Enhanced Imagery Provenance API
+description: Official public no-key NASA DSCOVR EPIC enhanced imagery metadata feed providing authenticated satellite image identifiers, timestamps, and sun/earth coordinates.
+base_url: https://epic.gsfc.nasa.gov
+auth:
+  type: none
+endpoints:
+  - path: /api/enhanced
+    external_path: /api/enhanced
+    method: GET
+    description: Retrieve authenticated enhanced-color satellite image provenance records.
+    intents:
+      - MEDIA_AUTHENTICITY_CHECK_GENERAL
+semantics:
+  supported_intents:
+    - MEDIA_AUTHENTICITY_CHECK_GENERAL
