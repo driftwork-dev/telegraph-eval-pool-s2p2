@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-shodan-internetdb-ports
+protocol: generic
+name: Shodan InternetDB Open-Port Audit API
+description: Free public no-key passive IP inventory returning exposed TCP/UDP ports, hostnames, CPE fingerprints, and known CVEs.
+base_url: https://internetdb.shodan.io
+auth:
+  type: none
+endpoints:
+  - path: /1.1.1.1
+    external_path: /{ip}
+    method: GET
+    description: Look up passively observed open ports, services, and CVEs for a public IPv4 address.
+    intents:
+      - PORT_SCAN_AUDIT_GENERAL
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['PORT_SCAN_AUDIT_GENERAL']
+            description: Public IPv4 address.
+semantics:
+  supported_intents:
+    - PORT_SCAN_AUDIT_GENERAL

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-gleif-lei-registry
+protocol: generic
+name: GLEIF Global LEI Index API
+description: Official public no-key Legal Entity Identifier registry returning legal names, jurisdictions, addresses, and entity status.
+base_url: https://api.gleif.org
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/lei-records/5493001KJTIIGC8Y1R12
+    external_path: /api/v1/lei-records/{lei}
+    method: GET
+    description: Verify corporate legal identity, registration status, and jurisdiction by 20-character LEI code.
+    intents:
+      - B2B_IDENTITY_ENRICHMENT_GENERAL
+    params:
+      path:
+        required:
+          - name: lei
+            type: string
+            intents: ['B2B_IDENTITY_ENRICHMENT_GENERAL']
+            description: 20-character ISO 17442 LEI identifier.
+semantics:
+  supported_intents:
+    - B2B_IDENTITY_ENRICHMENT_GENERAL

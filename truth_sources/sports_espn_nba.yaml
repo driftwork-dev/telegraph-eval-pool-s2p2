@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-espn-nba-scoreboard
+protocol: generic
+name: ESPN Public NBA Scoreboard API
+description: Public no-key sports scoreboard endpoint returning live and final NBA game scores, teams, clocks, and completion status.
+base_url: https://site.api.espn.com
+auth:
+  type: none
+endpoints:
+  - path: /apis/site/v2/sports/basketball/nba/scoreboard
+    external_path: /apis/site/v2/sports/basketball/nba/scoreboard
+    method: GET
+    description: Retrieve current and recently completed NBA game scores and box-score status.
+    intents:
+      - SPORTS_SCORE_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - SPORTS_SCORE_GENERAL

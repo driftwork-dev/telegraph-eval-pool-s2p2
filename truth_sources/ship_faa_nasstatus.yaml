@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-faa-nasstatus-delays
+protocol: generic
+name: FAA National Airspace System Airport Status Feed
+description: Official public no-key US FAA feed reporting active airport ground stops, delays, and air-cargo hub disruptions.
+base_url: https://nasstatus.faa.gov
+auth:
+  type: none
+endpoints:
+  - path: /api/airport-status-information
+    external_path: /api/airport-status-information
+    method: GET
+    description: Retrieve live US airport ground delay programs, closures, and update timestamp.
+    intents:
+      - SHIPMENT_DELAY_RISK_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - SHIPMENT_DELAY_RISK_GENERAL

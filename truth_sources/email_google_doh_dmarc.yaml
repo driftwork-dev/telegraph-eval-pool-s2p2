@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-google-doh-dmarc-txt
+protocol: generic
+name: Google DNS-over-HTTPS DMARC/SPF Lookup
+description: Official public no-key JSON DNS resolver verifying TXT records for DMARC (_dmarc.domain) and SPF email authentication policies.
+base_url: https://dns.google
+auth:
+  type: none
+endpoints:
+  - path: /resolve
+    external_path: /resolve?type=TXT
+    method: GET
+    description: Resolve TXT records for DMARC/SPF authentication verification of a mail domain.
+    intents:
+      - EMAIL_SECURITY_GENERAL
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['EMAIL_SECURITY_GENERAL']
+            description: DNS domain or _dmarc.<domain> hostname.
+semantics:
+  supported_intents:
+    - EMAIL_SECURITY_GENERAL

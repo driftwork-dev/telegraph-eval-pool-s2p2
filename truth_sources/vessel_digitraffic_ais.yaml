@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-digitraffic-finland-ais
+protocol: generic
+name: Digitraffic Finland Public Maritime AIS API
+description: Official public no-key Finnish maritime authority GeoJSON feed reporting vessel MMSI, position, SOG, COG, heading, and navStat.
+base_url: https://meri.digitraffic.fi
+auth:
+  type: none
+endpoints:
+  - path: /api/ais/v1/locations
+    external_path: /api/ais/v1/locations?from=0
+    method: GET
+    description: Retrieve recent Baltic/Nordic vessel AIS position and kinematic telemetry snapshots.
+    intents:
+      - VESSEL_TELEMETRY_VERIFY_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - VESSEL_TELEMETRY_VERIFY_GENERAL

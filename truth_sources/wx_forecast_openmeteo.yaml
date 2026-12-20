@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-open-meteo-hourly-forecast
+protocol: generic
+name: Open-Meteo Hourly Weather Forecast API
+description: Free public no-key numerical weather prediction API returning hourly 2m temperature forecasts for lat/lon coordinates.
+base_url: https://api.open-meteo.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/forecast
+    external_path: /v1/forecast?hourly=temperature_2m&forecast_days=1
+    method: GET
+    description: Retrieve 24-hour hourly temperature_2m forecast (Celsius) for latitude and longitude coordinates.
+    intents:
+      - WEATHER_FORECAST_GENERAL
+    params:
+      query:
+        required:
+          - name: latitude
+            type: number
+            intents: ['WEATHER_FORECAST_GENERAL']
+            description: Latitude in decimal degrees.
+          - name: longitude
+            type: number
+            intents: ['WEATHER_FORECAST_GENERAL']
+            description: Longitude in decimal degrees.
+semantics:
+  supported_intents:
+    - WEATHER_FORECAST_GENERAL

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-wikidata-entitydata-json
+protocol: generic
+name: Wikidata EntityData Structured Facts API
+description: Official public no-key Wikimedia knowledge-graph endpoint returning versioned entity claims, statements, and reference qualifiers.
+base_url: https://www.wikidata.org
+auth:
+  type: none
+endpoints:
+  - path: /wiki/Special:EntityData/Q42.json
+    external_path: /wiki/Special:EntityData/{qid}.json
+    method: GET
+    description: Fetch structured Wikidata JSON claims and references for a Q-identifier entity.
+    intents:
+      - FACT_CHECK_GENERAL
+    params:
+      path:
+        required:
+          - name: qid
+            type: string
+            intents: ['FACT_CHECK_GENERAL']
+            description: Wikidata entity ID (e.g. Q42).
+semantics:
+  supported_intents:
+    - FACT_CHECK_GENERAL

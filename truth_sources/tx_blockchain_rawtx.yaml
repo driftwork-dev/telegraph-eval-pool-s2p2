@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-blockchain-info-rawtx
+protocol: generic
+name: Blockchain.info Bitcoin Transaction Lookup API
+description: Public no-key Bitcoin transaction endpoint returning inputs, outputs, values, block height, and confirmation status.
+base_url: https://blockchain.info
+auth:
+  type: none
+endpoints:
+  - path: /rawtx/b6f6991d03df0e2e04dafffcd6bc418aac66049e2cd74b80f14ac86db1e3f0da
+    external_path: /rawtx/{tx_hash}
+    method: GET
+    description: Verify Bitcoin transaction inputs, output addresses, satoshi amounts, and block inclusion by txid.
+    intents:
+      - CRYPTO_TRANSFER_VERIFY_GENERAL
+    params:
+      path:
+        required:
+          - name: tx_hash
+            type: string
+            intents: ['CRYPTO_TRANSFER_VERIFY_GENERAL']
+            description: 64-hex Bitcoin transaction hash.
+semantics:
+  supported_intents:
+    - CRYPTO_TRANSFER_VERIFY_GENERAL

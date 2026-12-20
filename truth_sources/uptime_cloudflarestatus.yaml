@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cloudflare-statuspage-uptime
+protocol: generic
+name: Cloudflare Statuspage Uptime API
+description: Official public no-key Statuspage v2 endpoint reporting global edge operational indicator and updated timestamp.
+base_url: https://www.cloudflarestatus.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v2/status.json
+    external_path: /api/v2/status.json
+    method: GET
+    description: Retrieve current Cloudflare uptime indicator and incident status description.
+    intents:
+      - SERVER_UPTIME_MONITOR_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - SERVER_UPTIME_MONITOR_GENERAL

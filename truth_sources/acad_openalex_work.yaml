@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-openalex-works-api
+protocol: generic
+name: OpenAlex Scholarly Works API
+description: Open public no-key bibliographic catalog returning DOIs, titles, authorships, citation counts, and open-access status.
+base_url: https://api.openalex.org
+auth:
+  type: none
+endpoints:
+  - path: /works/W2741809807
+    external_path: /works/{work_id}
+    method: GET
+    description: Retrieve structured scholarly publication metadata by OpenAlex Work ID or DOI.
+    intents:
+      - ACADEMIC_SEARCH_GENERAL
+    params:
+      path:
+        required:
+          - name: work_id
+            type: string
+            intents: ['ACADEMIC_SEARCH_GENERAL']
+            description: OpenAlex work ID (e.g. W2741809807).
+semantics:
+  supported_intents:
+    - ACADEMIC_SEARCH_GENERAL

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-sans-isc-ip-reputation
+protocol: generic
+name: SANS ISC DShield IP Reputation API
+description: Official public no-key SANS Internet Storm Center sensor feed reporting attack counts, reports, and ASN abuse metadata per IPv4.
+base_url: https://isc.sans.edu
+auth:
+  type: none
+endpoints:
+  - path: /api/ip/1.1.1.1
+    external_path: /api/ip/{ip}?json
+    method: GET
+    description: Query DShield honeypot report count, attack volume, and abuse contact for an IPv4 address.
+    intents:
+      - THREAT_IP_REPUTATION_GENERAL
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['THREAT_IP_REPUTATION_GENERAL']
+            description: Public IPv4 address.
+semantics:
+  supported_intents:
+    - THREAT_IP_REPUTATION_GENERAL

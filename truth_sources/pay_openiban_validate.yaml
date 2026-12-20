@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-openiban-mod97-validator
+protocol: generic
+name: OpenIBAN Structural & BIC Validator API
+description: Free public no-key IBAN ISO 13616 MOD-97 checksum validator returning bank name, bank code, and BIC metadata.
+base_url: https://openiban.com
+auth:
+  type: none
+endpoints:
+  - path: /validate/DE89370400440532013000
+    external_path: /validate/{iban}?getBIC=true
+    method: GET
+    description: Validate IBAN MOD-97 check digit and resolve bank directory BIC data.
+    intents:
+      - PAYMENT_METHOD_VERIFY_GENERAL
+    params:
+      path:
+        required:
+          - name: iban
+            type: string
+            intents: ['PAYMENT_METHOD_VERIFY_GENERAL']
+            description: International Bank Account Number without spaces.
+semantics:
+  supported_intents:
+    - PAYMENT_METHOD_VERIFY_GENERAL

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-usgs-earthquake-geojson
+protocol: generic
+name: USGS Earthquake Hazards GeoJSON Feed
+description: Official public no-key US Geological Survey feed resolving M4.5+ seismic events with magnitude, coordinates, and UTC timestamps.
+base_url: https://earthquake.usgs.gov
+auth:
+  type: none
+endpoints:
+  - path: /earthquakes/feed/v1.0/summary/4.5_day.geojson
+    external_path: /earthquakes/feed/v1.0/summary/4.5_day.geojson
+    method: GET
+    description: Retrieve verified past-24h M4.5+ earthquake events in GeoJSON format.
+    intents:
+      - EVENT_OUTCOME_RESOLUTION_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - EVENT_OUTCOME_RESOLUTION_GENERAL

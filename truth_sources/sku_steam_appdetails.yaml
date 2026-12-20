@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-steam-store-appdetails
+protocol: generic
+name: Steam Store Public Product Availability API
+description: Official public no-key storefront endpoint returning catalog SKU metadata, pricing, release status, and regional availability.
+base_url: https://store.steampowered.com
+auth:
+  type: none
+endpoints:
+  - path: /api/appdetails
+    external_path: /api/appdetails
+    method: GET
+    description: Look up public product listing details and release/purchase status by numeric App ID.
+    intents:
+      - SKU_IN_STOCK_GENERAL
+    params:
+      query:
+        required:
+          - name: appids
+            type: string
+            intents: ['SKU_IN_STOCK_GENERAL']
+            description: Numeric Steam catalog App ID (e.g. 1675200).
+semantics:
+  supported_intents:
+    - SKU_IN_STOCK_GENERAL

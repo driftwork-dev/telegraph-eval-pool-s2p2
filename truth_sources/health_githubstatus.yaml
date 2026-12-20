@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-github-statuspage-api
+protocol: generic
+name: GitHub Statuspage Health API
+description: Official public no-key Statuspage v2 endpoint reporting operational indicator and update timestamp for GitHub APIs.
+base_url: https://www.githubstatus.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v2/status.json
+    external_path: /api/v2/status.json
+    method: GET
+    description: Retrieve current GitHub service health indicator and status description.
+    intents:
+      - API_HEALTH_CHECK_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - API_HEALTH_CHECK_GENERAL

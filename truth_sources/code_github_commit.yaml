@@ -1,0 +1,35 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-github-commit-patch-api
+protocol: generic
+name: GitHub Public Commits Verification API
+description: Official public no-key GitHub REST API returning canonical commit SHA, parent chain, verification status, and patch metadata.
+base_url: https://api.github.com
+auth:
+  type: none
+endpoints:
+  - path: /repos/python/cpython/commits/main
+    external_path: /repos/{owner}/{repo}/commits/{ref}
+    method: GET
+    description: Inspect commit SHA, author/committer timestamps, and signature verification status for a public repository ref.
+    intents:
+      - CODE_PATCH_VERIFY_GENERAL
+    params:
+      path:
+        required:
+          - name: owner
+            type: string
+            intents: ['CODE_PATCH_VERIFY_GENERAL']
+            description: Repository owner or organization.
+          - name: repo
+            type: string
+            intents: ['CODE_PATCH_VERIFY_GENERAL']
+            description: Repository name.
+          - name: ref
+            type: string
+            intents: ['CODE_PATCH_VERIFY_GENERAL']
+            description: Commit SHA, branch, or tag reference.
+semantics:
+  supported_intents:
+    - CODE_PATCH_VERIFY_GENERAL
