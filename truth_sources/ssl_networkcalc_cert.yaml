@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-networkcalc-tls-cert
+protocol: generic
+name: NetworkCalc TLS Certificate Inspector API
+description: Free public no-key TLS certificate inspection API returning issuer, subject, SANs, and validity window dates.
+base_url: https://networkcalc.com
+auth:
+  type: none
+endpoints:
+  - path: /api/security/certificate/example.com
+    external_path: /api/security/certificate/{hostname}
+    method: GET
+    description: Inspect live HTTPS TLS certificate metadata (issued_to, issued_by, valid_from, valid_to, alternate_names).
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      path:
+        required:
+          - name: hostname
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Public DNS hostname to inspect over port 443.
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

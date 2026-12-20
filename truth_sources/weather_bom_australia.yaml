@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-australia-bom-observations
+protocol: generic
+name: Australian Bureau of Meteorology Observations API
+description: Official public no-key Australian BoM station JSON feed returning air_temp (Celsius), humidity, and UTC observation timestamps.
+base_url: https://reg.bom.gov.au
+auth:
+  type: none
+endpoints:
+  - path: /fwo/IDN60901/IDN60901.94767.json
+    external_path: /fwo/{product}/{product}.{wmo}.json
+    method: GET
+    description: Latest official Australian Bureau of Meteorology surface weather observation JSON for a WMO station.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: product
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: BoM state product code (e.g. IDN60901 NSW, IDV60901 VIC).
+          - name: wmo
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: WMO station identifier (e.g. 94767 Sydney Airport).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

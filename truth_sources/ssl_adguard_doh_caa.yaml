@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-adguard-doh-caa
+protocol: generic
+name: AdGuard DNS-over-HTTPS CAA Lookup API
+description: Independent public no-key JSON DNS resolver verifying Certificate Authority Authorization (CAA) issuance records.
+base_url: https://dns.adguard-dns.com
+auth:
+  type: none
+endpoints:
+  - path: /resolve
+    external_path: /resolve?type=CAA
+    method: GET
+    description: Query CAA DNS records (RFC 8659) governing authorized TLS certificate issuers for a domain.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Public DNS domain name (e.g. google.com, cloudflare.com).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

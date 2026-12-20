@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-robinhood-public-quotes
+protocol: generic
+name: Robinhood Public Equity Quotes API
+description: Public no-key US equity quote endpoint returning last_trade_price, bid, ask, previous_close, and venue timestamps.
+base_url: https://api.robinhood.com
+auth:
+  type: none
+endpoints:
+  - path: /quotes/AAPL/
+    external_path: /quotes/{symbol}/
+    method: GET
+    description: Latest US equity trade price, bid/ask spread, and previous close by ticker symbol.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Uppercase US equity ticker symbol (e.g. AAPL, MSFT, NVDA).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

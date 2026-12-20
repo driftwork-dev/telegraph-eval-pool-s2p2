@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-braiins-hashrate-stats
+protocol: generic
+name: Braiins Insights Bitcoin Hashrate & Hashprice API
+description: Public no-key Bitcoin mining economics API returning hash_price, hash_value, network hashrate, and block fee share.
+base_url: https://insights.braiins.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1.0/hashrate-stats
+    external_path: /api/v1.0/hashrate-stats
+    method: GET
+    description: Retrieve current Bitcoin hashprice, hash value, estimated hashrate, and average fees per block.
+    intents:
+      - MINING_HASHPRICE_VERIFY_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - MINING_HASHPRICE_VERIFY_GENERAL

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-mempool-difficulty-adjustment
+protocol: generic
+name: mempool.space Difficulty Adjustment API
+description: Public no-key Bitcoin mempool.space endpoint returning retarget progress, difficulty change estimate, and remaining blocks.
+base_url: https://mempool.space
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/difficulty-adjustment
+    external_path: /api/v1/difficulty-adjustment
+    method: GET
+    description: Retrieve live Bitcoin difficulty retarget progress, estimated percent change, and next retarget height.
+    intents:
+      - MINING_HASHPRICE_VERIFY_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - MINING_HASHPRICE_VERIFY_GENERAL

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-opendota-pro-matches
+protocol: generic
+name: OpenDota Public Pro Match Results API
+description: Free public no-key esports match API returning completed Dota 2 pro matches with scores, duration, teams, and radiant_win.
+base_url: https://api.opendota.com
+auth:
+  type: none
+endpoints:
+  - path: /api/proMatches
+    external_path: /api/proMatches
+    method: GET
+    description: Retrieve recent completed professional Dota 2 match results including scores and winner flag.
+    intents:
+      - GAME_RESULT_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - GAME_RESULT_GENERAL

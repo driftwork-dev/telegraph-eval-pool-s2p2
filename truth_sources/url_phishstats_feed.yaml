@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-phishstats-phishing-api
+protocol: generic
+name: PhishStats Public Phishing Intelligence API
+description: Free public no-key phishing URL feed providing recent verified URLs, IP/ASN metadata, risk scores, and timestamps.
+base_url: https://api.phishstats.info
+auth:
+  type: none
+endpoints:
+  - path: /api/phishing
+    external_path: /api/phishing?_where=(score,gt,5)&_sort=-id&_size=20
+    method: GET
+    description: Retrieve latest high-confidence phishing URL detections with risk score, ASN, and redirect metadata.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

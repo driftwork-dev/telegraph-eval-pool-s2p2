@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-us-treasury-debt-to-penny
+protocol: generic
+name: US Treasury Fiscal Data Debt to the Penny API
+description: Official public no-key US Treasury Fiscal Data API reporting daily total public debt outstanding and intragovernmental holdings.
+base_url: https://api.fiscaldata.treasury.gov
+auth:
+  type: none
+endpoints:
+  - path: /services/api/fiscal_service/v2/accounting/od/debt_to_penny
+    external_path: /services/api/fiscal_service/v2/accounting/od/debt_to_penny?page%5Bsize%5D=5&sort=-record_date
+    method: GET
+    description: Retrieve the latest daily US public debt outstanding (debt_held_public_amt, intragov_hold_amt, tot_pub_debt_out_amt).
+    intents:
+      - FINANCIAL_DATA_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - FINANCIAL_DATA_GENERAL

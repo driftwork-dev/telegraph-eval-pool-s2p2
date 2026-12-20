@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-tether-transparency-reserves
+protocol: generic
+name: Tether Public Transparency Reserve Feed
+description: Official public no-key Tether transparency JSON reporting per-chain authorized, quarantined, and reserve balance figures.
+base_url: https://app.tether.to
+auth:
+  type: none
+endpoints:
+  - path: /transparency.json
+    external_path: /transparency.json
+    method: GET
+    description: Fetch latest published Tether token supply, quarantined balances, and reported reserve balances per chain.
+    intents:
+      - ASSET_RESERVE_ATTESTATION_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - ASSET_RESERVE_ATTESTATION_GENERAL

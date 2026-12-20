@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-goplus-token-holder-count
+protocol: generic
+name: GoPlus Public Token Security & Holder Count API
+description: Free public no-key ERC-20 security API returning holder_count, total_supply, top holders, and ownership metadata.
+base_url: https://api.gopluslabs.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/token_security/1
+    external_path: /api/v1/token_security/1
+    method: GET
+    description: Retrieve holder_count, total_supply, and top holder distribution for an Ethereum ERC-20 contract.
+    intents:
+      - TOKEN_HOLDER_COUNT_GENERAL
+    params:
+      query:
+        required:
+          - name: contract_addresses
+            type: string
+            intents: ['TOKEN_HOLDER_COUNT_GENERAL']
+            description: Ethereum ERC-20 contract address.
+semantics:
+  supported_intents:
+    - TOKEN_HOLDER_COUNT_GENERAL

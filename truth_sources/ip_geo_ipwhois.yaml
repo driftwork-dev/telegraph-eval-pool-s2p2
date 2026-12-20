@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-ipwho-is-geolocation
+protocol: generic
+name: ipwho.is Public IP Geolocation API
+description: Free public no-key IP geolocation JSON API returning country, city, coordinates, timezone, and ASN/ISP metadata.
+base_url: https://ipwho.is
+auth:
+  type: none
+endpoints:
+  - path: /8.8.8.8
+    external_path: /{ip}
+    method: GET
+    description: Resolve geolocation (country, city, latitude, longitude) and ASN connection info for a public IP address.
+    intents:
+      - IP_GEOLOCATION_GENERAL
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['IP_GEOLOCATION_GENERAL']
+            description: Public IPv4 or IPv6 address.
+semantics:
+  supported_intents:
+    - IP_GEOLOCATION_GENERAL

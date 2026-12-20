@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-sanctions-network-postgrest
+protocol: generic
+name: Sanctions.network Public Multi-List API
+description: Free public no-key PostgREST API indexing OFAC and SECO sanctioned entities, individuals, aliases, and source IDs.
+base_url: https://api.sanctions.network
+auth:
+  type: none
+endpoints:
+  - path: /sanctions
+    external_path: /sanctions?limit=10
+    method: GET
+    description: Query structured sanctions records filtered by source list (e.g. source=eq.ofac or source=eq.seco).
+    intents:
+      - SANCTIONS_SCREENING_MATCH_GENERAL
+    params:
+      query:
+        required:
+          - name: source
+            type: string
+            intents: ['SANCTIONS_SCREENING_MATCH_GENERAL']
+            description: PostgREST filter such as eq.ofac or eq.seco.
+semantics:
+  supported_intents:
+    - SANCTIONS_SCREENING_MATCH_GENERAL

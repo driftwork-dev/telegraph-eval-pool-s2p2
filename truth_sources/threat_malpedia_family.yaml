@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-fraunhofer-malpedia-family
+protocol: generic
+name: Fraunhofer FKIE Malpedia Family API
+description: Public no-key malware family encyclopedia returning canonical family names, aliases, and curated threat intelligence references.
+base_url: https://malpedia.caad.fkie.fraunhofer.de
+auth:
+  type: none
+endpoints:
+  - path: /api/get/family/win.cobalt_strike
+    external_path: /api/get/family/{family}
+    method: GET
+    description: Fetch structured threat intelligence references and aliases for a Malpedia malware family identifier.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+    params:
+      path:
+        required:
+          - name: family
+            type: string
+            intents: ['THREAT_INTELLIGENCE_INDICATOR']
+            description: Malpedia family slug (e.g. win.cobalt_strike, win.emotet).
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

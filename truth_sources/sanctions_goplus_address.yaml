@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-goplus-address-sanctions
+protocol: generic
+name: GoPlus Public Address Security & Sanctions API
+description: Free public no-key EVM address screening API returning sanctioned, mixer, money laundering, and cybercrime flags.
+base_url: https://api.gopluslabs.io
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/address_security/0x8589427373D6D84E98730D7795D8f6f8731FDA16
+    external_path: /api/v1/address_security/{address}?chain_id=1
+    method: GET
+    description: Screen an Ethereum address for sanctions, blacklist, mixer, and illicit activity flags.
+    intents:
+      - SANCTIONS_SCREENING_MATCH_GENERAL
+    params:
+      path:
+        required:
+          - name: address
+            type: string
+            intents: ['SANCTIONS_SCREENING_MATCH_GENERAL']
+            description: EVM hex wallet or contract address.
+semantics:
+  supported_intents:
+    - SANCTIONS_SCREENING_MATCH_GENERAL

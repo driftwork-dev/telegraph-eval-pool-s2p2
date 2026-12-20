@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-singapore-nea-air-temperature
+protocol: generic
+name: Singapore NEA Real-Time Air Temperature API
+description: Official public no-key Singapore government real-time weather station air temperature readings in Celsius.
+base_url: https://api-open.data.gov.sg
+auth:
+  type: none
+endpoints:
+  - path: /v2/real-time/api/air-temperature
+    external_path: /v2/real-time/api/air-temperature
+    method: GET
+    description: Latest multi-station surface air temperature measurements (Celsius) across Singapore.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

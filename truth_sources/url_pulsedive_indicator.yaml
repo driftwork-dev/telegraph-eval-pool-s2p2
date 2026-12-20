@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-pulsedive-domain-risk
+protocol: generic
+name: Pulsedive Public Domain Risk API
+description: Free public no-key threat indicator lookup returning domain risk level, recommended verdict, and last-seen timestamps.
+base_url: https://pulsedive.com
+auth:
+  type: none
+endpoints:
+  - path: /api/info.php
+    external_path: /api/info.php
+    method: GET
+    description: Look up public risk classification and indicator metadata for a domain or host.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      query:
+        required:
+          - name: indicator
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Domain or URL indicator to classify (e.g. example.com).
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

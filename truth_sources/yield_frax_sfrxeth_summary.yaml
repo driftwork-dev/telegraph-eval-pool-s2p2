@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-frax-frxeth-yield-summary
+protocol: generic
+name: Frax Finance frxETH / sfrxETH Summary API
+description: Official public no-key Frax API returning frxETH supply, sfrxETH total assets, and yield summary snapshot.
+base_url: https://api.frax.finance
+auth:
+  type: none
+endpoints:
+  - path: /v2/frxeth/summary/latest
+    external_path: /v2/frxeth/summary/latest
+    method: GET
+    description: Retrieve latest frxETH/sfrxETH staking pool supply, assets, epoch, and yield metrics.
+    intents:
+      - CRYPTO_YIELD_RATE_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - CRYPTO_YIELD_RATE_GENERAL

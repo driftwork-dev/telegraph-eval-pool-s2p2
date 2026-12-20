@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-phish-report-hosting
+protocol: generic
+name: Phish Report Hosting & Abuse Lookup API
+description: Free public no-key URL hosting and registrar abuse contact resolution service for phishing takedown triage.
+base_url: https://phish.report
+auth:
+  type: none
+endpoints:
+  - path: /api/v0/hosting
+    external_path: /api/v0/hosting
+    method: GET
+    description: Resolve hosting provider, registrar, and abuse reporting URIs for a given URL.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      query:
+        required:
+          - name: url
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Full HTTPS URL to inspect for hosting and registrar attribution.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-tradingview-symbol-quote
+protocol: generic
+name: TradingView Public Symbol Quote Endpoint
+description: Public no-key quote endpoint returning close price, daily percent change, and trading volume for exchange-qualified US equities.
+base_url: https://scanner.tradingview.com
+auth:
+  type: none
+endpoints:
+  - path: /symbol
+    external_path: /symbol?fields=close,change,volume
+    method: GET
+    description: Fetch close price, percent change, and volume for an EXCHANGE:TICKER symbol.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      query:
+        required:
+          - name: symbol
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Exchange-qualified ticker symbol (e.g. NASDAQ:AAPL, NYSE:JPM, AMEX:SPY).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

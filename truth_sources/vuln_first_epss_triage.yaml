@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-first-epss-triage
+protocol: generic
+name: FIRST.org EPSS Exploitation Probability API
+description: Official public no-key Exploit Prediction Scoring System (EPSS) probability and percentile feed for vulnerability triage.
+base_url: https://api.first.org
+auth:
+  type: none
+endpoints:
+  - path: /data/v1/epss
+    external_path: /data/v1/epss
+    method: GET
+    description: Look up daily EPSS exploitation probability score and percentile rank for a CVE ID.
+    intents:
+      - VULNERABILITY_TRIAGE_GENERAL
+    params:
+      query:
+        required:
+          - name: cve
+            type: string
+            intents: ['VULNERABILITY_TRIAGE_GENERAL']
+            description: CVE identifier (e.g. CVE-2021-44228).
+semantics:
+  supported_intents:
+    - VULNERABILITY_TRIAGE_GENERAL

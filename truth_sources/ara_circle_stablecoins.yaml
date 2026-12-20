@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-circle-stablecoins-supply
+protocol: generic
+name: Circle Public Stablecoin Circulation API
+description: Official public no-key Circle API returning aggregate and per-chain circulating supply for USDC and EURC.
+base_url: https://api.circle.com
+auth:
+  type: none
+endpoints:
+  - path: /v1/stablecoins
+    external_path: /v1/stablecoins
+    method: GET
+    description: Latest total and per-blockchain circulating amounts for Circle-issued stablecoins.
+    intents:
+      - ASSET_RESERVE_ATTESTATION_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - ASSET_RESERVE_ATTESTATION_GENERAL

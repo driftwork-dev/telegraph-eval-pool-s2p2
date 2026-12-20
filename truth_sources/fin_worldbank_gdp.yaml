@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-worldbank-gdp-indicator
+protocol: generic
+name: World Bank Open Data GDP Indicator API
+description: Official public no-key World Bank Indicators v2 API returning annual GDP (current USD) time series by ISO country code.
+base_url: https://api.worldbank.org
+auth:
+  type: none
+endpoints:
+  - path: /v2/country/USA/indicator/NY.GDP.MKTP.CD
+    external_path: /v2/country/{country}/indicator/NY.GDP.MKTP.CD?format=json&per_page=5
+    method: GET
+    description: Query annual nominal GDP (current USD) for a country code from World Bank Open Data.
+    intents:
+      - FINANCIAL_DATA_GENERAL
+    params:
+      path:
+        required:
+          - name: country
+            type: string
+            intents: ['FINANCIAL_DATA_GENERAL']
+            description: ISO-3 country code (e.g. USA, DEU, JPN).
+semantics:
+  supported_intents:
+    - FINANCIAL_DATA_GENERAL

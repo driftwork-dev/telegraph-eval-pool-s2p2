@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-lichess-tv-channels
+protocol: generic
+name: Lichess Public TV Channels API
+description: Free public no-key chess game state feed returning active top-rated games across Lichess time controls and ratings.
+base_url: https://lichess.org
+auth:
+  type: none
+endpoints:
+  - path: /api/tv/channels
+    external_path: /api/tv/channels
+    method: GET
+    description: Retrieve current featured chess games and player ratings across Lichess TV channels.
+    intents:
+      - GAME_RESULT_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - GAME_RESULT_GENERAL

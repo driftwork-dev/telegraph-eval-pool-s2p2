@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-braiins-difficulty-stats
+protocol: generic
+name: Braiins Insights Bitcoin Difficulty Adjustment API
+description: Public no-key Bitcoin difficulty epoch endpoint reporting current difficulty, block time, and projected retarget adjustment.
+base_url: https://insights.braiins.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1.0/difficulty-stats
+    external_path: /api/v1.0/difficulty-stats
+    method: GET
+    description: Retrieve current Bitcoin difficulty, epoch progress, average block time, and estimated next adjustment.
+    intents:
+      - MINING_HASHPRICE_VERIFY_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - MINING_HASHPRICE_VERIFY_GENERAL

@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-hong-kong-observatory-rhrread
+protocol: generic
+name: Hong Kong Observatory Current Weather API
+description: Official public no-key Hong Kong Observatory regional weather report returning station temperatures in Celsius.
+base_url: https://data.weather.gov.hk
+auth:
+  type: none
+endpoints:
+  - path: /weatherAPI/opendata/weather.php
+    external_path: /weatherAPI/opendata/weather.php?dataType=rhrread&lang=en
+    method: GET
+    description: Latest Hong Kong Observatory station air temperatures (Celsius), humidity, and rainfall report.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

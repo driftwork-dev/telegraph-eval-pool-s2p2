@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-smhi-metobs-temp
+protocol: generic
+name: SMHI Open Data Air Temperature Observations
+description: Official public no-key Swedish Meteorological and Hydrological Institute hourly station air temperature (Celsius) API.
+base_url: https://opendata-download-metobs.smhi.se
+auth:
+  type: none
+endpoints:
+  - path: /api/version/latest/parameter/1/station/98230/period/latest-hour/data.json
+    external_path: /api/version/latest/parameter/1/station/{station_id}/period/latest-hour/data.json
+    method: GET
+    description: Latest hourly observed air temperature in Celsius from an official SMHI weather station.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: station_id
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Numeric SMHI station ID (e.g. 98230 Stockholm, 52350 Malmo).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

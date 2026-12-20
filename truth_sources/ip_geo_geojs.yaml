@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-geojs-ip-geolocation
+protocol: generic
+name: GeoJS Public IP Geolocation API
+description: Free public no-key GeoJS JSON lookup returning country code, ASN, organization, timezone, and approximate coordinates.
+base_url: https://get.geojs.io
+auth:
+  type: none
+endpoints:
+  - path: /v1/ip/geo/8.8.8.8.json
+    external_path: /v1/ip/geo/{ip}.json
+    method: GET
+    description: Resolve country, ASN, organization name, and coordinates for an IPv4 address.
+    intents:
+      - IP_GEOLOCATION_GENERAL
+    params:
+      path:
+        required:
+          - name: ip
+            type: string
+            intents: ['IP_GEOLOCATION_GENERAL']
+            description: Public IPv4 address.
+semantics:
+  supported_intents:
+    - IP_GEOLOCATION_GENERAL

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-aviationweather-metar
+protocol: generic
+name: NOAA Aviation Weather Center METAR API
+description: Official public no-key US NOAA aviation surface observation feed returning Celsius temperatures worldwide by ICAO station.
+base_url: https://aviationweather.gov
+auth:
+  type: none
+endpoints:
+  - path: /api/data/metar
+    external_path: /api/data/metar?format=json
+    method: GET
+    description: Latest METAR surface observation (temp C, dewpoint, wind, altimeter) for an ICAO airport code.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      query:
+        required:
+          - name: ids
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: Four-letter ICAO airport station code (e.g. KJFK, EGLL, RJTT).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

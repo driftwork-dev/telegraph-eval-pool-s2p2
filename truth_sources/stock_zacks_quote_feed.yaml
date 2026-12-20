@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-zacks-quote-feed
+protocol: generic
+name: Zacks Public Equity Quote Feed
+description: Public no-key US equity quote feed returning close, open, bid, ask, day high/low, volume, exchange, and market cap.
+base_url: https://quote-feed.zacks.com
+auth:
+  type: none
+endpoints:
+  - path: /index
+    external_path: /index
+    method: GET
+    description: Quote snapshot for a US equity ticker including previous close, bid/ask, volume, and exchange.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      query:
+        required:
+          - name: t
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Uppercase US equity ticker symbol (e.g. AAPL, MSFT, JPM).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

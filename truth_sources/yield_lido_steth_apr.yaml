@@ -1,0 +1,23 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-lido-steth-apr
+protocol: generic
+name: Lido Protocol stETH APR API
+description: Official public no-key Lido API returning the latest Ethereum staking APR for stETH with Unix timestamp.
+base_url: https://eth-api.lido.fi
+auth:
+  type: none
+endpoints:
+  - path: /v1/protocol/steth/apr/last
+    external_path: /v1/protocol/steth/apr/last
+    method: GET
+    description: Retrieve the latest realized stETH staking APR and observation timestamp.
+    intents:
+      - CRYPTO_YIELD_RATE_GENERAL
+    params:
+      query:
+        required: []
+semantics:
+  supported_intents:
+    - CRYPTO_YIELD_RATE_GENERAL

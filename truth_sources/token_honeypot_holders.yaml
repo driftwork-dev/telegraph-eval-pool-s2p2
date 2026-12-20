@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-honeypot-is-token-holders
+protocol: generic
+name: Honeypot.is Public Token Holder API
+description: Free public no-key EVM token inspection API returning totalHolders, symbol, decimals, and contract metadata.
+base_url: https://api.honeypot.is
+auth:
+  type: none
+endpoints:
+  - path: /v2/IsHoneypot
+    external_path: /v2/IsHoneypot?chainID=1
+    method: GET
+    description: Retrieve ERC-20 totalHolders count, decimals, symbol, and simulation metadata on Ethereum mainnet.
+    intents:
+      - TOKEN_HOLDER_COUNT_GENERAL
+    params:
+      query:
+        required:
+          - name: address
+            type: string
+            intents: ['TOKEN_HOLDER_COUNT_GENERAL']
+            description: Ethereum ERC-20 contract address.
+semantics:
+  supported_intents:
+    - TOKEN_HOLDER_COUNT_GENERAL
