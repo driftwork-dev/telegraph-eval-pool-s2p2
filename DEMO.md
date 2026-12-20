@@ -1,0 +1,40 @@
+# Reviewer Walkthrough (3-Minute Reproducible Demo)
+
+**Entrant:** `driftwork-dev` (`0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`)
+**Track:** Season II · Part 2 — Track 03 (`Evaluation Pool Material`)
+**Network:** Ethereum Sepolia (`chain_id: 11155111`)
+**Snapshot:** `2026-12-20T13:17:31Z` (**1,850** active/queued rows = **1,770 `eligible`** + **80 `admitted`**; **1,817** unique `row_hash`es; **136 / 136** canonical intents; **178** validated `truth_source` YAMLs)
+
+## 1. Validate all 178 `truth_source` descriptors locally (~5 seconds)
+
+```bash
+python3 scripts/validate_truth_sources.py
+python3 -m unittest discover -s tests -v
+```
+
+Expected: all 178 YAML descriptors pass schema, TLS-only, no-key, and SSRF validation; unit & negative security tests pass (rejects `http://`, private IPs, `@latest` mutable CDN paths, embedded API keys).
+
+## 2. Independently verify live rows on devnode (~5 seconds)
+
+```bash
+curl -sS "https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d" | jq '{count, sample: .rows[0] | {intent_id, status, provenance_class, row_hash}}'
+curl -sS "https://devnode.telegraphprotocol.com/api/evalpool/status?intent_id=FLIGHT_AVAILABILITY_GENERAL" | jq '{intent_id, by_state, submitters, eligible_submitters}'
+```
+
+Compare live `row_hash` values against `inventory/admitted_manifest.json` (zero raw prompts, answers, or `truth` strings are published here).
+
+## 3. Check stuck-pool unlocks (16 total)
+
+- **Epoch 229 (7 active pools, 3/3 submitters):** `AGENT_TASK_GENERAL`, `CLOUD_RESOURCE_USAGE_GENERAL`, `CONTENT_VERIFICATION_GENERAL`, `FARE_RULE_VERIFY_GENERAL`, `LANGUAGE_GENERATION_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `TEXT_GENERATION_GENERAL`.
+- **Epoch 230 (4 active pools, 3/3 submitters):** `VIDEO_VERIFICATION_GENERAL`, `IMAGE_VERIFICATION_GENERAL`, `MEDIA_AUTHENTICITY_CHECK_GENERAL`, `DEEPFAKE_DETECTION_GENERAL`.
+- **Phase 14 (5 queued pools, 2/3 → 3/3 submitters, `admitted: 10` each):** `FLIGHT_AVAILABILITY_GENERAL`, `HOTEL_AVAILABILITY_GENERAL`, `KYC_BIOMETRIC_LIVENESS_GENERAL`, `SPEECH_TO_TEXT_GENERAL`, `TEXT_TO_SPEECH_GENERAL`.
+
+## 4. Inspect real MCP usage evidence & error cases
+
+- `evidence/mcp_evidence.md` — redacted `@telegraphprotocol/telegraph-protocol-mcp@2.4.3` stdio run, Epoch 228 rankings, and live Mission 16 ask (`$0.02` Sepolia testnet receipt `0xb84e39f1fad57c210f1f3c4b372d7b8206d667336197895fffaa88e2041351a6`).
+- `INVENTORY.md` — full disclosure of all 64 historical rejections (52 early Phase 1 `near_duplicate`s, 4 mutable `@latest` CDN `source_url_rejected` rows removed from the repo, and 8 Phase 9 templated media `near_duplicate`s), plus Phase 14's honest supplied-context / abstention design for the 8 private-API/raw-media intents.
+
+## 5. Costs & Limitations
+
+- **Out-of-pocket cost:** `$0.00` (all primary sources are public no-key HTTPS/RPC endpoints; Sepolia testnet MCP test used `$0.02` testnet escrow).
+- **Limitations:** Phase 14 covers the 8 private-API/raw-media intents with honest supplied-context verification, arithmetic, standards compliance, and abstention cases rather than live GDS/PNR/carrier/biometric/audio/X API data. Raw evaluation prompts and reference `truth` texts are deliberately omitted from this public repo.

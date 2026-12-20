@@ -3,9 +3,9 @@
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 - **Snapshot date:** `2026-12-20T04:45:54Z` (UTC, verified in **Epoch 230**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1770** (**1770 `eligible`** active in Epoch 230 + **0 `admitted`** awaiting Epoch 231 freeze) — **1737** unique `row_hash` values across **128 / 136 canonical intents**
-- **Breakdown:** **1559** `attested` preference pairs + **211** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
-- **Zero-rejection streak:** **285 / 285** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
+- **Eligible + Admitted rows:** **1,850** (**1,770 `eligible`** active in Epoch 233 + **80 `admitted`** queued for Epoch 234 freeze) — **1,817** unique `row_hash` values across **136 / 136 canonical intents (100.0%)**
+- **Breakdown:** **1,639** `attested` preference pairs + **211** `unverified` public no-key `truth_source` rows (**178** YAML files in `truth_sources/`)
+- **Zero-rejection streak:** **365 / 365** consecutive rows accepted with **0 rejections and 0 duplicates** (Phase 9 tail through Phase 14) after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 
 > Raw `preference_pair` prompts, reference `truth` texts, and answers are **deliberately omitted** from this public repository to avoid leaking evaluation pool material.
@@ -170,20 +170,20 @@ During Phase 6, four additional stuck `2/3` media-verification intents received 
 
 All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1). Wave 7 (`TS7`, `2026-12-20T04:45:54Z`, **37 new** unique validated no-key plain-GET HTTPS descriptors, 0 rejections) strengthened all 6 thin required-truth-source intents (`STOCK_PRICE_US_EQUITY`: +3 via Robinhood/Zacks/TradingView; `SSL_VERIFICATION_CERT`: +2 via NetworkCalc/AdGuard DoH CAA; `URL_SCAN_VERDICT`: +3 via PhishStats/Pulsedive/Phish Report; `MALWARE_DETECTION_HASH`: +3 via FileScan.io/Team Cymru MHR MD5 & SHA-1; `THREAT_INTELLIGENCE_INDICATOR`: +1 via Fraunhofer FKIE Malpedia; `WEATHER_CHECK_TEMPERATURE`: +5 via NOAA METAR/SMHI/HKO/Singapore NEA/Australia BoM) and **unlocked 9 additional 2/3 truth-source quorums to 3/3 active in Epoch 231** (`miss=0`, `pend=0`): `ASSET_RESERVE_ATTESTATION_GENERAL`, `CRYPTO_YIELD_RATE_GENERAL`, `FINANCIAL_DATA_GENERAL`, `GAME_RESULT_GENERAL`, `IP_GEOLOCATION_GENERAL`, `MINING_HASHPRICE_VERIFY_GENERAL` (4 total), `SANCTIONS_SCREENING_MATCH_GENERAL`, `TOKEN_HOLDER_COUNT_GENERAL` (4 total), and `VULNERABILITY_TRIAGE_GENERAL`. Wave 8 (`TS8`, **18 new** unique no-key plain-GET descriptors, `admitted`, **active in Epoch 232**) advanced 18 of 19 remaining `1/3` truth-source intents to `2/3` (`miss=1`). Wave 9 (`TS9`, **15 new** unique plain-GET HTTP-200 verified no-key descriptors / **27 intent-rows**, `admitted`, 0 rejections, 0 duplicates) reinforced the 8 thinnest required truth-source intents: `STOCK_PRICE_US_EQUITY` (+2: Webull, Seeking Alpha), `SSL_VERIFICATION_CERT` (+3: AliDNS DoH CAA/TLSA, Google DoH TLSA), `MALWARE_DETECTION_HASH` (+3: AlienVault OTX File Hash, Team Cymru MHR MD5/SHA-1 via AdGuard DoH), `URL_SCAN_VERDICT` (+3: Google Safe Browsing Transparency Report, AlienVault OTX Domain & URL), and multi-intent FX (+4×4=16 across `FX_NOW_EUR`, `FX_NOW_CAD`, `FX_NOW_SEK`, `CURRENCY_EXCHANGE_CONVERT`: Coinbase v2 Exchange Rates, Reserve Bank of Australia F11 CSV, Danmarks Nationalbank FX XML, US Treasury Fiscal Data). Wave 10 (`TS10`, **11 new** unique plain-GET HTTP-200 verified no-key descriptors, `admitted`, 0 rejections, 0 duplicates) strengthened `CVE_LOOKUP_CVSS` (+3: Red Hat Security Data, Canonical Ubuntu Security, Microsoft MSRC CVRF v3.0), `THREAT_INTELLIGENCE_INDICATOR` (+6: CISA Advisories RSS, CERT-EU RSS, Blocklist.de, Emerging Threats, CINS Score, GreenSnow), and `WEATHER_CHECK_TEMPERATURE` (+2: ECCC Canada Realtime OGC API, Japan Meteorological Agency).
 
-## Intentionally Uncovered Canonical Intents (8 / 136)
+## Phase 14 — Completing 136 / 136 Canonical Intents (Honest Supplied-Context & Abstention Cases)
 
-Rather than submitting fabricated telemetry, private reservations, or synthetic media claims, the following 8 canonical intents are intentionally left uncovered:
+The 8 canonical intents that depend on private GDS/PNR/carrier APIs, authenticated X/Twitter search, or raw biometric/audio fixtures are now covered with **10 individually crafted, non-templated `preference_pair` rows each** (80/80 accepted, 0 duplicates, 0 rejections, max trigram Jaccard `0.056`, all `source_url`s verified HTTP 200). **No live private data, biometrics, or audio waveforms are fabricated** — every row tests supplied-context verification, timezone/arithmetic reconciliation, standards compliance (14 CFR 259.5, 16 CFR, NIST SP 800-63A/B, UPU S10, USPS DMM, W3C SSML 1.1/PLS 1.0/WebVTT/ActivityStreams, RFC 3339/6716/3550), or honest abstention when required live feeds/media are absent:
 
-| Canonical Intent | Reason |
-|---|---|
-| `FLIGHT_AVAILABILITY_GENERAL` | Requires live GDS/airline seat & fare-class inventory API (no free public source). |
-| `HOTEL_AVAILABILITY_GENERAL` | Requires live property CRS/OTA room rate & cancellation inventory API. |
-| `KYC_BIOMETRIC_LIVENESS_GENERAL` | Requires real paired selfie/video liveness capture + identity document media. |
-| `PACKAGE_STATUS_GENERAL` | Requires live private carrier tracking scans (UPS/FedEx/DHL/USPS authenticated API). |
-| `SPEECH_TO_TEXT_GENERAL` | Requires real spoken audio stream fixtures with speaker diarization ground truth. |
-| `TEXT_TO_SPEECH_GENERAL` | Requires reference synthesized spoken-audio waveforms. |
-| `TRAVEL_TRANSIT_LOCK_GENERAL` | Requires live private PNR / record-locator reservation state. |
-| `TWITTER_SEARCH_GENERAL` | Requires authenticated X/Twitter API access (public Bluesky used for social bot detection instead). |
+| Canonical Intent | Added (Phase 14) | Live Submitters | Pool Status |
+|---|---:|---:|---|
+| `FLIGHT_AVAILABILITY_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
+| `HOTEL_AVAILABILITY_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
+| `KYC_BIOMETRIC_LIVENESS_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
+| `PACKAGE_STATUS_GENERAL` | 10 (`admitted`) | 6 (was 5) | Queued for Epoch 234 |
+| `SPEECH_TO_TEXT_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
+| `TEXT_TO_SPEECH_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
+| `TRAVEL_TRANSIT_LOCK_GENERAL` | 10 (`admitted`) | 4 (was 3) | Queued for Epoch 234 |
+| `TWITTER_SEARCH_GENERAL` | 10 (`admitted`) | 4 (was 3) | Queued for Epoch 234 |
 
 ## Excluded / Rejected Rows Disclosure
 
