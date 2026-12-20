@@ -21,7 +21,7 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
 
 - `INVENTORY.md` — per-intent `eligible`/`admitted` counts, provenance classes, primary source APIs, Epoch 229/230 pool activations, uncovered-intent rationale, and full rejection disclosure.
 - `inventory/admitted_manifest.json` — machine-readable manifest of every `eligible`/`admitted` `row_hash` and `case_id` (zero raw evaluation prompts/answers published).
-- `truth_sources/*.yaml` — 141 no-key public HTTPS `truth_source` descriptors (all passing local schema/SSRF validation: **141/141 live/eligible in Epoch 232** (`0` queued): including 18 TS8 advancing 18 intents from `1/3` to `2/3`, 15 TS9 / 27 rows reinforcing 8 thin required intents, and 11 TS10 reinforcing CVE/TI/Weather; live HTTP audit `140/141` `200 OK`!).
+- `truth_sources/*.yaml` — 141 no-key public HTTPS `truth_source` descriptors (all passing local schema/SSRF validation: **141/141 live/eligible in Epoch 232** (`0` queued): including 18 TS8 advancing 18 intents from `1/3` to `2/3`, 15 TS9 / 27 rows reinforcing 8 thin required intents, and 11 TS10 reinforcing CVE/TI/Weather; live HTTP audit `141/141` `200 OK`!).
 - `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
 - `tests/test_truth_sources.py` — unit & negative security tests.
 - `evidence/mcp_evidence.md` — redacted Telegraph MCP v2.4.3 stdio outputs, Epoch 228 rankings, and live Mission 16 receipt evidence.

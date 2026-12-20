@@ -1,10 +1,10 @@
 # Live HTTP Probe Report — All 141 `truth_source` Descriptors
 
-- **Checked at:** `2026-12-20T04:16:51Z`
+- **Checked at:** `2026-12-20T05:17:29Z` (initial pass `2026-12-20T04:16:51Z`
 - **Total descriptors:** `141` (`public_repo/truth_sources/*.yaml`)
-- **HTTP 200 OK:** **`140 / 141` (99.3%)**
+- **HTTP 200 OK:** **`141 / 141` (100.0%)**
 - **404 / 410 (dead endpoints):** **`0`**
-- **Status distribution:** `{"200": 140, "502": 1}`
+- **Status distribution:** `{"200": 141}`
 
 Notes:
 - Zero API keys or private tokens were used for any probe.
@@ -107,7 +107,7 @@ Notes:
 | `stock_yahoo_query2.yaml` | `truth-yahoo-finance-chart-q2` | **200** | 0.36 | `STOCK_PRICE_US_EQUITY` | parameterized+hdr |
 | `stock_zacks_quote_feed.yaml` | `truth-zacks-quote-feed` | **200** | 1.38 | `STOCK_PRICE_US_EQUITY` | plain GET |
 | `threat_blocklist_de.yaml` | `truth-blocklist-de-all-ips` | **200** | 0.27 | `THREAT_INTELLIGENCE_INDICATOR` | plain GET |
-| `threat_cert_eu_rss.yaml` | `truth-cert-eu-advisories-rss` | **502** | 0.25 | `THREAT_INTELLIGENCE_INDICATOR` | retry |
+| `threat_cert_eu_rss.yaml` | `truth-cert-eu-advisories-rss` | **200** | 0.38 | `THREAT_INTELLIGENCE_INDICATOR` | retry (recovered from transient 502) |
 | `threat_cinsscore_badguys.yaml` | `truth-cinsscore-ci-badguys` | **200** | 1.81 | `THREAT_INTELLIGENCE_INDICATOR` | plain GET |
 | `threat_cisa_advisories_rss.yaml` | `truth-cisa-advisories-rss` | **200** | 2.10 | `THREAT_INTELLIGENCE_INDICATOR` | plain GET |
 | `threat_cisa_kev.yaml` | `truth-cisa-kev-threat-intel` | **200** | 1.44 | `THREAT_INTELLIGENCE_INDICATOR` | plain GET |

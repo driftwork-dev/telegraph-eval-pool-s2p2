@@ -15,6 +15,6 @@
 ## Cross-Mission Verification Links
 
 - **Live devnode submissions:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
-- **Live HTTP probe audit (`140/141` HTTP 200):** [`evidence/live_probe_report.md`](./live_probe_report.md)
+- **Live HTTP probe audit (`141/141` HTTP 200):** [`evidence/live_probe_report.md`](./live_probe_report.md)
 - **Redacted MCP v2.4.3 & Mission 16 ask evidence:** [`evidence/mcp_evidence.md`](./mcp_evidence.md)
 - **Full per-intent inventory & rejection disclosure:** [`../INVENTORY.md`](../INVENTORY.md)
