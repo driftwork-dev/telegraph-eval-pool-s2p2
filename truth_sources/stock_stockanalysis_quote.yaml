@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-stockanalysis-us-equity-quote
+protocol: generic
+name: StockAnalysis Public US Equity Quote API
+description: Public no-key JSON quote endpoint returning price, open, high, low, previous close, change, extended-hours price, 52-week range, volume, exchange, and timestamp for US equities.
+base_url: https://stockanalysis.com
+auth:
+  type: none
+endpoints:
+  - path: /api/quotes/s/AAPL
+    external_path: /api/quotes/s/{symbol}
+    method: GET
+    description: Retrieve structured live/last-close US equity quote JSON by uppercase ticker symbol.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Uppercase US equity ticker symbol (e.g. AAPL, MSFT, NVDA).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

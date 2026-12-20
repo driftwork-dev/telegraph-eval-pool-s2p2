@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-stockanalysis-api-mirror-quote
+protocol: generic
+name: StockAnalysis API Subdomain US Equity Quote
+description: Dedicated api.stockanalysis.com public no-key JSON mirror returning regular and extended-hours US equity quotes, OHLC, volume, and 52-week bounds.
+base_url: https://api.stockanalysis.com
+auth:
+  type: none
+endpoints:
+  - path: /api/quotes/s/MSFT
+    external_path: /api/quotes/s/{symbol}
+    method: GET
+    description: Fetch structured US equity quote JSON from the api.stockanalysis.com endpoint.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      path:
+        required:
+          - name: symbol
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Uppercase US equity ticker symbol (e.g. MSFT, AMZN, GOOGL).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY
