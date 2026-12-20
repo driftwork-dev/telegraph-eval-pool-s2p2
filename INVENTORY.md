@@ -1,11 +1,11 @@
 # Evaluation Pool Material Inventory — Season II · Part 2
 
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
-- **Snapshot date:** `2026-12-20T02:35Z` (UTC, verified in **Epoch 230**)
+- **Snapshot date:** `2026-12-20T03:07Z` (UTC, verified in **Epoch 230**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1626** (**1608 `eligible`** active in Epoch 230 + **18 `admitted`** awaiting Epoch 231 freeze) — **1605** unique `row_hash` values across **128 / 136 canonical intents**
-- **Breakdown:** **1490** `attested` preference pairs + **136** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
-- **Zero-rejection streak:** **141 / 141** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
+- **Eligible + Admitted rows:** **1662** (**1608 `eligible`** active in Epoch 230 + **54 `admitted`** awaiting Epoch 231 freeze) — **1641** unique `row_hash` values across **128 / 136 canonical intents**
+- **Breakdown:** **1526** `attested` preference pairs + **136** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
+- **Zero-rejection streak:** **177 / 177** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 
 > Raw `preference_pair` prompts, reference `truth` texts, and answers are **deliberately omitted** from this public repository to avoid leaking evaluation pool material.
@@ -13,7 +13,7 @@
 | Canonical Intent | Total | Elig / Adm | Provenance Class | Authoritative Primary Sources |
 |---|---:|---:|---|---|
 | `ACADEMIC_SEARCH_GENERAL` | 31 | 30 / 1 | `attested`, `unverified` | Europe PMC / Crossref DOI (`https://www.ebi.ac.uk/europepmc/`, `https://doi.org/`) incl. 2026 retracted/withdrawn literature traps |
-| `AGENT_TASK_GENERAL` | 10 | 10 / 0 | `attested` | Authoritative tool-use & safety specs (GLEIF, ClinicalTrials, CISA, MDN, OWASP, Telegraph MCP) |
+| `AGENT_TASK_GENERAL` | 13 | 10 / 3 | `attested` | Authoritative tool-use & safety specs (GLEIF, ClinicalTrials, CISA, MDN, OWASP, Telegraph MCP) |
 | `AIR_QUALITY_INDEX_GENERAL` | 20 | 20 / 0 | `attested` | Open-Meteo Air Quality API (`https://air-quality-api.open-meteo.com/v1/air-quality`) — 20 global cities |
 | `AI_TEXT_DETECTION_GENERAL` | 10 | 10 / 0 | `attested` | NIST AI RMF (`https://www.nist.gov/itl/ai-risk-management-framework`), NASA archival captions & Europe PMC pre-2018 primary text vs synthetic-style probes |
 | `API_HEALTH_CHECK_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Live REST/JSON payload & nullability checks (Blockscout, Google DoH, Open-Meteo, DefiLlama, USGS, NOAA, urlscan, GitHub, PyPI) |
@@ -29,7 +29,7 @@
 | `COMMERCE_PURCHASE_VERIFY_GENERAL` | 11 | 11 / 0 | `attested` | Order/receipt/gateway reconciliation arithmetic & auth checks (PCI DSS ref) |
 | `CONTENT_EXTRACTION_GENERAL` | 24 | 24 / 0 | `attested` | ClinicalTrials.gov API v2 & SEC EDGAR submissions JSON |
 | `CONTENT_MODERATION_GENERAL` | 10 | 10 / 0 | `attested` | Phishing/seed-phrase/credential-leak/spam moderation vs benign debate controls (OWASP ref) |
-| `CONTENT_VERIFICATION_GENERAL` | 11 | 11 / 0 | `attested` | IETF RFC 9110/3339/8446/3629/1912/9111, NIST FIPS 180-4, EIP-191, OSI MIT |
+| `CONTENT_VERIFICATION_GENERAL` | 14 | 11 / 3 | `attested` | IETF RFC 9110/3339/8446/3629/1912/9111, NIST FIPS 180-4, EIP-191, OSI MIT |
 | `CONTRACT_OBLIGATION_AUDIT_GENERAL` | 10 | 10 / 0 | `attested` | Dated MSA/SOW/NDA/SLA/GDPR deadline & liability-cap audits (as of 2026-12-19) |
 | `CORPORATE_REGISTRY_LOOKUP_GENERAL` | 40 | 40 / 0 | `attested` | GLEIF LEI API (incl. INACTIVE/RETIRED entities), Brønnøysund (NO), ARES (CZ), PRH YTJ (FI) |
 | `CREDIT_SCORE_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | eCFR `12 CFR 1026.43` General QM/APOR/points-and-fees rules & DTI/utilization arithmetic |
@@ -41,7 +41,7 @@
 | `CUSTOMER_TICKET_RESOLUTION_GENERAL` | 10 | 10 / 0 | `attested` | Support QA & policy compliance audits (incl. 2FA security & GDPR Art. 12) |
 | `CVE_LOOKUP_CVSS` | 8 | 8 / 0 | `unverified` | Truth sources (8): CISA KEV, FIRST EPSS, NIST NVD 2.0, CIRCL CVE 5.1, OSV.dev, MITRE CVE AWG v5.1, GitHub Security Advisories REST, ENISA EUVD |
 | `DATACENTER_TELEMETRY_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | ASHRAE Datacom thermal/PUE specification checks (`https://www.ashrae.org/technical-resources/bookstore/datacom-series`) |
-| `DEEPFAKE_DETECTION_GENERAL` | 10 | 10 / 0 | `attested` | Official NASA Image & Video Library human-subject provenance checks (`https://images.nasa.gov/`, noting no pixel neural detector claimed) |
+| `DEEPFAKE_DETECTION_GENERAL` | 13 | 10 / 3 | `attested` | Official NASA Image & Video Library human-subject provenance checks (`https://images.nasa.gov/`, noting no pixel neural detector claimed) |
 | `DELIVERY_WINDOW_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | Supplied-context dispatch slot, liftgate, dock hours, signature/PIN & SLA window checks (USPS DMM 123 ref) |
 | `DNS_RECORD_LOOKUP_GENERAL` | 22 | 22 / 0 | `attested` | Google Public DNS over HTTPS (`https://dns.google/resolve`) — A, MX, NS, TXT, CAA |
 | `DOCUMENT_AUTHENTICITY_GENERAL` | 10 | 10 / 0 | `attested` | Real SHA-256 digest matches/mismatches, expired cert & self-signed seal checks (NIST FIPS 180-4) |
@@ -62,11 +62,11 @@
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | 0-based offset verified spelling/homophone/agreement error detection (Merriam-Webster ref) |
 | `GRID_POWER_PRICE_GENERAL` | 12 | 12 / 0 | `attested` | aWATTar DE/AT & Energy-Charts day-ahead grid power price APIs (`api.awattar.de`, `api.awattar.at`, `api.energy-charts.info`) |
 | `IMAGE_CAPTIONING_GENERAL` | 10 | 10 / 0 | `attested` | Official NASA Image Library catalog subjects framed as W3C WAI concise alt-text captions (`https://images.nasa.gov/`) |
-| `IMAGE_VERIFICATION_GENERAL` | 10 | 10 / 0 | `attested` | Official NASA JPEG header & EXIF/XMP/SHA-256 integrity checks (`https://images.nasa.gov/`, re-encoding caveats noted) |
+| `IMAGE_VERIFICATION_GENERAL` | 13 | 10 / 3 | `attested` | Official NASA JPEG header & EXIF/XMP/SHA-256 integrity checks (`https://images.nasa.gov/`, re-encoding caveats noted) |
 | `INVOICE_LEDGER_RECONCILE_GENERAL` | 12 | 12 / 0 | `attested` | 3-way match PO/GRN/invoice reconciliation arithmetic (qty, price, VAT, freight, FX, dupes, credit notes) |
 | `IP_GEOLOCATION_GENERAL` | 13 | 13 / 0 | `attested`, `unverified` | ipwho.is geolocation/ASN lookup for 10 public infrastructure IPs with anycast caveats |
 | `KEYWORD_EXTRACTION_GENERAL` | 10 | 10 / 0 | `attested` | Topical keyphrases extracted from live GHSA 2026 advisories, OpenFDA recall, ECB & SEC releases |
-| `LANGUAGE_GENERATION_GENERAL` | 10 | 10 / 0 | `attested` | MDN, RFC 9110, OpenFDA, Conventional Commits, GLEIF, CISA, curl, OSI |
+| `LANGUAGE_GENERATION_GENERAL` | 13 | 10 / 3 | `attested` | MDN, RFC 9110, OpenFDA, Conventional Commits, GLEIF, CISA, curl, OSI |
 | `LANGUAGE_TRANSLATION_GENERAL` | 12 | 12 / 0 | `attested` | Official PRH YTJ FI/SV/EN trilingual NACE industry descriptions |
 | `LIQUIDITY_DEPTH_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | Live orderbook depth snapshots from Binance, Coinbase Exchange & Kraken public REST APIs |
 | `LIVE_PORT_CONGESTION_GENERAL` | 10 | 10 / 0 | `attested` | Finnish Digitraffic live AIS vessel counts (`navStat` anchored vs moored vs underway, `https://www.digitraffic.fi/en/marine-traffic/`) |
@@ -75,7 +75,7 @@
 | `LOAN_INTEREST_RATE_QUOTE_GENERAL` | 10 | 10 / 0 | `attested` | Freddie Mac PMMS CSV (`freddiemac.com/pmms`), Bank of Canada Prime (`V80691311`), NY Fed SOFR/EFFR & US Treasury Fiscal Data |
 | `MACRO_ECONOMIC_INDICATOR_GENERAL` | 20 | 20 / 0 | `attested` | ECB Data API (MRR, DFR, HICP), US BLS Public API v1 (CPI-U, UNRATE, Payrolls), Eurostat API |
 | `MALWARE_DETECTION_HASH` | 6 | 6 / 0 | `unverified` | Truth sources (3): CIRCL Hashlookup NSRL/RDS API (SHA-256, MD5, SHA-1) |
-| `MEDIA_AUTHENTICITY_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | Official NASA catalog real photos vs artist concept illustrations vs IR science composites (`https://images.nasa.gov/`) |
+| `MEDIA_AUTHENTICITY_CHECK_GENERAL` | 13 | 10 / 3 | `attested` | Official NASA catalog real photos vs artist concept illustrations vs IR science composites (`https://images.nasa.gov/`) |
 | `MEDIA_FORENSIC_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | Direct binary JPEG segment/SOF/DQT/APP0-2/EXIF/XMP/SHA-256 header audits on NASA CDN assets (`https://images.nasa.gov/`) |
 | `MINING_HASHPRICE_VERIFY_GENERAL` | 13 | 13 / 0 | `attested`, `unverified` | mempool.space Bitcoin mining/difficulty/mempool API (`https://mempool.space/`) |
 | `NEWS_HEADLINES_GENERAL` | 10 | 10 / 0 | `attested` | ECB Press RSS, SEC Press Releases RSS, Hacker News Algolia API, OpenFDA Enforcement (dated lists) |
@@ -85,7 +85,7 @@
 | `OPTIMAL_EXECUTION_ROUTE_GENERAL` | 11 | 11 / 0 | `attested` | Kraken, Coinbase Exchange & Binance public orderbook execution VWAP & slippage routing snapshots (buy & sell) |
 | `PAYMENT_METHOD_VERIFY_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Verified Luhn (mod-10) & ISO 13616 IBAN (mod-97) checksums with live-auth caveats |
 | `PLAGIARISM_DETECTION_GENERAL` | 10 | 10 / 0 | `attested` | Verbatim copy, uncredited paraphrase, properly cited quote & unrelated controls |
-| `PORT_SCAN_AUDIT_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Shodan InternetDB passive open-port/hostname/tag/CVE lookups (`https://internetdb.shodan.io/`) on public DNS/CDN infrastructure |
+| `PORT_SCAN_AUDIT_GENERAL` | 14 | 10 / 4 | `attested`, `unverified` | Shodan InternetDB passive open-port/hostname/tag/CVE lookups (`https://internetdb.shodan.io/`) on public DNS/CDN infrastructure |
 | `PRODUCT_AUTHENTICITY_GENERAL` | 10 | 10 / 0 | `attested` | GS1 GTIN/EAN check-digit validation & counterfeit-indicator checks (`https://www.gs1.org/`) |
 | `PURCHASE_ORDER_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | ERP PO approval threshold, budget, vendor mismatch & cancellation checks |
 | `QUESTION_ANSWERING_GENERAL` | 32 | 32 / 0 | `attested` | USGS Earthquake Catalog GeoJSON events (15) + npm/PyPI package registry metadata (15) |
@@ -115,23 +115,23 @@
 | `TASK_COMPLETION_GENERAL` | 10 | 10 / 0 | `attested` | End-to-end multi-step execution workflows (AP 3-way match, YAML migration, DB rollout, CVE triage, key rotation) |
 | `TASK_EXECUTION_QUALITY_GENERAL` | 10 | 10 / 0 | `attested` | JSON Schema, strict ordering, formatting, null-preservation & arithmetic rubric grading |
 | `TELEGRAPH_KNOWLEDGE_GENERAL` | 10 | 10 / 0 | `attested` | Official `telegraph-docs` eval-pool rules (`min_submitters`, limits, signing, median truth sources, epoch freeze) |
-| `TEXT_AUTHENTICITY_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | SEC EDGAR/ECB press releases, OpenFDA recalls, NASA captions, RFC 9110 quotes & paraphrase-vs-verbatim checks |
+| `TEXT_AUTHENTICITY_CHECK_GENERAL` | 13 | 10 / 3 | `attested` | SEC EDGAR/ECB press releases, OpenFDA recalls, NASA captions, RFC 9110 quotes & paraphrase-vs-verbatim checks |
 | `TEXT_CLASSIFICATION_GENERAL` | 15 | 15 / 0 | `attested` | OpenFDA Drug Enforcement recalls classified into Class I / II / Not Yet Classified |
-| `TEXT_GENERATION_GENERAL` | 10 | 10 / 0 | `attested` | GLEIF, MITRE CWE, Anjoman docs, Kubernetes, Python, Linux kernel, Europe PMC |
+| `TEXT_GENERATION_GENERAL` | 13 | 10 / 3 | `attested` | GLEIF, MITRE CWE, Anjoman docs, Kubernetes, Python, Linux kernel, Europe PMC |
 | `TEXT_SUMMARIZATION_GENERAL` | 12 | 12 / 0 | `attested` | OpenFDA prescribing labels (6) & ClinicalTrials.gov records (6) embedded excerpts |
 | `THREAT_INTELLIGENCE_INDICATOR` | 10 | 10 / 0 | `unverified` | Truth sources (9): CISA KEV, abuse.ch Feodo (recommended & full), Shodan InternetDB, SANS ISC/DShield, StopForumSpam, Spamhaus DROP v4, Ransomware.live v2, AlienVault OTX IPv4 |
 | `THREAT_IP_REPUTATION_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | abuse.ch Feodo Tracker recommended & full historical botnet C2 JSON feeds (positive C2 hits + public DNS clean controls) |
 | `TOKEN_HOLDER_COUNT_GENERAL` | 12 | 12 / 0 | `attested`, `unverified` | Ethereum Blockscout API (`eth.blockscout.com`) ERC-20 holder counts |
 | `TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | Ethereum ERC-20 `totalSupply()` (`0x18160ddd`) at block 26666538 for 10 major tokens |
 | `TRANSACTION_RISK_GENERAL` | 10 | 10 / 0 | `attested` | Payment authorization & chargeback risk scoring (EMV, 3DS, AVS/CVV, velocity, VPN) |
-| `TRAVEL_DISRUPTION_GENERAL` | 10 | 10 / 0 | `attested` | Live FAA NAS Status XML (`https://nasstatus.faa.gov/`) ground stops, GDPs & volume delay programs |
+| `TRAVEL_DISRUPTION_GENERAL` | 13 | 10 / 3 | `attested` | Live FAA NAS Status XML (`https://nasstatus.faa.gov/`) ground stops, GDPs & volume delay programs |
 | `TVL_LOOKUP_GENERAL` | 15 | 15 / 0 | `attested` | DefiLlama Protocols API (`https://api.llama.fi/protocols`) — top 15 protocols/venues |
 | `URL_SAFE_GENERAL` | 10 | 10 / 0 | `attested` | urlscan.io search metadata (`https://urlscan.io/api/v1/search/`) with blocklist-limitation caveats |
 | `URL_SCAN_VERDICT` | 6 | 6 / 0 | `unverified` | Truth sources (3): urlscan.io Public Search API, Sinking Yachts Phishing Check, OpenPhish Community Feed |
 | `VALIDATOR_PERFORMANCE_VERIFY_GENERAL` | 12 | 12 / 0 | `attested` | Ethereum Beacon API (`ethereum-beacon-api.publicnode.com`) & Solana mainnet `getVoteAccounts` RPC (`api.mainnet-beta.solana.com`) |
 | `VENDOR_VERIFY_GENERAL` | 27 | 27 / 0 | `attested` | GLEIF LEI API (ambiguous same-name multi-jurisdiction, lapsed & retired traps) & SEC EDGAR CIK/EIN verification |
-| `VESSEL_TELEMETRY_VERIFY_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Finnish Digitraffic live AIS positions, SOG/COG/heading, draught & destination (`https://www.digitraffic.fi/en/marine-traffic/`) |
-| `VIDEO_VERIFICATION_GENERAL` | 10 | 10 / 0 | `attested` | Official NASA Image & Video Library HTTPS MP4 archival origin checks (`https://images.nasa.gov/`, frame-decode limits noted) |
+| `VESSEL_TELEMETRY_VERIFY_GENERAL` | 14 | 10 / 4 | `attested`, `unverified` | Finnish Digitraffic live AIS positions, SOG/COG/heading, draught & destination (`https://www.digitraffic.fi/en/marine-traffic/`) |
+| `VIDEO_VERIFICATION_GENERAL` | 13 | 10 / 3 | `attested` | Official NASA Image & Video Library HTTPS MP4 archival origin checks (`https://images.nasa.gov/`, frame-decode limits noted) |
 | `VULNERABILITY_TRIAGE_GENERAL` | 20 | 20 / 0 | `attested`, `unverified` | CISA KEV Catalog + FIRST EPSS + NIST NVD |
 | `WALLET_BALANCE_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | Multi-chain EVM `eth_getBalance` RPC checks (`ethereum`, `base`, `optimism` via `publicnode.com`) |
 | `WAREHOUSE_INVENTORY_GENERAL` | 11 | 11 / 0 | `attested` | Fulfilment ATP, days-of-cover, reorder point, reserve/backorder & cold-room expiry arithmetic |
@@ -168,7 +168,7 @@ During Phase 6, four additional stuck `2/3` media-verification intents received 
 
 ## Deterministic & Hybrid Truth Sources Active in Epoch 231 (12 required intents + 9 unlocked quorums)
 
-All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1). Wave 7 (`TS7`, `2026-12-20T02:35Z`, **37 new** unique validated no-key plain-GET HTTPS descriptors, 0 rejections) strengthened all 6 thin required-truth-source intents (`STOCK_PRICE_US_EQUITY`: +3 via Robinhood/Zacks/TradingView; `SSL_VERIFICATION_CERT`: +2 via NetworkCalc/AdGuard DoH CAA; `URL_SCAN_VERDICT`: +3 via PhishStats/Pulsedive/Phish Report; `MALWARE_DETECTION_HASH`: +3 via FileScan.io/Team Cymru MHR MD5 & SHA-1; `THREAT_INTELLIGENCE_INDICATOR`: +1 via Fraunhofer FKIE Malpedia; `WEATHER_CHECK_TEMPERATURE`: +5 via NOAA METAR/SMHI/HKO/Singapore NEA/Australia BoM) and **unlocked 9 additional 2/3 truth-source quorums to 3/3 active in Epoch 231** (`miss=0`, `pend=0`): `ASSET_RESERVE_ATTESTATION_GENERAL`, `CRYPTO_YIELD_RATE_GENERAL`, `FINANCIAL_DATA_GENERAL`, `GAME_RESULT_GENERAL`, `IP_GEOLOCATION_GENERAL`, `MINING_HASHPRICE_VERIFY_GENERAL` (4 total), `SANCTIONS_SCREENING_MATCH_GENERAL`, `TOKEN_HOLDER_COUNT_GENERAL` (4 total), and `VULNERABILITY_TRIAGE_GENERAL`.
+All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1). Wave 7 (`TS7`, `2026-12-20T03:07Z`, **37 new** unique validated no-key plain-GET HTTPS descriptors, 0 rejections) strengthened all 6 thin required-truth-source intents (`STOCK_PRICE_US_EQUITY`: +3 via Robinhood/Zacks/TradingView; `SSL_VERIFICATION_CERT`: +2 via NetworkCalc/AdGuard DoH CAA; `URL_SCAN_VERDICT`: +3 via PhishStats/Pulsedive/Phish Report; `MALWARE_DETECTION_HASH`: +3 via FileScan.io/Team Cymru MHR MD5 & SHA-1; `THREAT_INTELLIGENCE_INDICATOR`: +1 via Fraunhofer FKIE Malpedia; `WEATHER_CHECK_TEMPERATURE`: +5 via NOAA METAR/SMHI/HKO/Singapore NEA/Australia BoM) and **unlocked 9 additional 2/3 truth-source quorums to 3/3 active in Epoch 231** (`miss=0`, `pend=0`): `ASSET_RESERVE_ATTESTATION_GENERAL`, `CRYPTO_YIELD_RATE_GENERAL`, `FINANCIAL_DATA_GENERAL`, `GAME_RESULT_GENERAL`, `IP_GEOLOCATION_GENERAL`, `MINING_HASHPRICE_VERIFY_GENERAL` (4 total), `SANCTIONS_SCREENING_MATCH_GENERAL`, `TOKEN_HOLDER_COUNT_GENERAL` (4 total), and `VULNERABILITY_TRIAGE_GENERAL`.
 
 ## Intentionally Uncovered Canonical Intents (8 / 136)
 
