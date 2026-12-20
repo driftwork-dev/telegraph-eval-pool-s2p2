@@ -3,7 +3,7 @@
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 - **Snapshot date:** `2026-12-20T04:45:54Z` (UTC, verified in **Epoch 230**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1,850** (**1,770 `eligible`** active in Epoch 233 + **80 `admitted`** queued for Epoch 234 freeze) — **1,817** unique `row_hash` values across **136 / 136 canonical intents (100.0%)**
+- **Eligible + Admitted rows:** **1,850** (**1,850 `eligible`** active in Epoch 234 + **0 `admitted`**) — **1,817** unique `row_hash` values across **136 / 136 canonical intents (100.0%)**
 - **Breakdown:** **1,639** `attested` preference pairs + **211** `unverified` public no-key `truth_source` rows (**178** YAML files in `truth_sources/`)
 - **Zero-rejection streak:** **365 / 365** consecutive rows accepted with **0 rejections and 0 duplicates** (Phase 9 tail through Phase 14) after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
@@ -176,14 +176,14 @@ The 8 canonical intents that depend on private GDS/PNR/carrier APIs, authenticat
 
 | Canonical Intent | Added (Phase 14) | Live Submitters | Pool Status |
 |---|---:|---:|---|
-| `FLIGHT_AVAILABILITY_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
-| `HOTEL_AVAILABILITY_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
-| `KYC_BIOMETRIC_LIVENESS_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
-| `PACKAGE_STATUS_GENERAL` | 10 (`admitted`) | 6 (was 5) | Queued for Epoch 234 |
-| `SPEECH_TO_TEXT_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
-| `TEXT_TO_SPEECH_GENERAL` | 10 (`admitted`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (queued) |
-| `TRAVEL_TRANSIT_LOCK_GENERAL` | 10 (`admitted`) | 4 (was 3) | Queued for Epoch 234 |
-| `TWITTER_SEARCH_GENERAL` | 10 (`admitted`) | 4 (was 3) | Queued for Epoch 234 |
+| `FLIGHT_AVAILABILITY_GENERAL` | 10 (`eligible`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (LIVE `esub=3`) |
+| `HOTEL_AVAILABILITY_GENERAL` | 10 (`eligible`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (LIVE `esub=3`) |
+| `KYC_BIOMETRIC_LIVENESS_GENERAL` | 10 (`eligible`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (LIVE `esub=3`) |
+| `PACKAGE_STATUS_GENERAL` | 10 (`eligible`) | 6 (was 5) | LIVE in Epoch 234 |
+| `SPEECH_TO_TEXT_GENERAL` | 10 (`eligible`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (LIVE `esub=3`) |
+| `TEXT_TO_SPEECH_GENERAL` | 10 (`eligible`) | **3** (was 2) | **Unlocked 2/3 → 3/3** (LIVE `esub=3`) |
+| `TRAVEL_TRANSIT_LOCK_GENERAL` | 10 (`eligible`) | 4 (was 3) | LIVE in Epoch 234 |
+| `TWITTER_SEARCH_GENERAL` | 10 (`eligible`) | 4 (was 3) | LIVE in Epoch 234 |
 
 ## Excluded / Rejected Rows Disclosure
 

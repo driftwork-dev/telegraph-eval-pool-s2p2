@@ -3,7 +3,7 @@
 **Entrant:** `driftwork-dev` (`0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`)
 **Track:** Season II · Part 2 — Track 03 (`Evaluation Pool Material`)
 **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-**Snapshot:** `2026-12-20T13:17:31Z` (**1,850** active/queued rows = **1,770 `eligible`** + **80 `admitted`**; **1,817** unique `row_hash`es; **136 / 136** canonical intents; **178** validated `truth_source` YAMLs)
+**Snapshot:** `2026-12-20T13:17:31Z` (**1,850** active/queued rows = **1,850 `eligible`** + **0 `admitted`**; **1,817** unique `row_hash`es; **136 / 136** canonical intents; **178** validated `truth_source` YAMLs)
 
 ## 1. Validate all 178 `truth_source` descriptors locally (~5 seconds)
 
@@ -27,7 +27,7 @@ Compare live `row_hash` values against `inventory/admitted_manifest.json` (zero 
 
 - **Epoch 229 (7 active pools, 3/3 submitters):** `AGENT_TASK_GENERAL`, `CLOUD_RESOURCE_USAGE_GENERAL`, `CONTENT_VERIFICATION_GENERAL`, `FARE_RULE_VERIFY_GENERAL`, `LANGUAGE_GENERATION_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `TEXT_GENERATION_GENERAL`.
 - **Epoch 230 (4 active pools, 3/3 submitters):** `VIDEO_VERIFICATION_GENERAL`, `IMAGE_VERIFICATION_GENERAL`, `MEDIA_AUTHENTICITY_CHECK_GENERAL`, `DEEPFAKE_DETECTION_GENERAL`.
-- **Phase 14 (5 queued pools, 2/3 → 3/3 submitters, `admitted: 10` each):** `FLIGHT_AVAILABILITY_GENERAL`, `HOTEL_AVAILABILITY_GENERAL`, `KYC_BIOMETRIC_LIVENESS_GENERAL`, `SPEECH_TO_TEXT_GENERAL`, `TEXT_TO_SPEECH_GENERAL`.
+- **Phase 14 (5 active pools, 2/3 → 3/3 submitters, `esub=3, snap_sub=3`):** `FLIGHT_AVAILABILITY_GENERAL`, `HOTEL_AVAILABILITY_GENERAL`, `KYC_BIOMETRIC_LIVENESS_GENERAL`, `SPEECH_TO_TEXT_GENERAL`, `TEXT_TO_SPEECH_GENERAL`.
 
 ## 4. Inspect real MCP usage evidence & error cases
 
