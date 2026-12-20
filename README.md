@@ -8,7 +8,7 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
   - **Mission 16 — Business & Commerce** (`telegraphprotocol/bounties#266`)
   - **Mission 17 — Healthcare & Life Sciences** (`telegraphprotocol/bounties#267`)
   - **Mission 18 — Science & Engineering** (`telegraphprotocol/bounties#268`)
-- **Verified Live Total (`2026-12-20T01:32Z`):** **1608 active/queued rows (1339 `eligible` in Epoch 230 + 269 `admitted` queued for Epoch 231) — 1587 unique `row_hash` values across 128 / 136 canonical intents — ALL 116 / 116 attested intents at ≥10 rows** (1490 `attested` preference pairs with reference `truth` + 118 public no-key `truth_source` rows across 12 deterministic/hybrid intents; multi-intent FX YAML descriptors are intentionally submitted once per intent).
+- **Verified Live Total (`2026-12-20T02:02Z`):** **1608 active/queued rows (1608 `eligible` in **Epoch 231** + 0 `admitted`) — 1587 unique `row_hash` values across 128 / 136 canonical intents — ALL 116 / 116 attested intents at ≥10 rows** (1490 `attested` preference pairs with reference `truth` + 118 public no-key `truth_source` rows across 12 deterministic/hybrid intents; multi-intent FX YAML descriptors are intentionally submitted once per intent).
 - **Stuck Pools Activated / Queued:**
   - **7 pools unlocked & active in Epoch 229** (`active_epoch: 229`, `active_submitters: 3`): `AGENT_TASK_GENERAL`, `CLOUD_RESOURCE_USAGE_GENERAL`, `CONTENT_VERIFICATION_GENERAL`, `FARE_RULE_VERIFY_GENERAL`, `LANGUAGE_GENERATION_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `TEXT_GENERATION_GENERAL`.
   - **4 additional `2/3` pools unlocked & active in Epoch 230** (`active_epoch: 230`, `active_submitters: 3`): `VIDEO_VERIFICATION_GENERAL`, `IMAGE_VERIFICATION_GENERAL`, `MEDIA_AUTHENTICITY_CHECK_GENERAL`, `DEEPFAKE_DETECTION_GENERAL`.
@@ -21,7 +21,7 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
 
 - `INVENTORY.md` — per-intent `eligible`/`admitted` counts, provenance classes, primary source APIs, Epoch 229/230 pool activations, uncovered-intent rationale, and full rejection disclosure.
 - `inventory/admitted_manifest.json` — machine-readable manifest of every `eligible`/`admitted` `row_hash` and `case_id` (zero raw evaluation prompts/answers published).
-- `truth_sources/*.yaml` — 97 no-key public HTTPS `truth_source` descriptors (all passing local schema/SSRF validation; 41 active since Epoch 229 + 19 admitted across waves 5 & 6 + 37 admitted in wave 7 queued for the next freeze).
+- `truth_sources/*.yaml` — 97 no-key public HTTPS `truth_source` descriptors (all passing local schema/SSRF validation; ALL **97** validated descriptors live/eligible in **Epoch 231** across 21 intents!).
 - `scripts/validate_truth_sources.py` — zero-dependency schema and SSRF/security validator (with optional `--live-probe`).
 - `tests/test_truth_sources.py` — unit & negative security tests.
 - `evidence/mcp_evidence.md` — redacted Telegraph MCP v2.4.3 stdio outputs, Epoch 228 rankings, and live Mission 16 receipt evidence.
