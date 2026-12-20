@@ -1,7 +1,7 @@
 # Mission Breakdown — Telegraph Season II · Part 2 (Track 03)
 
-- **Snapshot timestamp:** `2026-12-20T04:16:51Z`
-- **Total active/queued rows on devnode:** **`1700`** (`1,608 eligible` Epoch 231 + `92 admitted` queued for Epoch 232)
+- **Snapshot timestamp:** `2026-12-20T04:45:54Z`
+- **Total eligible rows on devnode (Epoch 232):** **`1700`** (`1,700 eligible` + **`0 admitted`**; all 92 queued rows activated with 0 rejections!)
 - **Unique `row_hash` values:** **`1667`** (100% synced with signed hackathon backend)
 - **Total canonical intents covered:** **`128 / 136`**
 
