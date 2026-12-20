@@ -1,11 +1,11 @@
 # Evaluation Pool Material Inventory — Season II · Part 2
 
 - **Submitter:** `0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
-- **Snapshot date:** `2026-12-20T03:07Z` (UTC, verified in **Epoch 230**)
+- **Snapshot date:** `2026-12-20T03:27Z` (UTC, verified in **Epoch 230**)
 - **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-- **Eligible + Admitted rows:** **1662** (**1608 `eligible`** active in Epoch 230 + **54 `admitted`** awaiting Epoch 231 freeze) — **1641** unique `row_hash` values across **128 / 136 canonical intents**
-- **Breakdown:** **1526** `attested` preference pairs + **136** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
-- **Zero-rejection streak:** **177 / 177** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
+- **Eligible + Admitted rows:** **1689** (**1608 `eligible`** active in Epoch 230 + **81 `admitted`** awaiting Epoch 231 freeze) — **1656** unique `row_hash` values across **128 / 136 canonical intents**
+- **Breakdown:** **1526** `attested` preference pairs + **163** `unverified` public no-key `truth_source` rows (**60** YAML files in `truth_sources/`)
+- **Zero-rejection streak:** **204 / 204** consecutive rows accepted with **0 rejections and 0 duplicates** after the earliest Phase 1 uploads (`2026-12-19T17:13:39Z`)
 - **Live verification:** `https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`
 
 > Raw `preference_pair` prompts, reference `truth` texts, and answers are **deliberately omitted** from this public repository to avoid leaking evaluation pool material.
@@ -37,7 +37,7 @@
 | `CRYPTO_PRICE_USD` | 17 | 17 / 0 | `unverified` | Truth sources (17): Binance, Binance.US, Bitfinex, Bitget, Bitstamp, Blockchain.info, Bybit, Coinbase v2, Coinbase Exchange, CoinGecko, CoinLore, Coinpaprika, Gate.io, Gemini, Kraken, KuCoin, MEXC |
 | `CRYPTO_TRANSFER_VERIFY_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Ethereum mainnet ETH-value transfer receipts via publicnode RPC (block 26666538) |
 | `CRYPTO_YIELD_RATE_GENERAL` | 17 | 17 / 0 | `attested`, `unverified` | DefiLlama Yields API (`https://yields.llama.fi/pools`) — 15 major >$100M TVL pools |
-| `CURRENCY_EXCHANGE_CONVERT` | 7 | 7 / 0 | `unverified` | Truth sources (7): FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
+| `CURRENCY_EXCHANGE_CONVERT` | 11 | 7 / 4 | `unverified` | Truth sources (7): FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
 | `CUSTOMER_TICKET_RESOLUTION_GENERAL` | 10 | 10 / 0 | `attested` | Support QA & policy compliance audits (incl. 2FA security & GDPR Art. 12) |
 | `CVE_LOOKUP_CVSS` | 8 | 8 / 0 | `unverified` | Truth sources (8): CISA KEV, FIRST EPSS, NIST NVD 2.0, CIRCL CVE 5.1, OSV.dev, MITRE CVE AWG v5.1, GitHub Security Advisories REST, ENISA EUVD |
 | `DATACENTER_TELEMETRY_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | ASHRAE Datacom thermal/PUE specification checks (`https://www.ashrae.org/technical-resources/bookstore/datacom-series`) |
@@ -54,9 +54,9 @@
 | `FINANCIAL_DATA_GENERAL` | 22 | 22 / 0 | `attested`, `unverified` | SEC EDGAR XBRL CompanyFacts API (`https://data.sec.gov/api/xbrl/companyfacts/`) with stale-tag flags; US Treasury Fiscal Data average interest rates (`https://api.fiscaldata.treasury.gov/`) |
 | `FRAUD_DETECTION_GENERAL` | 10 | 10 / 0 | `attested` | BEC typosquatting, lapsed LEI, ATO velocity, duplicate invoice & card-testing risk checks (FBI/IC3 ref) |
 | `FRAUD_RISK_GENERAL` | 10 | 10 / 0 | `attested` | Forward-looking signup/session/ATO risk scoring (NIST CSF ref `https://www.nist.gov/cyberframework`) |
-| `FX_NOW_CAD` | 8 | 8 / 0 | `unverified` | Truth sources (8): Bank of Canada Valet, ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
-| `FX_NOW_EUR` | 7 | 7 / 0 | `unverified` | Truth sources (7): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
-| `FX_NOW_SEK` | 8 | 8 / 0 | `unverified` | Truth sources (8): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
+| `FX_NOW_CAD` | 12 | 8 / 4 | `unverified` | Truth sources (8): Bank of Canada Valet, ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
+| `FX_NOW_EUR` | 11 | 7 / 4 | `unverified` | Truth sources (7): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Norges Bank SDMX, CNB Daily Fixing |
+| `FX_NOW_SEK` | 12 | 8 / 4 | `unverified` | Truth sources (8): ECB SDMX EXR, FloatRates, Frankfurter v1, ExchangeRate-API Open, NBP Table A, Sveriges Riksbank SWEA, Norges Bank SDMX, CNB Daily Fixing |
 | `GAME_RESULT_GENERAL` | 17 | 17 / 0 | `attested`, `unverified` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) completed EPL, NHL, NFL, LaLiga & Bundesliga finals |
 | `GAS_PRICE_GENERAL` | 12 | 12 / 0 | `attested` | Blockscout ETH v2 stats, publicnode EVM RPC `eth_gasPrice` (Ethereum, Arbitrum, Base, Optimism, Polygon, BSC, Avalanche) & mempool.space BTC fees |
 | `GRAMMAR_SPELL_CHECK_GENERAL` | 10 | 10 / 0 | `attested` | 0-based offset verified spelling/homophone/agreement error detection (Merriam-Webster ref) |
@@ -74,7 +74,7 @@
 | `LLM_OUTPUT_EVALUATION_GENERAL` | 10 | 10 / 0 | `attested` | Reference-grounded hallucination & unit-error evaluation checks (MT-Bench ref) |
 | `LOAN_INTEREST_RATE_QUOTE_GENERAL` | 10 | 10 / 0 | `attested` | Freddie Mac PMMS CSV (`freddiemac.com/pmms`), Bank of Canada Prime (`V80691311`), NY Fed SOFR/EFFR & US Treasury Fiscal Data |
 | `MACRO_ECONOMIC_INDICATOR_GENERAL` | 20 | 20 / 0 | `attested` | ECB Data API (MRR, DFR, HICP), US BLS Public API v1 (CPI-U, UNRATE, Payrolls), Eurostat API |
-| `MALWARE_DETECTION_HASH` | 6 | 6 / 0 | `unverified` | Truth sources (3): CIRCL Hashlookup NSRL/RDS API (SHA-256, MD5, SHA-1) |
+| `MALWARE_DETECTION_HASH` | 9 | 6 / 3 | `unverified` | Truth sources (3): CIRCL Hashlookup NSRL/RDS API (SHA-256, MD5, SHA-1) |
 | `MEDIA_AUTHENTICITY_CHECK_GENERAL` | 13 | 10 / 3 | `attested` | Official NASA catalog real photos vs artist concept illustrations vs IR science composites (`https://images.nasa.gov/`) |
 | `MEDIA_FORENSIC_VERIFY_GENERAL` | 10 | 10 / 0 | `attested` | Direct binary JPEG segment/SOF/DQT/APP0-2/EXIF/XMP/SHA-256 header audits on NASA CDN assets (`https://images.nasa.gov/`) |
 | `MINING_HASHPRICE_VERIFY_GENERAL` | 13 | 13 / 0 | `attested`, `unverified` | mempool.space Bitcoin mining/difficulty/mempool API (`https://mempool.space/`) |
@@ -109,8 +109,8 @@
 | `SMART_CONTRACT_AUDIT_GENERAL` | 10 | 10 / 0 | `attested` | Blind Solidity security audits (SWC-104/105/107/112/113/115/128, replay, rounding, clean CEI control) |
 | `SOCIAL_BOT_DETECTION_GENERAL` | 10 | 10 / 0 | `attested` | Bluesky public profile & feed cadence snapshots (`public.api.bsky.app`, self-declared bot vs CMS syndication vs editorial) |
 | `SPORTS_SCORE_GENERAL` | 11 | 10 / 1 | `attested`, `unverified` | Live ESPN public scoreboard API (`https://site.api.espn.com/`) live & final box scores (NBA, LaLiga, Bundesliga) |
-| `SSL_VERIFICATION_CERT` | 5 | 5 / 0 | `unverified` | Truth sources (3): Qualys SSL Labs v3 (cached), SSLMate Cert Spotter CT API, Google Public DoH (CAA) |
-| `STOCK_PRICE_US_EQUITY` | 5 | 5 / 0 | `unverified` | Truth sources (2): Yahoo Finance v8 Chart API (`query1` and `query2`) |
+| `SSL_VERIFICATION_CERT` | 8 | 5 / 3 | `unverified` | Truth sources (3): Qualys SSL Labs v3 (cached), SSLMate Cert Spotter CT API, Google Public DoH (CAA) |
+| `STOCK_PRICE_US_EQUITY` | 7 | 5 / 2 | `unverified` | Truth sources (2): Yahoo Finance v8 Chart API (`query1` and `query2`) |
 | `STORM_ALERT_GENERAL` | 18 | 18 / 0 | `attested` | US National Weather Service active alerts (`https://api.weather.gov/alerts/active`) — 18 bulletins |
 | `TASK_COMPLETION_GENERAL` | 10 | 10 / 0 | `attested` | End-to-end multi-step execution workflows (AP 3-way match, YAML migration, DB rollout, CVE triage, key rotation) |
 | `TASK_EXECUTION_QUALITY_GENERAL` | 10 | 10 / 0 | `attested` | JSON Schema, strict ordering, formatting, null-preservation & arithmetic rubric grading |
@@ -127,7 +127,7 @@
 | `TRAVEL_DISRUPTION_GENERAL` | 13 | 10 / 3 | `attested` | Live FAA NAS Status XML (`https://nasstatus.faa.gov/`) ground stops, GDPs & volume delay programs |
 | `TVL_LOOKUP_GENERAL` | 15 | 15 / 0 | `attested` | DefiLlama Protocols API (`https://api.llama.fi/protocols`) — top 15 protocols/venues |
 | `URL_SAFE_GENERAL` | 10 | 10 / 0 | `attested` | urlscan.io search metadata (`https://urlscan.io/api/v1/search/`) with blocklist-limitation caveats |
-| `URL_SCAN_VERDICT` | 6 | 6 / 0 | `unverified` | Truth sources (3): urlscan.io Public Search API, Sinking Yachts Phishing Check, OpenPhish Community Feed |
+| `URL_SCAN_VERDICT` | 9 | 6 / 3 | `unverified` | Truth sources (3): urlscan.io Public Search API, Sinking Yachts Phishing Check, OpenPhish Community Feed |
 | `VALIDATOR_PERFORMANCE_VERIFY_GENERAL` | 12 | 12 / 0 | `attested` | Ethereum Beacon API (`ethereum-beacon-api.publicnode.com`) & Solana mainnet `getVoteAccounts` RPC (`api.mainnet-beta.solana.com`) |
 | `VENDOR_VERIFY_GENERAL` | 27 | 27 / 0 | `attested` | GLEIF LEI API (ambiguous same-name multi-jurisdiction, lapsed & retired traps) & SEC EDGAR CIK/EIN verification |
 | `VESSEL_TELEMETRY_VERIFY_GENERAL` | 14 | 10 / 4 | `attested`, `unverified` | Finnish Digitraffic live AIS positions, SOG/COG/heading, draught & destination (`https://www.digitraffic.fi/en/marine-traffic/`) |
@@ -168,7 +168,7 @@ During Phase 6, four additional stuck `2/3` media-verification intents received 
 
 ## Deterministic & Hybrid Truth Sources Active in Epoch 231 (12 required intents + 9 unlocked quorums)
 
-All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1). Wave 7 (`TS7`, `2026-12-20T03:07Z`, **37 new** unique validated no-key plain-GET HTTPS descriptors, 0 rejections) strengthened all 6 thin required-truth-source intents (`STOCK_PRICE_US_EQUITY`: +3 via Robinhood/Zacks/TradingView; `SSL_VERIFICATION_CERT`: +2 via NetworkCalc/AdGuard DoH CAA; `URL_SCAN_VERDICT`: +3 via PhishStats/Pulsedive/Phish Report; `MALWARE_DETECTION_HASH`: +3 via FileScan.io/Team Cymru MHR MD5 & SHA-1; `THREAT_INTELLIGENCE_INDICATOR`: +1 via Fraunhofer FKIE Malpedia; `WEATHER_CHECK_TEMPERATURE`: +5 via NOAA METAR/SMHI/HKO/Singapore NEA/Australia BoM) and **unlocked 9 additional 2/3 truth-source quorums to 3/3 active in Epoch 231** (`miss=0`, `pend=0`): `ASSET_RESERVE_ATTESTATION_GENERAL`, `CRYPTO_YIELD_RATE_GENERAL`, `FINANCIAL_DATA_GENERAL`, `GAME_RESULT_GENERAL`, `IP_GEOLOCATION_GENERAL`, `MINING_HASHPRICE_VERIFY_GENERAL` (4 total), `SANCTIONS_SCREENING_MATCH_GENERAL`, `TOKEN_HOLDER_COUNT_GENERAL` (4 total), and `VULNERABILITY_TRIAGE_GENERAL`.
+All 12 deterministic/hybrid canonical intents include our admitted no-key HTTPS `truth_source` descriptors inside their active Epoch 229 snapshots (`CRYPTO_PRICE_USD`: 39 sources / 12 submitters, `CURRENCY_EXCHANGE_CONVERT`: 15/9, `FX_NOW_CAD`: 24/13, `FX_NOW_EUR`: 28/19, `FX_NOW_SEK`: 22/12, `SSL_VERIFICATION_CERT`: 7/6, `STOCK_PRICE_US_EQUITY`: 7/5, `WEATHER_CHECK_TEMPERATURE`: 21/12, `CVE_LOOKUP_CVSS`: 25/12, `MALWARE_DETECTION_HASH`: 7/5, `THREAT_INTELLIGENCE_INDICATOR`: 10/5, `URL_SCAN_VERDICT`: 6/5). Wave 5 added **12 more** validated no-key HTTPS descriptors (`admitted`, queued for Epoch 231) across `SSL_VERIFICATION_CERT` (+2), `URL_SCAN_VERDICT` (+2), `MALWARE_DETECTION_HASH` (+2), and `THREAT_INTELLIGENCE_INDICATOR` (+6). Wave 6 added **7 more** unique no-key descriptors (14 intent-rows, `admitted`, queued for Epoch 231) across `FX_NOW_EUR` (+2), `FX_NOW_CAD` (+2), `FX_NOW_SEK` (+3), `CURRENCY_EXCHANGE_CONVERT` (+3), `CVE_LOOKUP_CVSS` (+3), and `WEATHER_CHECK_TEMPERATURE` (+1). Wave 7 (`TS7`, `2026-12-20T03:27Z`, **37 new** unique validated no-key plain-GET HTTPS descriptors, 0 rejections) strengthened all 6 thin required-truth-source intents (`STOCK_PRICE_US_EQUITY`: +3 via Robinhood/Zacks/TradingView; `SSL_VERIFICATION_CERT`: +2 via NetworkCalc/AdGuard DoH CAA; `URL_SCAN_VERDICT`: +3 via PhishStats/Pulsedive/Phish Report; `MALWARE_DETECTION_HASH`: +3 via FileScan.io/Team Cymru MHR MD5 & SHA-1; `THREAT_INTELLIGENCE_INDICATOR`: +1 via Fraunhofer FKIE Malpedia; `WEATHER_CHECK_TEMPERATURE`: +5 via NOAA METAR/SMHI/HKO/Singapore NEA/Australia BoM) and **unlocked 9 additional 2/3 truth-source quorums to 3/3 active in Epoch 231** (`miss=0`, `pend=0`): `ASSET_RESERVE_ATTESTATION_GENERAL`, `CRYPTO_YIELD_RATE_GENERAL`, `FINANCIAL_DATA_GENERAL`, `GAME_RESULT_GENERAL`, `IP_GEOLOCATION_GENERAL`, `MINING_HASHPRICE_VERIFY_GENERAL` (4 total), `SANCTIONS_SCREENING_MATCH_GENERAL`, `TOKEN_HOLDER_COUNT_GENERAL` (4 total), and `VULNERABILITY_TRIAGE_GENERAL`. Wave 8 (`TS8`, **18 new** unique no-key plain-GET descriptors, `admitted`, queued for Epoch 232) advanced 18 of 19 remaining `1/3` truth-source intents to `2/3` (`miss=1`). Wave 9 (`TS9`, **15 new** unique plain-GET HTTP-200 verified no-key descriptors / **27 intent-rows**, `admitted`, 0 rejections, 0 duplicates) reinforced the 8 thinnest required truth-source intents: `STOCK_PRICE_US_EQUITY` (+2: Webull, Seeking Alpha), `SSL_VERIFICATION_CERT` (+3: AliDNS DoH CAA/TLSA, Google DoH TLSA), `MALWARE_DETECTION_HASH` (+3: AlienVault OTX File Hash, Team Cymru MHR MD5/SHA-1 via AdGuard DoH), `URL_SCAN_VERDICT` (+3: Google Safe Browsing Transparency Report, AlienVault OTX Domain & URL), and multi-intent FX (+4×4=16 across `FX_NOW_EUR`, `FX_NOW_CAD`, `FX_NOW_SEK`, `CURRENCY_EXCHANGE_CONVERT`: Coinbase v2 Exchange Rates, Reserve Bank of Australia F11 CSV, Danmarks Nationalbank FX XML, US Treasury Fiscal Data).
 
 ## Intentionally Uncovered Canonical Intents (8 / 136)
 

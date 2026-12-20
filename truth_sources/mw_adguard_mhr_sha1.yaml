@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-team-cymru-mhr-sha1-adguard
+protocol: generic
+name: Team Cymru Malware Hash Registry SHA1 (AdGuard DoH)
+description: Public no-key plain-GET AdGuard DoH query against Team Cymru MHR returning last-seen timestamp and AV detection percentage for a SHA1 hash.
+base_url: https://dns.adguard-dns.com
+auth:
+  type: none
+endpoints:
+  - path: /resolve?name=3395856ce81f2b7382dee72602f798b642f14140.malware.hash.cymru.com&type=TXT
+    external_path: /resolve
+    method: GET
+    description: Query Team Cymru Malware Hash Registry TXT record for a SHA1 digest via AdGuard DNS-over-HTTPS.
+    intents:
+      - MALWARE_DETECTION_HASH
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['MALWARE_DETECTION_HASH']
+            description: Query hostname formatted as <sha1>.malware.hash.cymru.com.
+          - name: type
+            type: string
+            intents: ['MALWARE_DETECTION_HASH']
+            description: DNS record type (TXT).
+semantics:
+  supported_intents:
+    - MALWARE_DETECTION_HASH

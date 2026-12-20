@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-seekingalpha-realtime-quotes
+protocol: generic
+name: Seeking Alpha Realtime Quotes API
+description: Public no-key equity quote endpoint returning symbol, last price, high, low, open, previous close, and timestamp.
+base_url: https://finance-api.seekingalpha.com
+auth:
+  type: none
+endpoints:
+  - path: /real_time_quotes?sa_ids=146
+    external_path: /real_time_quotes
+    method: GET
+    description: Retrieve real-time US equity quote fields by Seeking Alpha security ID.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      query:
+        required:
+          - name: sa_ids
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Comma-separated Seeking Alpha numeric security IDs (e.g. 146 for AAPL).
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY

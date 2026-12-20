@@ -4,26 +4,26 @@
   "network": "Ethereum Sepolia (chain_id 11155111)",
   "devnode": "https://devnode.telegraphprotocol.com",
   "submitter": "0x2f3d6ee848dc5db584e880d448c5967e46d8df8d",
-  "as_of": "2026-12-20T03:07:57Z",
-  "current_epoch_verified": 231,
-  "total_admitted_or_eligible": 1662,
+  "as_of": "2026-12-19T23:50:46.230853Z",
+  "current_epoch_verified": 230,
+  "total_admitted_or_eligible": 1689,
   "status_totals": {
-    "admitted": 54,
+    "admitted": 81,
     "eligible": 1608
   },
-  "unique_row_hashes": 1641,
+  "unique_row_hashes": 1656,
   "intent_count": 128,
   "canonical_intents_total": 136,
   "provenance_totals": {
     "attested": 1526,
-    "unverified": 136
+    "unverified": 163
   },
-  "consecutive_zero_rejection_streak": 177,
+  "consecutive_zero_rejection_streak": 204,
   "rejected_totals": {
     "near_duplicate": 60,
     "source_url_rejected": 4
   },
-  "truth_source_yaml_files": 115,
+  "truth_source_yaml_files": 130,
   "unlocked_epoch_229_pools": [
     "AGENT_TASK_GENERAL",
     "CLOUD_RESOURCE_USAGE_GENERAL",
@@ -3463,6 +3463,42 @@
       "created_at": "2026-12-19T23:50:36.196538Z"
     },
     {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "fc4ad5c7fc62962f27ee48e8ece33e70d3107aa053515a1bb159f42976c236f6",
+      "case_id": "94da88bddb389b62aa3dc7ee6ac09f03a2c943d6c8abeefa8f020c12fe01a04c",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:03.753076Z"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "dbebdb8dde927921f6ae4300c39c2cdda27d5b74227a1cca96a398a8ecf988fc",
+      "case_id": "f9e7fdeed71194d5110b78a6f5e4bae92965265a32f29d40c337fa196b5de589",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:03.755092Z"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "08225831671f16675331d91d837040e9093d672c78f4eee536eae32b90173263",
+      "case_id": "e9e9d7d8e86971e67b99e553592987d3639d2bc409c532c24314477be8c88915",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:03.756308Z"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "row_hash": "dc2652721922cd18a12728386136fba37a072cd9da2c2057e03ee4d3f47653dc",
+      "case_id": "10117b8980765b75565ba8cbd3cf1ec34510b4dffbf53377080ad718bcb4b755",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:03.757872Z"
+    },
+    {
       "intent_id": "CUSTOMER_TICKET_RESOLUTION_GENERAL",
       "row_hash": "208b17225c601d9ce4209a247474015e5fa15268ee59fbcf5ea17919b36d5847",
       "case_id": "df4f9c5ba984cfb5c534f88e5cc57ebf4498172bf095f24e60a19cf92c6dd3a6",
@@ -5506,6 +5542,42 @@
       "created_at": "2026-12-19T23:50:40.219035Z"
     },
     {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "fc4ad5c7fc62962f27ee48e8ece33e70d3107aa053515a1bb159f42976c236f6",
+      "case_id": "7b68b848dc26724a5cee5a29c7818277296feb0a5124be64fae47dac1a79a7d6",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:05.992799Z"
+    },
+    {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "dbebdb8dde927921f6ae4300c39c2cdda27d5b74227a1cca96a398a8ecf988fc",
+      "case_id": "781ad36aab837e6555db2c8a7a861a133b0a9d11fb49145e7ec44613bf2bc72b",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:05.994584Z"
+    },
+    {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "08225831671f16675331d91d837040e9093d672c78f4eee536eae32b90173263",
+      "case_id": "1c6d22e53bcd550749674ad41be9e0294a57fb110835ad2f63d0a2d3838459fb",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:05.996035Z"
+    },
+    {
+      "intent_id": "FX_NOW_CAD",
+      "row_hash": "dc2652721922cd18a12728386136fba37a072cd9da2c2057e03ee4d3f47653dc",
+      "case_id": "ba982fe345052e1f9827718c81c9cc1bda154c46a0b0f2ac4c5ab5c4c0abd832",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:05.997546Z"
+    },
+    {
       "intent_id": "FX_NOW_EUR",
       "row_hash": "14ba491087f1942dcfba6d7b7b2f21b0ec58a64462bd56097df1f9e57d182f93",
       "case_id": "9a8cf0ff59f14e33cb7c4c783da29e79283bec23dba44c7af75833daaf38865a",
@@ -5567,6 +5639,42 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T23:50:42.205197Z"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "fc4ad5c7fc62962f27ee48e8ece33e70d3107aa053515a1bb159f42976c236f6",
+      "case_id": "ac90e5cfb590f653724e6f29a63c8067efb87cfaca46a5a2d9eb375bc52b79b4",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:08.216846Z"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "dbebdb8dde927921f6ae4300c39c2cdda27d5b74227a1cca96a398a8ecf988fc",
+      "case_id": "1e46c0910cfff8e9bfac4df16fcffc0a662149bd73e4e51d46eb2d76fd72d32a",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:08.218503Z"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "08225831671f16675331d91d837040e9093d672c78f4eee536eae32b90173263",
+      "case_id": "363cf5ac602af7255ecce2823245b5c960bd9524f842a0f73534d7529737d342",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:08.2201Z"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "row_hash": "dc2652721922cd18a12728386136fba37a072cd9da2c2057e03ee4d3f47653dc",
+      "case_id": "f8c8e2c7ba0f97d5af4e373eb5bec9432527d7e1aef9ab38e980f71e43853185",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:08.22163Z"
     },
     {
       "intent_id": "FX_NOW_SEK",
@@ -5639,6 +5747,42 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T23:50:44.218751Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "fc4ad5c7fc62962f27ee48e8ece33e70d3107aa053515a1bb159f42976c236f6",
+      "case_id": "1f1ac31741187712d94c55651818e19323af85cce3b66f19a4ac8a8632109d3d",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:10.421525Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "dbebdb8dde927921f6ae4300c39c2cdda27d5b74227a1cca96a398a8ecf988fc",
+      "case_id": "78b306cc16ce880c06be7bbd8388ee6adec14ee6b0d2a0068701fd085a102828",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:10.423153Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "08225831671f16675331d91d837040e9093d672c78f4eee536eae32b90173263",
+      "case_id": "55ade6a5ea9ab5c9fc1df2a9512543537d4398cf8c07df25a016f3bf162e4f43",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:10.42458Z"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "row_hash": "dc2652721922cd18a12728386136fba37a072cd9da2c2057e03ee4d3f47653dc",
+      "case_id": "136454c625941a05d839adfe0e6b58824d29ac5193eb627a24cc889f6be2b669",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:10.426012Z"
     },
     {
       "intent_id": "GAME_RESULT_GENERAL",
@@ -7547,6 +7691,33 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-20T00:36:28.886725Z"
+    },
+    {
+      "intent_id": "MALWARE_DETECTION_HASH",
+      "row_hash": "7b8f8ebe395bf5f2922d6866c10ed0cffe6356bdcaa65f8423bd23dce1ee54ca",
+      "case_id": "9f038f6cfe6c6e5e7a5537d8e5012b40ba1a78bf103ff80cf313bda315fdd1c5",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:12.628426Z"
+    },
+    {
+      "intent_id": "MALWARE_DETECTION_HASH",
+      "row_hash": "1dcb825d380755bc074bbe9a7cbeb28eed475067ce634ef0c93ee2bb06fc9826",
+      "case_id": "7fabde318bff3fc0586d91407a41cb179f69e459471ce945ca58d0af3f93f696",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:12.630173Z"
+    },
+    {
+      "intent_id": "MALWARE_DETECTION_HASH",
+      "row_hash": "4267629e894d8dc809aa3d4f8aab08b59a6f1454fbb54661ca9e0b23aa59de61",
+      "case_id": "950bfe6e410f54b803fad9950b3392a9f5663db22682eb7d69710beb46517039",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:12.631577Z"
     },
     {
       "intent_id": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
@@ -11680,6 +11851,33 @@
       "created_at": "2026-12-20T00:36:35.792058Z"
     },
     {
+      "intent_id": "SSL_VERIFICATION_CERT",
+      "row_hash": "ca28d5009a630c031f493299353fe7da10c295b628b56f8c40a0055da0a96569",
+      "case_id": "6b5d72a73ce25ab38247463c8f32722575afd3cb1bbdf049c2b6c38af15debb6",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:14.890223Z"
+    },
+    {
+      "intent_id": "SSL_VERIFICATION_CERT",
+      "row_hash": "124ffec8f4b4d6d817b0e931ebb4adb8fbece0973fc18178676baa44683a6124",
+      "case_id": "3e25ad4be00a1ec1709ed34cdfd9c15d19cbd4a79f6f1574bcd27d87ef540ce6",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:14.89191Z"
+    },
+    {
+      "intent_id": "SSL_VERIFICATION_CERT",
+      "row_hash": "51556004c41674eb0d094636c01f91972cd21b43cf3a83e86242a3787dc7d373",
+      "case_id": "ea3723d8b15bbb0c034ad3fc917257b6ebd7e60b25c7d3cbd2371acf331b4eb2",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:14.893084Z"
+    },
+    {
       "intent_id": "STOCK_PRICE_US_EQUITY",
       "row_hash": "c69f28cc4ec28bdcadc13277d71dd4b2082f21d2ce09dd21ca0076fc946ca19d",
       "case_id": "4748203745b5176623747ddc5d15b44670c139a62d3ef44e83652e856c613b8e",
@@ -11723,6 +11921,24 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-20T00:36:09.56476Z"
+    },
+    {
+      "intent_id": "STOCK_PRICE_US_EQUITY",
+      "row_hash": "649d2852dc0c586ca94e5f5c823b175522b1a535496dc60046bee7a08201f9b9",
+      "case_id": "992d56dc400897d74e99ee8f55e071264aab06c03aace1144077939791f7867e",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:17.105333Z"
+    },
+    {
+      "intent_id": "STOCK_PRICE_US_EQUITY",
+      "row_hash": "293976174f3f271f66fdf2193b4a935c978fb7a732adc3774b4ea52fd93dc964",
+      "case_id": "710487a43d467527ac81e417eeba25e83ff034f2a1b59d422703928e09c1582f",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:17.106961Z"
     },
     {
       "intent_id": "STORM_ALERT_GENERAL",
@@ -13507,6 +13723,33 @@
       "created_at": "2026-12-20T00:36:42.248045Z"
     },
     {
+      "intent_id": "URL_SCAN_VERDICT",
+      "row_hash": "59cd7e01ad2489b53790c533a5dd98b9cd6370f6bdcd469626d9ec6fdb29331e",
+      "case_id": "dfa77df5cc192bec188484622ee215de2210c0377329ff178e64e5a10aadeeea",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:19.325273Z"
+    },
+    {
+      "intent_id": "URL_SCAN_VERDICT",
+      "row_hash": "220469c6492c2bad1380d80eedafad87edd071d9e11e2e1caff769ed2cf367e4",
+      "case_id": "9c499d099aaf0e246c1125bd6737a11642e6ba75eccee21e33d5a93e01c316c0",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:19.327171Z"
+    },
+    {
+      "intent_id": "URL_SCAN_VERDICT",
+      "row_hash": "d6d5cb45a628a8f25fa81279019735a1e78897a7d7aaa3aafbf96ca6ebacbbef",
+      "case_id": "6471f5b50fcec310ed72541e6a624626235ddfa78e3138df322300e60f2abb5f",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:25:19.328599Z"
+    },
+    {
       "intent_id": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
       "row_hash": "2eeabf7c0ca5337b765192468f070596254a138bf6b8b7dcf44e05712a9cc455",
       "case_id": "2991e57fa5e9bb697e0cb2eba52dd8c2909ca1e2242eb047ac170ca88ee5c3c5",
@@ -15009,8 +15252,5 @@
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T19:34:41.954451Z"
     }
-  ],
-  "attested_intents_min_10_rows": "116/116",
-  "ts8_queued_epoch_232_count": 18,
-  "phase12_smallest_global_pools_boost": 36
+  ]
 }

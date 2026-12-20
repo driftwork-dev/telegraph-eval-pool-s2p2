@@ -1,0 +1,26 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-rba-f11-exchange-rates
+protocol: generic
+name: Reserve Bank of Australia F11 Exchange Rates CSV
+description: Official central bank daily foreign exchange statistical table publishing AUD cross rates for USD, EUR, CAD, SEK, and major currencies.
+base_url: https://www.rba.gov.au
+auth:
+  type: none
+endpoints:
+  - path: /statistics/tables/csv/f11-data.csv
+    external_path: /statistics/tables/csv/f11-data.csv
+    method: GET
+    description: Download official RBA F11 exchange rates CSV time series covering USD, EUR, CAD, and SEK.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

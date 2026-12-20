@@ -1,0 +1,38 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-us-treasury-fx-rates
+protocol: generic
+name: US Treasury Fiscal Data Rates of Exchange API
+description: Official US Department of the Treasury reporting rates of exchange API covering Euro Zone (EUR), Canada (CAD), Sweden (SEK), and global currencies per USD.
+base_url: https://api.fiscaldata.treasury.gov
+auth:
+  type: none
+endpoints:
+  - path: /services/api/fiscal_service/v1/accounting/od/rates_of_exchange?page[size]=5&sort=-record_date
+    external_path: /services/api/fiscal_service/v1/accounting/od/rates_of_exchange
+    method: GET
+    description: Retrieve official Treasury Reporting Rates of Exchange filtered by country, currency, and record date.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        optional:
+          - name: filter
+            type: string
+            intents: ['FX_NOW_EUR', 'FX_NOW_CAD', 'FX_NOW_SEK', 'CURRENCY_EXCHANGE_CONVERT']
+          - name: sort
+            type: string
+            intents: ['FX_NOW_EUR', 'FX_NOW_CAD', 'FX_NOW_SEK', 'CURRENCY_EXCHANGE_CONVERT']
+          - name: page[size]
+            type: string
+            intents: ['FX_NOW_EUR', 'FX_NOW_CAD', 'FX_NOW_SEK', 'CURRENCY_EXCHANGE_CONVERT']
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

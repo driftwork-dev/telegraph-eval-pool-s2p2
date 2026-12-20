@@ -1,0 +1,33 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-coinbase-exchange-rates
+protocol: generic
+name: Coinbase v2 Public Exchange Rates API
+description: Public no-key exchange rate feed covering major fiat currencies (USD, EUR, CAD, SEK, GBP, JPY) and digital assets relative to a base currency.
+base_url: https://api.coinbase.com
+auth:
+  type: none
+endpoints:
+  - path: /v2/exchange-rates?currency=USD
+    external_path: /v2/exchange-rates
+    method: GET
+    description: Retrieve spot exchange rates keyed by target currency code for the requested base currency.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        optional:
+          - name: currency
+            type: string
+            intents: ['FX_NOW_EUR', 'FX_NOW_CAD', 'FX_NOW_SEK', 'CURRENCY_EXCHANGE_CONVERT']
+            description: ISO-4217 base currency code (e.g. USD, EUR).
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

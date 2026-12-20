@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-alidns-doh-caa
+protocol: generic
+name: AliDNS DNS-over-HTTPS CAA Records
+description: Public no-key plain-GET DoH JSON resolver returning CAA records specifying authorized TLS certificate authorities for a domain.
+base_url: https://dns.alidns.com
+auth:
+  type: none
+endpoints:
+  - path: /resolve?name=google.com&type=CAA
+    external_path: /resolve
+    method: GET
+    description: Resolve CAA certificate authority authorization records in DoH JSON format.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: Domain name to query for authorized TLS certificate issuers.
+          - name: type
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: DNS record type (CAA).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

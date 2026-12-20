@@ -1,0 +1,31 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-google-doh-tlsa
+protocol: generic
+name: Google Public DNS DANE TLSA Records
+description: Google DNS-over-HTTPS JSON endpoint returning DNSSEC-validated TLSA records binding TLS certificates to service endpoints.
+base_url: https://dns.google
+auth:
+  type: none
+endpoints:
+  - path: /resolve?name=_443._tcp.mail.ietf.org&type=TLSA
+    external_path: /resolve
+    method: GET
+    description: Resolve DANE TLSA certificate association records and AD DNSSEC status via Google Public DNS.
+    intents:
+      - SSL_VERIFICATION_CERT
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: TLSA record owner name (e.g. _443._tcp.mail.ietf.org).
+          - name: type
+            type: string
+            intents: ['SSL_VERIFICATION_CERT']
+            description: DNS record type (TLSA).
+semantics:
+  supported_intents:
+    - SSL_VERIFICATION_CERT

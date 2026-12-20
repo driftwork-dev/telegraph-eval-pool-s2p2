@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-alienvault-otx-domain
+protocol: generic
+name: AlienVault OTX Domain Indicator API
+description: Public no-key Open Threat Exchange domain lookup returning pulse_info, validation flags, and malware/phishing associations.
+base_url: https://otx.alienvault.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/indicators/domain/example.com/general
+    external_path: /api/v1/indicators/domain/{domain}/general
+    method: GET
+    description: Retrieve Open Threat Exchange threat intelligence summary for a domain.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      path:
+        required:
+          - name: domain
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Domain name to scan against OTX pulses.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

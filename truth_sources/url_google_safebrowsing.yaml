@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-google-safebrowsing-status
+protocol: generic
+name: Google Safe Browsing Transparency Report Status
+description: Official public no-key Google Transparency Report endpoint returning Safe Browsing site safety verdict and last check timestamp.
+base_url: https://transparencyreport.google.com
+auth:
+  type: none
+endpoints:
+  - path: /transparencyreport/api/v3/safebrowsing/status?site=example.com
+    external_path: /transparencyreport/api/v3/safebrowsing/status
+    method: GET
+    description: Check Google Safe Browsing classification flags (malware, phishing, unwanted software) for a site.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      query:
+        required:
+          - name: site
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Hostname or URL to inspect in Google Safe Browsing Transparency Report.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

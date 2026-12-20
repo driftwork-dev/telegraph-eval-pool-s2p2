@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-alienvault-otx-url
+protocol: generic
+name: AlienVault OTX URL Indicator API
+description: Public no-key Open Threat Exchange URL indicator endpoint returning threat pulse counts, domain info, and Alexa/validation context.
+base_url: https://otx.alienvault.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/indicators/url/http://example.com/general
+    external_path: /api/v1/indicators/url/{url}/general
+    method: GET
+    description: Retrieve Open Threat Exchange general verdict and pulse metadata for a full URL.
+    intents:
+      - URL_SCAN_VERDICT
+    params:
+      path:
+        required:
+          - name: url
+            type: string
+            intents: ['URL_SCAN_VERDICT']
+            description: Full HTTP or HTTPS URL to check.
+semantics:
+  supported_intents:
+    - URL_SCAN_VERDICT

@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-alienvault-otx-file-hash
+protocol: generic
+name: AlienVault OTX File Hash Indicator API
+description: Public no-key LevelBlue/AlienVault Open Threat Exchange endpoint returning pulse counts and threat context for MD5, SHA1, or SHA256 file hashes.
+base_url: https://otx.alienvault.com
+auth:
+  type: none
+endpoints:
+  - path: /api/v1/indicators/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f/general
+    external_path: /api/v1/indicators/file/{file_hash}/general
+    method: GET
+    description: Retrieve Open Threat Exchange general indicator report and pulse matches for a file hash.
+    intents:
+      - MALWARE_DETECTION_HASH
+    params:
+      path:
+        required:
+          - name: file_hash
+            type: string
+            intents: ['MALWARE_DETECTION_HASH']
+            description: Lowercase hex MD5, SHA1, or SHA256 file digest.
+semantics:
+  supported_intents:
+    - MALWARE_DETECTION_HASH

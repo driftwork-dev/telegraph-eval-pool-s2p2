@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-nationalbanken-fx-xml
+protocol: generic
+name: Danmarks Nationalbank Official Daily FX XML
+description: Official Danish central bank XML feed publishing daily reference exchange rates for EUR, USD, CAD, SEK, and other currencies per 100 units against DKK.
+base_url: https://www.nationalbanken.dk
+auth:
+  type: none
+endpoints:
+  - path: /api/currencyratesxml?lang=en
+    external_path: /api/currencyratesxml
+    method: GET
+    description: Retrieve official daily central bank reference exchange rates in XML format.
+    intents:
+      - FX_NOW_EUR
+      - FX_NOW_CAD
+      - FX_NOW_SEK
+      - CURRENCY_EXCHANGE_CONVERT
+    params:
+      query:
+        optional:
+          - name: lang
+            type: string
+            intents: ['FX_NOW_EUR', 'FX_NOW_CAD', 'FX_NOW_SEK', 'CURRENCY_EXCHANGE_CONVERT']
+semantics:
+  supported_intents:
+    - FX_NOW_EUR
+    - FX_NOW_CAD
+    - FX_NOW_SEK
+    - CURRENCY_EXCHANGE_CONVERT

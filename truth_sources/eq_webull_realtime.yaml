@@ -1,0 +1,34 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-webull-realtime-quote
+protocol: generic
+name: Webull Public Equity Realtime Quote API
+description: Public no-key US equity quote endpoint returning close, open, high, low, volume, and trade timestamp by Webull tickerId.
+base_url: https://quotes-gw.webullfintech.com
+auth:
+  type: none
+endpoints:
+  - path: /api/bgw/quote/realtime?ids=913256135&includeSecu=1&includeQuote=1
+    external_path: /api/bgw/quote/realtime
+    method: GET
+    description: Retrieve US equity realtime quote snapshot including price, change, and market session metadata.
+    intents:
+      - STOCK_PRICE_US_EQUITY
+    params:
+      query:
+        required:
+          - name: ids
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+            description: Comma-separated Webull numeric tickerId values (e.g. 913256135 for AAPL).
+        optional:
+          - name: includeSecu
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+          - name: includeQuote
+            type: string
+            intents: ['STOCK_PRICE_US_EQUITY']
+semantics:
+  supported_intents:
+    - STOCK_PRICE_US_EQUITY
