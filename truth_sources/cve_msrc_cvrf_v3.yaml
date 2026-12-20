@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-msrc-cvrf-v3
+protocol: generic
+name: Microsoft MSRC CVRF v3.0 Updates API
+description: Official public no-key Microsoft Security Response Center API listing security update bulletins and CVRF/CSAF document endpoints containing CVSS scores.
+base_url: https://api.msrc.microsoft.com
+auth:
+  type: none
+endpoints:
+  - path: /cvrf/v3.0/updates
+    external_path: /cvrf/v3.0/updates
+    method: GET
+    description: List Microsoft security update releases and CVRF v3.0 document links.
+    intents:
+      - CVE_LOOKUP_CVSS
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

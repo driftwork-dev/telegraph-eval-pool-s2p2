@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cert-eu-advisories-rss
+protocol: generic
+name: CERT-EU Security Advisories RSS Feed
+description: Official public no-key Computer Emergency Response Team for the EU Institutions RSS feed publishing active security advisories.
+base_url: https://cert.europa.eu
+auth:
+  type: none
+endpoints:
+  - path: /publications/security-advisories-rss
+    external_path: /publications/security-advisories-rss
+    method: GET
+    description: Retrieve recent CERT-EU security advisories in RSS format.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

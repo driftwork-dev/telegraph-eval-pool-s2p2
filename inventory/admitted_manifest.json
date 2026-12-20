@@ -6,24 +6,24 @@
   "submitter": "0x2f3d6ee848dc5db584e880d448c5967e46d8df8d",
   "as_of": "2026-12-19T23:50:46.230853Z",
   "current_epoch_verified": 230,
-  "total_admitted_or_eligible": 1689,
+  "total_admitted_or_eligible": 1700,
   "status_totals": {
-    "admitted": 81,
+    "admitted": 92,
     "eligible": 1608
   },
-  "unique_row_hashes": 1656,
+  "unique_row_hashes": 1667,
   "intent_count": 128,
   "canonical_intents_total": 136,
   "provenance_totals": {
     "attested": 1526,
-    "unverified": 163
+    "unverified": 174
   },
-  "consecutive_zero_rejection_streak": 204,
+  "consecutive_zero_rejection_streak": 215,
   "rejected_totals": {
     "near_duplicate": 60,
     "source_url_rejected": 4
   },
-  "truth_source_yaml_files": 130,
+  "truth_source_yaml_files": 141,
   "unlocked_epoch_229_pools": [
     "AGENT_TASK_GENERAL",
     "CLOUD_RESOURCE_USAGE_GENERAL",
@@ -3659,6 +3659,33 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-19T23:50:38.214856Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "c8b170425158c278522ed9a25e97b6245a25d26e5768ff44793a0abfdf388591",
+      "case_id": "781c7dff129f53d0b950a3fe5a001c581b264baedfb5f3bd0951ac68347839ad",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:18.997496Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "fca7b11ac786d50bf324b604e3147d5724ab60283fd2e140fe122f326d853c5d",
+      "case_id": "3da91cb56111fd1db4f6c8cebaacd1c83d02cffbd01a5bdedf11406587b88e30",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:18.999371Z"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "row_hash": "37455f6a6bb8a87707c4ae5e526ebf0aa728768718fd1b2bd32a3a1a8d1eb262",
+      "case_id": "fdd6d8601f08c8649999a40ac4e6e689c47d10c75853a9f02124b5d8c2edcd24",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:19.001588Z"
     },
     {
       "intent_id": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
@@ -12940,6 +12967,60 @@
       "created_at": "2026-12-20T00:36:37.936595Z"
     },
     {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "71377a73124644dc89b258551a249692aa225eb26f759cf1409ba7c7d27589d7",
+      "case_id": "d7e291b418f097815181d00e872502d7a35ba95c4cca30bba156be8507b2b5c7",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:21.073605Z"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "bd8aba8e942057d11d5d22421d26355052484ab228f785b17782c5701409bcd4",
+      "case_id": "eafef87c819470a8dbb456c06f09b8c6152a0f19c359a000c6143c0f43c32d62",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:21.075224Z"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "60bf6afc2e33ad97ea701732d5a1df0bbb84441757d97d1539bee5bbdf4f33f2",
+      "case_id": "c2aa6402e95395561cb18750e64727b14be569696ec70c959520451d364d7ca1",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:21.076946Z"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "9ed6e4515b422e3247cfa04946d28fbaa433be0a9e60593bf63d772639206c18",
+      "case_id": "17994001f88ad02938edba1a2a50e009b887494c3e83ca999ea572f2b886b3ae",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:21.07904Z"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "1db5ebe7613654ddb519a1d78a84a9d0670c66fffd78edf55ea8f1c485f0f8e3",
+      "case_id": "789c6fa4f94cb15f012cb70a678a3a3281fa1e056d213a1c4fe72d42282b0706",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:23.110427Z"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "row_hash": "fc085217d23be6510d3817ba4316ba8c0d6850dad69023ee3d70f99ff3c6dee9",
+      "case_id": "44361fb51d6cba53ebaf7dfc94e9d755a0a75e41c20cc3413472ca1ab1b1e325",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:23.112066Z"
+    },
+    {
       "intent_id": "THREAT_IP_REPUTATION_GENERAL",
       "row_hash": "e5c5ab509bc7f36671a73de869e62cabfa63c0ffa2e82efde5dc8d00d5470407",
       "case_id": "a466a3a02be584be45884f7620f8922ff8dbc6307cf3f66f65333bb150f9c06b",
@@ -14900,6 +14981,24 @@
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2",
       "created_at": "2026-12-20T00:36:48.815638Z"
+    },
+    {
+      "intent_id": "WEATHER_CHECK_TEMPERATURE",
+      "row_hash": "5585fdb2c86666a4bf99907b5a10d7a3b2fcc30dc799eb0d8d98fd91e7cbaaf1",
+      "case_id": "4e9e90a870c50a2e4af024f89ec9b5e268315bc1b3cad570970fc6c0c9fec05f",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:25.136589Z"
+    },
+    {
+      "intent_id": "WEATHER_CHECK_TEMPERATURE",
+      "row_hash": "c7e53577c522edaec322fc1c87bf11b53d0ca34b9d96782181a6420e62ae8553",
+      "case_id": "510c6b17f3ab03dd7c50be126c1b601945c169fa0f36ceb6511c7cd27c109c67",
+      "status": "admitted",
+      "provenance_class": "unverified",
+      "quality_rules_version": "evalpool-quality-v2",
+      "created_at": "2026-12-20T03:48:25.138264Z"
     },
     {
       "intent_id": "WEATHER_FORECAST_GENERAL",

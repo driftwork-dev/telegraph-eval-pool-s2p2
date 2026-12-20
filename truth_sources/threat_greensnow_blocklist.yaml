@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-greensnow-ip-blocklist
+protocol: generic
+name: GreenSnow Active Attackers Blocklist
+description: Public no-key real-time IP blocklist aggregating brute-force, port-scan, and exploit attempts across global honeypots.
+base_url: https://blocklist.greensnow.co
+auth:
+  type: none
+endpoints:
+  - path: /greensnow.txt
+    external_path: /greensnow.txt
+    method: GET
+    description: Retrieve plain-text GreenSnow malicious IPv4 indicator feed.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

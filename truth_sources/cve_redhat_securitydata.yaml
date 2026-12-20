@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-redhat-securitydata-cve
+protocol: generic
+name: Red Hat Security Data CVE API
+description: Official public no-key Red Hat Product Security API returning threat_severity, cvss3 score/vector, affected releases, and bugzilla links for a CVE.
+base_url: https://access.redhat.com
+auth:
+  type: none
+endpoints:
+  - path: /hydra/rest/securitydata/cve/CVE-2024-3094.json
+    external_path: /hydra/rest/securitydata/cve/{cve_id}.json
+    method: GET
+    description: Retrieve Red Hat CVE assessment including CVSS3 base score, vector, and errata status.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      path:
+        required:
+          - name: cve_id
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE identifier (e.g. CVE-2024-3094).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

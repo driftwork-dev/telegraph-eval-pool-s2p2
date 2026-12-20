@@ -1,0 +1,32 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-eccc-citypage-realtime
+protocol: generic
+name: Environment and Climate Change Canada Realtime Weather API
+description: Official public no-key Canadian OGC GeoMet API returning real-time city observations including temperature, humidity, wind, and lastUpdated timestamp.
+base_url: https://api.weather.gc.ca
+auth:
+  type: none
+endpoints:
+  - path: /collections/citypageweather-realtime/items/on-143?f=json
+    external_path: /collections/citypageweather-realtime/items/{station_id}
+    method: GET
+    description: Retrieve current Canadian weather station observations in GeoJSON format.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: station_id
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: ECCC citypage station identifier (e.g. on-143 for Toronto).
+      query:
+        optional:
+          - name: f
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

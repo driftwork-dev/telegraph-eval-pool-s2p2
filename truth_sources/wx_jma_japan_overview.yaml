@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-jma-forecast-overview
+protocol: generic
+name: Japan Meteorological Agency Forecast Overview API
+description: Official public no-key JMA JSON feed providing regional weather forecast summaries and observation timestamps for Japanese prefectures.
+base_url: https://www.jma.go.jp
+auth:
+  type: none
+endpoints:
+  - path: /bosai/forecast/data/overview_forecast/130000.json
+    external_path: /bosai/forecast/data/overview_forecast/{area_code}.json
+    method: GET
+    description: Retrieve official JMA forecast overview JSON for a prefecture area code.
+    intents:
+      - WEATHER_CHECK_TEMPERATURE
+    params:
+      path:
+        required:
+          - name: area_code
+            type: string
+            intents: ['WEATHER_CHECK_TEMPERATURE']
+            description: JMA 6-digit prefecture office code (e.g. 130000 for Tokyo).
+semantics:
+  supported_intents:
+    - WEATHER_CHECK_TEMPERATURE

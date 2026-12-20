@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cisa-advisories-rss
+protocol: generic
+name: CISA Cybersecurity Advisories RSS Feed
+description: Official public no-key US CISA RSS feed publishing active cybersecurity advisories, threat actor TTPs, and indicators of compromise.
+base_url: https://www.cisa.gov
+auth:
+  type: none
+endpoints:
+  - path: /cybersecurity-advisories/all.xml
+    external_path: /cybersecurity-advisories/all.xml
+    method: GET
+    description: Retrieve the latest CISA cybersecurity advisories and alerts in RSS 2.0 XML format.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

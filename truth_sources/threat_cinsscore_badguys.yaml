@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-cinsscore-ci-badguys
+protocol: generic
+name: CINS Score CI Army Badguys List
+description: Public no-key Sentinel IPS Collective Intelligence Network Security feed listing high-confidence malicious IPv4 indicators.
+base_url: https://cinsscore.com
+auth:
+  type: none
+endpoints:
+  - path: /list/ci-badguys.txt
+    external_path: /list/ci-badguys.txt
+    method: GET
+    description: Download plain-text list of CINS Army malicious IPv4 addresses.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR

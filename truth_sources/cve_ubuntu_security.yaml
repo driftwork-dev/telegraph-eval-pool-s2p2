@@ -1,0 +1,27 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-ubuntu-security-cve
+protocol: generic
+name: Canonical Ubuntu Security CVE API
+description: Official public no-key Ubuntu Security JSON endpoint returning cvss3 score, priority, description, references, and per-release package patch status.
+base_url: https://ubuntu.com
+auth:
+  type: none
+endpoints:
+  - path: /security/cves/CVE-2024-3094.json
+    external_path: /security/cves/{cve_id}.json
+    method: GET
+    description: Retrieve Ubuntu CVE metadata including CVSS v3 score and affected package releases.
+    intents:
+      - CVE_LOOKUP_CVSS
+    params:
+      path:
+        required:
+          - name: cve_id
+            type: string
+            intents: ['CVE_LOOKUP_CVSS']
+            description: Canonical CVE identifier (e.g. CVE-2024-3094).
+semantics:
+  supported_intents:
+    - CVE_LOOKUP_CVSS

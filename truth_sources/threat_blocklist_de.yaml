@@ -1,0 +1,20 @@
+version: '1'
+kind: miner
+id: 0
+slug: truth-blocklist-de-all-ips
+protocol: generic
+name: Blocklist.de Attacking IPs Feed
+description: Public no-key Fail2Ban/honeypot threat intelligence feed listing IPv4 addresses reported for brute-force, SSH, mail, and web attacks.
+base_url: https://lists.blocklist.de
+auth:
+  type: none
+endpoints:
+  - path: /lists/all.txt
+    external_path: /lists/all.txt
+    method: GET
+    description: Download plain-text list of recently attacking IP addresses observed by Blocklist.de sensors.
+    intents:
+      - THREAT_INTELLIGENCE_INDICATOR
+semantics:
+  supported_intents:
+    - THREAT_INTELLIGENCE_INDICATOR
