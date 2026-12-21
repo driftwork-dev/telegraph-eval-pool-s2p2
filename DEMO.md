@@ -3,16 +3,16 @@
 **Entrant:** `driftwork-dev` (`0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`)
 **Track:** Season II · Part 2 — Track 03 (`Evaluation Pool Material`)
 **Network:** Ethereum Sepolia (`chain_id: 11155111`)
-**Snapshot:** `2026-12-20T13:17:31Z` (**1,850** active/queued rows = **1,850 `eligible`** + **0 `admitted`**; **1,817** unique `row_hash`es; **136 / 136** canonical intents; **178** validated `truth_source` YAMLs)
+**Snapshot:** `2026-12-21T04:30:21Z` (**1,952** live rows = **1,952 `eligible`** + **0 `admitted`**; **1,919** unique `row_hash`es; **136 / 136** canonical intents, all ≥10 rows (`min=10, max=40`); **180** validated `truth_source` YAMLs; trailing zero-rejection streak **467**)
 
-## 1. Validate all 178 `truth_source` descriptors locally (~5 seconds)
+## 1. Validate all 180 `truth_source` descriptors locally (~5 seconds)
 
 ```bash
 python3 scripts/validate_truth_sources.py
 python3 -m unittest discover -s tests -v
 ```
 
-Expected: all 178 YAML descriptors pass schema, TLS-only, no-key, and SSRF validation; unit & negative security tests pass (rejects `http://`, private IPs, `@latest` mutable CDN paths, embedded API keys).
+Expected: all 180 YAML descriptors pass schema, TLS-only, no-key, and SSRF validation; unit & negative security tests pass (rejects `http://`, private IPs, `@latest` mutable CDN paths, embedded API keys).
 
 ## 2. Independently verify live rows on devnode (~5 seconds)
 
@@ -28,6 +28,7 @@ Compare live `row_hash` values against `inventory/admitted_manifest.json` (zero 
 - **Epoch 229 (7 active pools, 3/3 submitters):** `AGENT_TASK_GENERAL`, `CLOUD_RESOURCE_USAGE_GENERAL`, `CONTENT_VERIFICATION_GENERAL`, `FARE_RULE_VERIFY_GENERAL`, `LANGUAGE_GENERATION_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `TEXT_GENERATION_GENERAL`.
 - **Epoch 230 (4 active pools, 3/3 submitters):** `VIDEO_VERIFICATION_GENERAL`, `IMAGE_VERIFICATION_GENERAL`, `MEDIA_AUTHENTICITY_CHECK_GENERAL`, `DEEPFAKE_DETECTION_GENERAL`.
 - **Phase 14 (5 active pools, 2/3 → 3/3 submitters, `esub=3, snap_sub=3`):** `FLIGHT_AVAILABILITY_GENERAL`, `HOTEL_AVAILABILITY_GENERAL`, `KYC_BIOMETRIC_LIVENESS_GENERAL`, `SPEECH_TO_TEXT_GENERAL`, `TEXT_TO_SPEECH_GENERAL`.
+- **Phase 15 + TS14 (102 rows now `eligible`):** +10 `attested` pairs across each of 10 intents (`CLOUD_RESOURCE_USAGE_GENERAL`, `CONTRACT_OBLIGATION_AUDIT_GENERAL`, `EMBEDDING_GENERATION_GENERAL`, `LIQUIDITY_DEPTH_VERIFY_GENERAL`, `ONCHAIN_TX_LOOKUP_GENERAL`, `PURCHASE_ORDER_VERIFY_GENERAL`, `SEMANTIC_SIMILARITY_GENERAL`, `SLA_COMPLIANCE_GENERAL`, `TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL`, `WALLET_BALANCE_CHECK_GENERAL`) plus +2 no-key `STOCK_PRICE_US_EQUITY` YAML descriptors, bringing all 136 / 136 intents to ≥10 `eligible` rows.
 
 ## 4. Inspect real MCP usage evidence & error cases
 

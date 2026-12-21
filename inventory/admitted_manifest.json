@@ -4,12 +4,12 @@
   "network": "Ethereum Sepolia (chain_id 11155111)",
   "devnode": "https://devnode.telegraphprotocol.com",
   "submitter": "0x2f3d6ee848dc5db584e880d448c5967e46d8df8d",
-  "as_of": "2026-12-20T20:45Z",
+  "as_of": "2026-12-21T04:30Z",
   "current_epoch_verified": 234,
   "total_admitted_or_eligible": 1952,
   "status_totals": {
-    "admitted": 102,
-    "eligible": 1850
+    "eligible": 1952,
+    "admitted": 0
   },
   "unique_row_hashes": 1919,
   "intent_count": 136,
@@ -18,7 +18,7 @@
     "attested": 1739,
     "unverified": 213
   },
-  "consecutive_zero_rejection_streak": 365,
+  "consecutive_zero_rejection_streak": 467,
   "rejected_totals": {
     "total": 64
   },
@@ -1260,7 +1260,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "3ac208005b987fabda406886113e85be0fc1027c3b89b3b48f99f79d304bb7fd",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1276,7 +1276,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "4b530b3d8127c9076cb9d261e00cf369fdbedc2ab1dfbad6fd23efaa8ff8f8b2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1308,7 +1308,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "75d452b37f777123d090008a1c8aa0b81f39eb2a4f4f8701dff398abe6ad7a19",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1324,7 +1324,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "826a856a8417e224f15e78c3d3ed86ca512c70329f73e5d0fcaab557da9af6d6",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1332,7 +1332,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "a53563d30dcc24538693912c9b8abe78f0106d160bbbd84d426760c6ac4b10cb",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1356,7 +1356,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "d32c9cb26a5656640e1895f543d6277b108aa671b7c463206690cc74b6db6fcf",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1380,7 +1380,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "f1e33afdbe91d585f55fa71d2a4e8731aeedb74ffb57e10881dea42a150ad420",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1388,7 +1388,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "f6044647daa8608f0242316b37301ea44b268f3d8e4179353113cf5e457192f4",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1396,7 +1396,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "f65ac9b662b4b759d62f1fae0434ea454db9100b562688ecf1dfe36c2182c555",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -1404,7 +1404,7 @@
     {
       "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
       "row_hash": "f8e22f9ad23d1d0dba6e0c8e307231650d3523b392a9eb40296902f45e9cdbd4",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2236,7 +2236,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "0c8ca5846aa7480db9a0fe75c7cba2817a869aabf17688125d5b429bd8ff5bb2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2252,7 +2252,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "2c04b7bdd5cf4ae7f9ee91cdc718ae691e82ecc3d0975deb16e438139256d593",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2268,7 +2268,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "346ee3923c1bce13a2a5f9574ae622a2da56b5752138893a504d9ff665315727",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2284,7 +2284,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "39c761b8a0d8ffaede928dff78aa66f61ecd0b5a44b6d49b5ff58b57b099f5c3",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2292,7 +2292,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "3a991f51e9eafcf2348c1fea406e8278485cc608f391a83420b3d7c2ecc4f226",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2300,7 +2300,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "4014e632801f7c73d61f9b28091cadc75ba19c845bd0198f8badb2702471ea08",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2324,7 +2324,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "99d52364f5da6bbf35e920d87b0d2916e839af6ce374e1bd970ebcaf8bdb0462",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2348,7 +2348,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "eaec43f9312552c5b1dd49a04805bbfd0773ec8aed9d03af8b9432b6fbb4ce0a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2380,7 +2380,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "f9d82706cf8be95b1f4dd71f1c159bcd4caf997c42693a86d2c0f9caddfabf4d",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -2388,7 +2388,7 @@
     {
       "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
       "row_hash": "ff3a22a5e94c57bc90529c69dcc822a9bd07f230dc5d423c212e58025e1eb1ba",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4156,7 +4156,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "016aa5e968421cc7299187f5e120c6730a73d45a6a9c5d973f35e55325a206e2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4164,7 +4164,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "1d01667abb62617459b5d60154f4a8fba45b1df4e011581e4a2917a1fec92406",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4180,7 +4180,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "30c60c2823b9b1f5fe6c6ae75f9d885b281bb158fe7a201ba17e2504c3b888c2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4196,7 +4196,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "377334f9c6bd5bd7f9be94b0b93e69f354524370f1332f74daa69cdb2a5d69ae",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4220,7 +4220,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "7916733244c4e9c08a16b999ca05f479b338ea913b8a32a77115488b8aa870ce",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4228,7 +4228,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "8337dffe00367b400819206005dca3619b8b428a5f50c9351a91a34c57477865",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4276,7 +4276,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "cd840368bac57b8c55a6ad0abd3cc53884fc77f40ec4cfa463aa3ed75aad4ad8",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4284,7 +4284,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "d31d9b8a99fb0fb2d53045fd80d91dac0c1dfc6d75413179bb7414712f305aa6",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4292,7 +4292,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "d3fe5a756acf5d4d9499b3a97c2946b0f3359144eee3eccb5ec5436323dfe046",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -4300,7 +4300,7 @@
     {
       "intent_id": "EMBEDDING_GENERATION_GENERAL",
       "row_hash": "e045de49049415ea8d58630f774d7998392a08d8a5c3692d8f9cd4a75a4e567c",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6892,7 +6892,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "140cf85bb3f88cfc999e341c090a20f63707143300ddc0b58475c34eaf46fae2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6908,7 +6908,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "25e31bb2f360ff756cb5759b1d0f8a89292b33064f26aeb320017536f2652bd3",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6924,7 +6924,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "29812d8c7a1bd247b472888170bc763e50bcd0c441441f10449c80505d828f72",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6932,7 +6932,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "352d28a1887a1e438b856a7242ad77b216db6fd2abe8e208bbded54d483dc886",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6940,7 +6940,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "38aac82251b3bdbb8bed4ce656e36066be1c7db82c835109c1a8267c2e0c7a21",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6956,7 +6956,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "5a07a3627a8e7c538c0fa3c14f2fb9fe386def4c2864febe939a93b45e2a4e37",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6964,7 +6964,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "6a2b25d4dde2b3983d334e8d9c3df713e36db7650be2442458ad1c6d5f0809da",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6980,7 +6980,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "856f30fe16af639cc789b8b319bc4fe2e03d47d30ccc7252abf3d21c80b0216e",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -6988,7 +6988,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "8bab4f5483be473829d4c7b7fa5f93f86e1a04d3f3b0dd7f59a3957fc1709c09",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -7028,7 +7028,7 @@
     {
       "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
       "row_hash": "fe4eec3e9fc2b2d9049adc5d15cae2c8822be1295f340d500d57d4c9c7d6359d",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8228,7 +8228,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "04ec2bdaedc84dda1c455f686be5b04047f23253d4a2bafc74a7ab8c448c5aa3",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8236,7 +8236,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "0673f64e5b2718aeb8afaf6544564ae5fde7565f895b105261a8c4621942d254",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8252,7 +8252,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "1f6a1e12d30f8440e435fef0362d3b6b3069d5027e01965ce26830f89f507984",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8260,7 +8260,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "4b97a693ae5bbf29afd74f3e79b4eaad92a77943074ef783b4cb1f8877e73904",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8268,7 +8268,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "5fc03637fd8e2a8cfba6e8e2175bf7a2b52042cc7074bdaa520e77e59a266c39",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8276,7 +8276,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "61d38557fc15a9af28e3773c7e5c8bb7c51445212dd284089b06c05432bf8835",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8284,7 +8284,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "78e0d8ee694fb67204d235f9298c09aeac4a39d1860c83d85044357aab40313a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8316,7 +8316,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "94238aad83f0a9188058369f3c0e6ed9e28608ce4120b73e45097158c3f41b80",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8332,7 +8332,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "b65249c988bc4a139e3fa808dc9dedbdcec2f2bf254ee6d33ec83d3fbcac0fed",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8364,7 +8364,7 @@
     {
       "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
       "row_hash": "e1faea1935975d058dc67b38c08b7887113defe36ef0b061af188a2e51272469",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8956,7 +8956,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "01e09058820659b9bd327bd020a402daae0f253a366a54cf468282af5a3434b1",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8964,7 +8964,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "081d9443458323ec18034522bc1db53d04d62469ca69a2458bb98b76ae1d4516",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8972,7 +8972,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "08f3806c205fe27c04538dc39c5284156f842fe9968b6277918a2805881c1b61",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8980,7 +8980,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "0d980eb70345495d0e9cf837f05ae997309c1158c299c5d9ed76259dfaba12d5",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -8988,7 +8988,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "238ffa6b8e06e9c4648d63774d8c8843018b3ebb9d3bcbb594095ff192adaed6",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -9004,7 +9004,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "322a956cf19c11b49d993adb425ef77ef74bcc9a72f3fc11a6dd615d0de774b7",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -9036,7 +9036,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "4d18719bbb4171da798dff965fbeecbe388373eeb782241a4a3ed57c9dcd2ba5",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -9052,7 +9052,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "7101e8ca660c053415d3a9003a8f121889f4c768f89be1966779463e2c11cdf1",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -9068,7 +9068,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "9ddddd75b025109cd61ec58c3d0447638ab830b44644ed87576aa60a93215b6a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -9076,7 +9076,7 @@
     {
       "intent_id": "PURCHASE_ORDER_VERIFY_GENERAL",
       "row_hash": "a66c81fc6de11a5db133a93fa0243befd69230873e5edfa364c7c48a9ae334b2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10660,7 +10660,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "12aeacf144ca506cc7dff7794020a527d3ead9689f90f8fb0a6c6b6f39dd08d6",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10668,7 +10668,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "1751df59ebc0bfad3e198213a295dae07a2007b7832acf1c5fd85472d2436bc2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10684,7 +10684,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "3f9d6fcf47cbcedf9510433e1408695d59c501fbb4e5cf159c1ce62c6939cc07",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10692,7 +10692,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "40959eb30651ae092516ff1d66d9a9783719fad0497f335e277d6cab6df48ee7",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10716,7 +10716,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "6ea8f16e32119c811464266616f75e4e337e4656ebd7bfc35496c149c4598008",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10724,7 +10724,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "757f3af137c18f1c358750e3f59f93815d500f96db9b10b7e447d45b5ecbaa8e",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10756,7 +10756,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "bd9cdc961dc19db2fe5c2f8f945f6257b93adb4cd940706606d7f54419645c79",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10764,7 +10764,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "c735d6617a787e34f5775d120b7d5cba088fee2ca94e9f92c6a031036101c649",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10780,7 +10780,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "d8d90589341a2506eda9622a949628ab44338ac2524838c961778531893fa126",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -10788,7 +10788,7 @@
     {
       "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
       "row_hash": "dd1ca6de781e7451d3f8e7231ff72b9f8c6bc1ccc6179d2c8cce467285d4dbd9",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11396,7 +11396,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "00c2975de7dc2d3fd673a3143ab7e12c6c7ff1abfebcbfda1b85c42fd0b69463",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11404,7 +11404,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "0ba8d001bb66cdd95d5b4a68958cdf6fe316ba27db2e2a4d82d66a34f06d2c0c",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11444,7 +11444,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "65832a62057c93edaff45422df1bfd8ea5a560cd06d1d9e6613eee55c3337dba",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11460,7 +11460,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "724f4a3077b110491a13d5e6806e972c58ed2a14f1743c37dc5efbe73f11898d",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11468,7 +11468,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "7bc9eb210048af1b358882662e2a3fb312fadbfc69fb8057ea0490269f5d388b",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11484,7 +11484,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "9d992b79f2928b4a54645c0fce246bf023e7d16270337a08daf3808f9d83cc8a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11500,7 +11500,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "b84cf37162f9eb05800b1396d3ec2852da95365327c6f32c1a875162a5da1ad4",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11508,7 +11508,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "d2882ffc7f204b118e923a3b1c6ae5f36dad164cd0fa9a7bdf7e0c097d8a53f0",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11516,7 +11516,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "d5e6a6719f5e06287fc10b599c9d53d72e486b4a770360fadd07b358ef2045cb",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -11524,7 +11524,7 @@
     {
       "intent_id": "SLA_COMPLIANCE_GENERAL",
       "row_hash": "dd5f34eb45f9cf96d711565d966d200d0e713c61c0ffd9484ba6c87acbb0b332",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -12004,7 +12004,7 @@
     {
       "intent_id": "STOCK_PRICE_US_EQUITY",
       "row_hash": "2351df0db768876b352f62bf108323a22b54686660abfb6a9356b851d9b4f0f2",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2"
@@ -12068,7 +12068,7 @@
     {
       "intent_id": "STOCK_PRICE_US_EQUITY",
       "row_hash": "e9502c63b67cd80b0a556094c6f6418cc02fb82557782dacbb9da36116d67585",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "unverified",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13396,7 +13396,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "33b44394310357d358123a0168543ccba0e0a9c815b6ab8139d6016d7edb4268",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13404,7 +13404,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "3a69b73c522be168fd2e56553cf7da0263e796fabfc6d9039cc101e4682e08d8",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13420,7 +13420,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "6444860d417c90723db41130ed271df3d0f8eea6bd3b8f02e2a1a2258ccead1d",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13428,7 +13428,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "7f638c05653166d9f944f19e55f3e2f4b7cd1909e302f3aa5f6df9eb45ce59a6",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13436,7 +13436,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "8bcfe072da66e8e1fe69861aa5ec456d579fc7b2dd39ed096842c7f0ef227f6c",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13444,7 +13444,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "93a1d3b2cece0f1e42793dc336df1250e8f456bcd26698513b6b740e4c42c72b",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13476,7 +13476,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "a2c1f63c87b49d7c726fb94bfe875cb5e1158284f097a0616c7087222d8065bc",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13484,7 +13484,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "a73159f6d05de2636fa0b831f28f35960f931ab5ebe543653e27891b55ca2eec",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13492,7 +13492,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "aae987cf0ff6484394854f5c6a1bdd310c340e5062672fcf9299b7b537350e0a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -13516,7 +13516,7 @@
     {
       "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
       "row_hash": "f2249badf6780cfbe899cabe7f63285dc71fd49cbe9d5371888a039504f9e26a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -14932,7 +14932,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "2d0ae8ff3bd32b6f91cd35288e98ed6b527cd1d02ed551d8e857a4586b75a87f",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -14956,7 +14956,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "4a8a63d4e2d4d9bd5f25b03c1c0c48daf8ff442a245c24da496d84fd1f212327",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -14964,7 +14964,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "5841374ed1d84f414e397a3fa4585388f82a48ff8692aabb8f458d3c93fc9009",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -14972,7 +14972,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "5df933218079fd4f90f683c6cebdc9163e287936f808ca65478f7ddf8f2bf923",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -14980,7 +14980,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "7bbef0243b1c9cb9a74070befeb8cbaa6f4ce8c65343f7c8c2fae436d84b1aa4",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -15012,7 +15012,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "abbf5433fe07731d3141995bee74644cf9cda38418b1c6ddc43359e73fb93d22",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -15020,7 +15020,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "b64e469db3c477a1521b472ff4b4e65a66cf08f0882fa12f1269782f84c56b54",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -15028,7 +15028,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "beae6b735ffedaad9158dff3bd1f0b9d1dc97a6f685ca25c5081fa440d1799d7",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -15036,7 +15036,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "d99211028fa9d3bfe41bb350bdfdd02a520015d4221e1cd0032a5f2baac64a7a",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
@@ -15052,7 +15052,7 @@
     {
       "intent_id": "WALLET_BALANCE_CHECK_GENERAL",
       "row_hash": "faf7530f8859c7ae832eafe07ed987d33f6e6d9cb2dc43ce2c96145dec8cf8b5",
-      "status": "admitted",
+      "status": "eligible",
       "label_kind": null,
       "provenance_class": "attested",
       "quality_rules_version": "evalpool-quality-v2"
