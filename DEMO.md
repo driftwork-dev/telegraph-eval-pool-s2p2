@@ -1,5 +1,9 @@
 # Reviewer Walkthrough (3-Minute Reproducible Demo)
 
+> **Narrated Demo Video (`2m 02s` MP4):** [`v1.0-demo` Release](https://github.com/driftwork-dev/telegraph-eval-pool-s2p2/releases/tag/v1.0-demo)  
+> **Evidence Charts:** [`coverage_overview.png`](./evidence/charts/coverage_overview.png) · [`milestone_progression.png`](./evidence/charts/milestone_progression.png) · [`verification_architecture.png`](./evidence/charts/verification_architecture.png)  
+> **Official Part 2 Entry ID:** `259ec146-2ef0-49e9-927e-bb409fd87cb6`
+
 **Entrant:** `driftwork-dev` (`0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`)
 **Track:** Season II · Part 2 — Track 03 (`Evaluation Pool Material`)
 **Network:** Ethereum Sepolia (`chain_id: 11155111`)

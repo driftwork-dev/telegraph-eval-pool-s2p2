@@ -19,6 +19,17 @@ Independently curated and live-API-verified **Evaluation Pool Material** submitt
 - **Live Devnode Verification:**
   [`GET /api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d`](https://devnode.telegraphprotocol.com/api/evalpool/submissions/mine?submitter=0x2f3d6ee848dc5db584e880d448c5967e46d8df8d)
 
+## Visual Walkthrough & Evidence Charts
+
+- **Narrated Demo Video (`2m 02s`, `1280×720` H.264 MP4):** [Download / watch `telegraph_s2p2_demo.mp4` (`v1.0-demo` Release)](https://github.com/driftwork-dev/telegraph-eval-pool-s2p2/releases/tag/v1.0-demo)
+- **Official Season II · Part 2 Registration ID:** `259ec146-2ef0-49e9-927e-bb409fd87cb6` (`driftwork-dev`, `EVAL` track)
+
+| Coverage Overview (Top 18 Intents) | Milestone Progression & Provenance |
+|---|---|
+| ![Coverage Overview](./evidence/charts/coverage_overview.png) | ![Milestone Progression](./evidence/charts/milestone_progression.png) |
+
+![End-to-End Verification Pipeline](./evidence/charts/verification_architecture.png)
+
 ## What is in this repository
 
 - `INVENTORY.md` — per-intent `eligible` counts, provenance classes, primary source APIs, Epoch 229/230 pool activations, uncovered-intent rationale, and full rejection disclosure.
